@@ -1,0 +1,309 @@
+{
+  "level": 1,
+  "title": "あいさつ・自己紹介・数",
+  "words": [
+    {"id": "w1-cero", "es": "cero", "ja": "0", "yomi": "セロ", "tags": ["数"], "emoji": "0️⃣"},
+    {"id": "w1-uno", "es": "uno", "ja": "1", "yomi": "ウノ", "tags": ["数"], "emoji": "1️⃣"},
+    {"id": "w1-dos", "es": "dos", "ja": "2", "yomi": "ドス", "tags": ["数"], "emoji": "2️⃣"},
+    {"id": "w1-tres", "es": "tres", "ja": "3", "yomi": "トレス", "tags": ["数"], "emoji": "3️⃣"},
+    {"id": "w1-cuatro", "es": "cuatro", "ja": "4", "yomi": "クアトロ", "tags": ["数"], "emoji": "4️⃣"},
+    {"id": "w1-cinco", "es": "cinco", "ja": "5", "yomi": "シンコ", "tags": ["数"], "emoji": "5️⃣"},
+    {"id": "w1-seis", "es": "seis", "ja": "6", "yomi": "セイス", "tags": ["数"], "emoji": "6️⃣"},
+    {"id": "w1-siete", "es": "siete", "ja": "7", "yomi": "シエテ", "tags": ["数"], "emoji": "7️⃣"},
+    {"id": "w1-ocho", "es": "ocho", "ja": "8", "yomi": "オチョ", "tags": ["数"], "emoji": "8️⃣"},
+    {"id": "w1-nueve", "es": "nueve", "ja": "9", "yomi": "ヌエベ", "tags": ["数"], "emoji": "9️⃣"},
+    {"id": "w1-diez", "es": "diez", "ja": "10", "yomi": "ディエス", "tags": ["数"], "emoji": "🔟"},
+    {"id": "w1-once", "es": "once", "ja": "11", "yomi": "オンセ", "tags": ["数"], "emoji": "⚽"},
+    {"id": "w1-doce", "es": "doce", "ja": "12", "yomi": "ドセ", "tags": ["数"], "emoji": "🕛"},
+    {"id": "w1-trece", "es": "trece", "ja": "13", "yomi": "トレセ", "tags": ["数"], "emoji": "🎲"},
+    {"id": "w1-catorce", "es": "catorce", "ja": "14", "yomi": "カトルセ", "tags": ["数"], "emoji": "💝"},
+    {"id": "w1-quince", "es": "quince", "ja": "15", "yomi": "キンセ", "tags": ["数"], "emoji": "👗"},
+    {"id": "w1-dieciseis", "es": "dieciséis", "ja": "16", "yomi": "ディエシセイス", "tags": ["数"], "emoji": "🔢"},
+    {"id": "w1-diecisiete", "es": "diecisiete", "ja": "17", "yomi": "ディエシシエテ", "tags": ["数"], "emoji": "🔢"},
+    {"id": "w1-dieciocho", "es": "dieciocho", "ja": "18", "yomi": "ディエシオチョ", "tags": ["数"], "emoji": "🎂"},
+    {"id": "w1-diecinueve", "es": "diecinueve", "ja": "19", "yomi": "ディエシヌエベ", "tags": ["数"], "emoji": "🔢"},
+    {"id": "w1-veinte", "es": "veinte", "ja": "20", "yomi": "ベインテ", "tags": ["数"], "emoji": "💵"},
+    {"id": "w1-treinta", "es": "treinta", "ja": "30", "yomi": "トレインタ", "tags": ["数"], "emoji": "📅"},
+    {"id": "w1-cuarenta", "es": "cuarenta", "ja": "40", "yomi": "クアレンタ", "tags": ["数"], "emoji": "🔢"},
+    {"id": "w1-cincuenta", "es": "cincuenta", "ja": "50", "yomi": "シンクエンタ", "tags": ["数"], "emoji": "🪙"},
+    {"id": "w1-sesenta", "es": "sesenta", "ja": "60", "yomi": "セセンタ", "tags": ["数"], "emoji": "⏱️"},
+    {"id": "w1-setenta", "es": "setenta", "ja": "70", "yomi": "セテンタ", "tags": ["数"], "emoji": "🔢"},
+    {"id": "w1-ochenta", "es": "ochenta", "ja": "80", "yomi": "オチェンタ", "tags": ["数"], "emoji": "🔢"},
+    {"id": "w1-noventa", "es": "noventa", "ja": "90", "yomi": "ノベンタ", "tags": ["数"], "emoji": "🔢"},
+    {"id": "w1-cien", "es": "cien", "ja": "100", "yomi": "シエン", "tags": ["数"], "emoji": "💯"},
+
+    {"id": "w1-japon", "es": "Japón", "ja": "日本", "yomi": "ハポン", "tags": ["国"], "emoji": "🇯🇵"},
+    {"id": "w1-mexico", "es": "México", "ja": "メキシコ", "yomi": "メヒコ", "tags": ["国"], "emoji": "🇲🇽"},
+    {"id": "w1-estados-unidos", "es": "Estados Unidos", "ja": "アメリカ", "yomi": "エスタドス ウニドス", "tags": ["国"], "emoji": "🇺🇸"},
+    {"id": "w1-corea", "es": "Corea", "ja": "韓国", "yomi": "コレア", "tags": ["国"], "emoji": "🇰🇷"},
+    {"id": "w1-china", "es": "China", "ja": "中国", "yomi": "チナ", "tags": ["国"], "emoji": "🇨🇳"},
+    {"id": "w1-japones", "es": "japonés", "ja": "日本人（男性）", "yomi": "ハポネス", "tags": ["国"], "emoji": "🙋‍♂️"},
+    {"id": "w1-japonesa", "es": "japonesa", "ja": "日本人（女性）", "yomi": "ハポネサ", "tags": ["国"], "emoji": "🙋‍♀️"},
+    {"id": "w1-mexicano", "es": "mexicano", "ja": "メキシコ人（男性）", "yomi": "メヒカノ", "tags": ["国"], "emoji": "🤠"},
+    {"id": "w1-mexicana", "es": "mexicana", "ja": "メキシコ人（女性）", "yomi": "メヒカナ", "tags": ["国"], "emoji": "💃"},
+
+    {"id": "w1-estudiante", "es": "estudiante", "ja": "学生", "yomi": "エストゥディアンテ", "tags": ["職業"], "emoji": "🎒"},
+    {"id": "w1-maestro", "es": "maestro", "ja": "先生（男性）", "yomi": "マエストロ", "tags": ["職業"], "emoji": "👨‍🏫"},
+    {"id": "w1-maestra", "es": "maestra", "ja": "先生（女性）", "yomi": "マエストラ", "tags": ["職業"], "emoji": "👩‍🏫"},
+    {"id": "w1-doctor", "es": "doctor", "ja": "医者", "yomi": "ドクトル", "tags": ["職業"], "emoji": "🩺"},
+    {"id": "w1-ingeniero", "es": "ingeniero", "ja": "エンジニア", "yomi": "インヘニエロ", "tags": ["職業"], "emoji": "👷"},
+    {"id": "w1-cocinero", "es": "cocinero", "ja": "料理人", "yomi": "コシネロ", "tags": ["職業"], "emoji": "👨‍🍳"},
+    {"id": "w1-youtuber", "es": "youtuber", "ja": "ユーチューバー", "yomi": "ジュトゥベル", "tags": ["職業"], "emoji": "🎬"},
+
+    {"id": "w1-familia", "es": "familia", "ja": "家族", "yomi": "ファミリア", "tags": ["家族"], "emoji": "👨‍👩‍👧‍👦"},
+    {"id": "w1-papa", "es": "papá", "ja": "お父さん", "yomi": "パパ", "tags": ["家族"], "emoji": "👨"},
+    {"id": "w1-mama", "es": "mamá", "ja": "お母さん", "yomi": "ママ", "tags": ["家族"], "emoji": "👩"},
+    {"id": "w1-hermano", "es": "hermano", "ja": "兄・弟", "yomi": "エルマノ", "tags": ["家族"], "emoji": "👦"},
+    {"id": "w1-hermana", "es": "hermana", "ja": "姉・妹", "yomi": "エルマナ", "tags": ["家族"], "emoji": "👧"},
+    {"id": "w1-hijo", "es": "hijo", "ja": "息子", "yomi": "イホ", "tags": ["家族"], "emoji": "🧒"},
+    {"id": "w1-hija", "es": "hija", "ja": "娘", "yomi": "イハ", "tags": ["家族"], "emoji": "👧"},
+    {"id": "w1-esposo", "es": "esposo", "ja": "夫", "yomi": "エスポソ", "tags": ["家族"], "emoji": "🤵"},
+    {"id": "w1-esposa", "es": "esposa", "ja": "妻", "yomi": "エスポサ", "tags": ["家族"], "emoji": "👰"},
+
+    {"id": "w1-amigo", "es": "amigo", "ja": "友だち（男性）", "yomi": "アミゴ", "tags": ["人"], "emoji": "🧑‍🤝‍🧑"},
+    {"id": "w1-amiga", "es": "amiga", "ja": "友だち（女性）", "yomi": "アミガ", "tags": ["人"], "emoji": "👭"},
+    {"id": "w1-senor", "es": "señor", "ja": "〜さん（男性）／男の人", "yomi": "セニョール", "tags": ["人", "あいさつ"], "emoji": "🎩"},
+    {"id": "w1-senora", "es": "señora", "ja": "〜さん（女性）／女の人", "yomi": "セニョーラ", "tags": ["人", "あいさつ"], "emoji": "👒"},
+    {"id": "w1-yo", "es": "yo", "ja": "私", "yomi": "ジョ", "tags": ["人"], "emoji": "☝️"},
+    {"id": "w1-tu", "es": "tú", "ja": "きみ（友だちに）", "yomi": "トゥ", "tags": ["人"], "emoji": "👉"},
+    {"id": "w1-usted", "es": "usted", "ja": "あなた（ていねい）", "yomi": "ウステ", "tags": ["人"], "emoji": "🙇"},
+    {"id": "w1-el", "es": "él", "ja": "彼", "yomi": "エル", "tags": ["人"], "emoji": "🧔"},
+    {"id": "w1-ella", "es": "ella", "ja": "彼女", "yomi": "エジャ", "tags": ["人"], "emoji": "👩‍🦰"},
+    {"id": "w1-nombre", "es": "nombre", "ja": "名前", "yomi": "ノンブレ", "tags": ["自己紹介"], "emoji": "📛"},
+    {"id": "w1-ano", "es": "año", "ja": "年・〜歳", "yomi": "アニョ", "tags": ["自己紹介", "数"], "emoji": "🗓️"},
+    {"id": "w1-dia", "es": "día", "ja": "日・昼", "yomi": "ディア", "tags": ["あいさつ"], "emoji": "☀️"},
+    {"id": "w1-tarde", "es": "tarde", "ja": "午後・夕方", "yomi": "タルデ", "tags": ["あいさつ"], "emoji": "🌇"},
+    {"id": "w1-noche", "es": "noche", "ja": "夜", "yomi": "ノチェ", "tags": ["あいさつ"], "emoji": "🌙"}
+  ],
+  "phrases": [
+    {"id": "p1-hola", "es": "Hola.", "ja": "こんにちは", "yomi": "オラ", "cat": "あいさつ", "emoji": "👋"},
+    {"id": "p1-buenos-dias", "es": "Buenos días.", "ja": "おはようございます", "yomi": "ブエノス ディアス", "cat": "あいさつ", "emoji": "🌅"},
+    {"id": "p1-buenas-tardes", "es": "Buenas tardes.", "ja": "こんにちは（午後）", "yomi": "ブエナス タルデス", "cat": "あいさつ", "emoji": "🌇"},
+    {"id": "p1-buenas-noches", "es": "Buenas noches.", "ja": "こんばんは／おやすみ", "yomi": "ブエナス ノチェス", "cat": "あいさつ", "emoji": "🌙"},
+    {"id": "p1-adios", "es": "Adiós.", "ja": "さようなら", "yomi": "アディオス", "cat": "あいさつ", "emoji": "🚶"},
+    {"id": "p1-hasta-luego", "es": "Hasta luego.", "ja": "またね", "yomi": "アスタ ルエゴ", "cat": "あいさつ", "emoji": "🙌"},
+    {"id": "p1-por-favor", "es": "Por favor.", "ja": "お願いします", "yomi": "ポル ファボール", "cat": "あいさつ", "emoji": "🙏"},
+    {"id": "p1-gracias", "es": "Gracias.", "ja": "ありがとう", "yomi": "グラシアス", "cat": "あいさつ", "emoji": "💐"},
+    {"id": "p1-de-nada", "es": "De nada.", "ja": "どういたしまして", "yomi": "デ ナダ", "cat": "あいさつ", "emoji": "😊"},
+    {"id": "p1-perdon", "es": "Perdón.", "ja": "すみません／ごめんなさい", "yomi": "ペルドン", "cat": "あいさつ", "emoji": "🙇"},
+    {"id": "p1-como-estas", "es": "¿Cómo estás?", "ja": "元気？", "yomi": "コモ エスタス", "cat": "あいさつ", "emoji": "🤗"},
+    {"id": "p1-bien-gracias", "es": "Bien, gracias. ¿Y tú?", "ja": "元気です。あなたは？", "yomi": "ビエン グラシアス イ トゥ", "cat": "あいさつ", "emoji": "👍"},
+    {"id": "p1-si", "es": "Sí.", "ja": "はい", "yomi": "シ", "cat": "あいさつ", "emoji": "⭕"},
+    {"id": "p1-no", "es": "No.", "ja": "いいえ", "yomi": "ノ", "cat": "あいさつ", "emoji": "❌"},
+
+    {"id": "p1-me-llamo-yuta", "es": "Me llamo Yuta.", "ja": "私の名前はユタです", "yomi": "メ ジャモ ユタ", "cat": "自己紹介", "emoji": "📛"},
+    {"id": "p1-soy-de-japon", "es": "Soy de Japón.", "ja": "日本から来ました", "yomi": "ソイ デ ハポン", "cat": "自己紹介", "emoji": "🇯🇵"},
+    {"id": "p1-mucho-gusto", "es": "Mucho gusto.", "ja": "はじめまして", "yomi": "ムーチョ グスト", "cat": "自己紹介", "emoji": "🤝"},
+    {"id": "p1-hablo-un-poco", "es": "Hablo un poco de español.", "ja": "スペイン語を少し話します", "yomi": "アブロ ウン ポコ デ エスパニョール", "cat": "自己紹介", "emoji": "🗣️"},
+    {"id": "p1-no-entiendo", "es": "No entiendo.", "ja": "わかりません", "yomi": "ノ エンティエンド", "cat": "自己紹介", "emoji": "🤔"},
+    {"id": "p1-puede-repetir", "es": "¿Puede repetir, por favor?", "ja": "もう一度お願いします", "yomi": "プエデ レペティル ポル ファボール", "cat": "自己紹介", "emoji": "🔁"},
+    {"id": "p1-mas-despacio", "es": "Más despacio, por favor.", "ja": "もっとゆっくりお願いします", "yomi": "マス デスパシオ ポル ファボール", "cat": "自己紹介", "emoji": "🐢"},
+    {"id": "p1-como-se-dice", "es": "¿Cómo se dice esto en español?", "ja": "これはスペイン語で何と言いますか", "yomi": "コモ セ ディセ エスト エン エスパニョール", "cat": "自己紹介", "emoji": "❓"},
+    {"id": "p1-habla-ingles", "es": "¿Habla inglés?", "ja": "英語を話せますか", "yomi": "アブラ イングレス", "cat": "自己紹介", "emoji": "🇺🇸"},
+    {"id": "p1-como-te-llamas", "es": "¿Cómo te llamas?", "ja": "名前は何？", "yomi": "コモ テ ジャマス", "cat": "自己紹介", "emoji": "🙂"},
+    {"id": "p1-de-donde-eres", "es": "¿De dónde eres?", "ja": "どこから来たの？", "yomi": "デ ドンデ エレス", "cat": "自己紹介", "emoji": "🌎"},
+    {"id": "p1-cuantos-anos", "es": "¿Cuántos años tienes?", "ja": "何歳？", "yomi": "クアントス アニョス ティエネス", "cat": "自己紹介", "emoji": "🎂"},
+    {"id": "p1-igualmente", "es": "Igualmente.", "ja": "こちらこそ", "yomi": "イグアルメンテ", "cat": "自己紹介", "emoji": "😄"},
+
+    {"id": "p1-uno-dos-tres", "es": "uno, dos, tres", "ja": "1、2、3", "yomi": "ウノ ドス トレス", "cat": "数", "emoji": "🔢"},
+    {"id": "p1-cuatro-cinco-seis", "es": "cuatro, cinco, seis", "ja": "4、5、6", "yomi": "クアトロ シンコ セイス", "cat": "数", "emoji": "✋"},
+    {"id": "p1-siete-a-diez", "es": "siete, ocho, nueve, diez", "ja": "7、8、9、10", "yomi": "シエテ オチョ ヌエベ ディエス", "cat": "数", "emoji": "🔟"}
+  ],
+  "patterns": [
+    {
+      "id": "pt1-soy",
+      "es": "Soy ___.",
+      "ja": "私は〜です",
+      "note": "後ろに国の人・仕事・名前を入れるだけ。「〜から来た」は Soy de ＋ 国。japonés／japonesa のように男女で形が変わる語もある",
+      "emoji": "🙋",
+      "drills": [
+        {"ja": "私は日本人です（男性）", "es": "Soy japonés.", "yomi": "ソイ ハポネス", "accept": ["Yo soy japonés."]},
+        {"ja": "私は日本人です（女性）", "es": "Soy japonesa.", "yomi": "ソイ ハポネサ", "accept": ["Yo soy japonesa."]},
+        {"ja": "私はユタです", "es": "Soy Yuta.", "yomi": "ソイ ユタ", "accept": ["Yo soy Yuta."]},
+        {"ja": "私はユーチューバーです", "es": "Soy youtuber.", "yomi": "ソイ ジュトゥベル", "accept": ["Yo soy youtuber."]},
+        {"ja": "私は学生です", "es": "Soy estudiante.", "yomi": "ソイ エストゥディアンテ", "accept": ["Yo soy estudiante."]},
+        {"ja": "私は先生です（男性）", "es": "Soy maestro.", "yomi": "ソイ マエストロ", "accept": ["Yo soy maestro.", "Soy profesor."]},
+        {"ja": "私は医者です", "es": "Soy doctor.", "yomi": "ソイ ドクトル", "accept": ["Yo soy doctor.", "Soy médico."]},
+        {"ja": "私はエンジニアです", "es": "Soy ingeniero.", "yomi": "ソイ インヘニエロ", "accept": ["Yo soy ingeniero."]},
+        {"ja": "私は料理人です", "es": "Soy cocinero.", "yomi": "ソイ コシネロ", "accept": ["Yo soy cocinero."]},
+        {"ja": "日本から来ました", "es": "Soy de Japón.", "yomi": "ソイ デ ハポン", "accept": ["Yo soy de Japón."]},
+        {"ja": "東京から来ました", "es": "Soy de Tokio.", "yomi": "ソイ デ トキオ", "accept": ["Yo soy de Tokio.", "Soy de Tokyo."]},
+        {"ja": "私はディエゴの友だちです", "es": "Soy amigo de Diego.", "yomi": "ソイ アミゴ デ ディエゴ", "accept": ["Yo soy amigo de Diego.", "Soy el amigo de Diego."]}
+      ]
+    },
+    {
+      "id": "pt1-me-llamo",
+      "es": "Me llamo ___.",
+      "ja": "私の名前は〜です",
+      "note": "後ろに名前を入れるだけ。llamo は「ジャモ」と読む。Mi nombre es 〜 でも通じる",
+      "emoji": "📛",
+      "drills": [
+        {"ja": "私の名前はユタです", "es": "Me llamo Yuta.", "yomi": "メ ジャモ ユタ", "accept": ["Yo me llamo Yuta.", "Mi nombre es Yuta."]},
+        {"ja": "私の名前はアナです", "es": "Me llamo Ana.", "yomi": "メ ジャモ アナ", "accept": ["Yo me llamo Ana.", "Mi nombre es Ana."]},
+        {"ja": "私の名前はディエゴです", "es": "Me llamo Diego.", "yomi": "メ ジャモ ディエゴ", "accept": ["Yo me llamo Diego.", "Mi nombre es Diego."]},
+        {"ja": "私の名前はカルロスです", "es": "Me llamo Carlos.", "yomi": "メ ジャモ カルロス", "accept": ["Yo me llamo Carlos.", "Mi nombre es Carlos."]},
+        {"ja": "私の名前はマリアです", "es": "Me llamo María.", "yomi": "メ ジャモ マリア", "accept": ["Yo me llamo María.", "Mi nombre es María."]},
+        {"ja": "私の名前はソフィアです", "es": "Me llamo Sofía.", "yomi": "メ ジャモ ソフィア", "accept": ["Yo me llamo Sofía.", "Mi nombre es Sofía."]},
+        {"ja": "私の名前はホセです", "es": "Me llamo José.", "yomi": "メ ジャモ ホセ", "accept": ["Yo me llamo José.", "Mi nombre es José."]},
+        {"ja": "私の名前はルイスです", "es": "Me llamo Luis.", "yomi": "メ ジャモ ルイス", "accept": ["Yo me llamo Luis.", "Mi nombre es Luis."]},
+        {"ja": "私の名前はマリアナです", "es": "Me llamo Mariana.", "yomi": "メ ジャモ マリアナ", "accept": ["Yo me llamo Mariana.", "Mi nombre es Mariana."]},
+        {"ja": "私の名前はケンタです", "es": "Me llamo Kenta.", "yomi": "メ ジャモ ケンタ", "accept": ["Yo me llamo Kenta.", "Mi nombre es Kenta."]},
+        {"ja": "私の名前はタケシです", "es": "Me llamo Takeshi.", "yomi": "メ ジャモ タケシ", "accept": ["Yo me llamo Takeshi.", "Mi nombre es Takeshi."]}
+      ]
+    },
+    {
+      "id": "pt1-tengo-anos",
+      "es": "Tengo ___ años.",
+      "ja": "私は〜歳です",
+      "note": "スペイン語では「〜年を持っている」と言う。真ん中の数を入れ替えるだけ。31〜99 は treinta y uno のように y でつなぐ",
+      "emoji": "🎂",
+      "drills": [
+        {"ja": "私は20歳です", "es": "Tengo veinte años.", "yomi": "テンゴ ベインテ アニョス", "accept": ["Yo tengo veinte años."]},
+        {"ja": "私は30歳です", "es": "Tengo treinta años.", "yomi": "テンゴ トレインタ アニョス", "accept": ["Yo tengo treinta años."]},
+        {"ja": "私は18歳です", "es": "Tengo dieciocho años.", "yomi": "テンゴ ディエシオチョ アニョス", "accept": ["Yo tengo dieciocho años."]},
+        {"ja": "私は15歳です", "es": "Tengo quince años.", "yomi": "テンゴ キンセ アニョス", "accept": ["Yo tengo quince años."]},
+        {"ja": "私は12歳です", "es": "Tengo doce años.", "yomi": "テンゴ ドセ アニョス", "accept": ["Yo tengo doce años."]},
+        {"ja": "私は19歳です", "es": "Tengo diecinueve años.", "yomi": "テンゴ ディエシヌエベ アニョス", "accept": ["Yo tengo diecinueve años."]},
+        {"ja": "私は25歳です", "es": "Tengo veinticinco años.", "yomi": "テンゴ ベインティシンコ アニョス", "accept": ["Yo tengo veinticinco años."]},
+        {"ja": "私は40歳です", "es": "Tengo cuarenta años.", "yomi": "テンゴ クアレンタ アニョス", "accept": ["Yo tengo cuarenta años."]},
+        {"ja": "私は33歳です", "es": "Tengo treinta y tres años.", "yomi": "テンゴ トレインタ イ トレス アニョス", "accept": ["Yo tengo treinta y tres años."]},
+        {"ja": "私は50歳です", "es": "Tengo cincuenta años.", "yomi": "テンゴ シンクエンタ アニョス", "accept": ["Yo tengo cincuenta años."]},
+        {"ja": "私は60歳です", "es": "Tengo sesenta años.", "yomi": "テンゴ セセンタ アニョス", "accept": ["Yo tengo sesenta años."]},
+        {"ja": "私は100歳です", "es": "Tengo cien años.", "yomi": "テンゴ シエン アニョス", "accept": ["Yo tengo cien años."]}
+      ]
+    }
+  ],
+  "listening": [
+    {"id": "l1-01", "audio_es": "Buenos días.", "ja": "おはようございます", "choices": ["おはようございます", "こんにちは（午後）", "こんばんは", "さようなら"]},
+    {"id": "l1-02", "audio_es": "Mucho gusto.", "ja": "はじめまして", "choices": ["はじめまして", "ありがとう", "どういたしまして", "またね"]},
+    {"id": "l1-03", "audio_es": "¿Cómo te llamas?", "ja": "名前は何？", "choices": ["名前は何？", "元気？", "何歳？", "どこから来たの？"]},
+    {"id": "l1-04", "audio_es": "¿De dónde eres?", "ja": "どこから来たの？", "choices": ["どこから来たの？", "名前は何？", "どこに行くの？", "何歳？"]},
+    {"id": "l1-05", "audio_es": "Tengo quince años.", "ja": "15歳です", "choices": ["15歳です", "50歳です", "5歳です", "14歳です"]},
+    {"id": "l1-06", "audio_es": "Tengo doce años.", "ja": "12歳です", "choices": ["12歳です", "2歳です", "20歳です", "13歳です"]},
+    {"id": "l1-07", "audio_es": "Son sesenta pesos.", "ja": "60ペソです", "choices": ["60ペソです", "70ペソです", "16ペソです", "6ペソです"]},
+    {"id": "l1-08", "audio_es": "Su habitación es la trece.", "ja": "お部屋は13号室です", "choices": ["お部屋は13号室です", "お部屋は30号室です", "お部屋は3号室です", "お部屋は12号室です"]},
+    {"id": "l1-09", "audio_es": "Hasta luego.", "ja": "またね", "choices": ["またね", "さようなら", "おやすみ", "お願いします"]},
+    {"id": "l1-10", "audio_es": "¿Habla español?", "ja": "スペイン語を話せますか", "choices": ["スペイン語を話せますか", "英語を話せますか", "日本語を話せますか", "スペイン語を少し話します"]},
+    {"id": "l1-11", "audio_es": "Más despacio, por favor.", "ja": "もっとゆっくりお願いします", "choices": ["もっとゆっくりお願いします", "もう一度お願いします", "わかりません", "もっと大きな声でお願いします"]},
+    {"id": "l1-12", "audio_es": "Tengo dos hermanos.", "ja": "兄弟が2人います", "choices": ["兄弟が2人います", "兄弟が3人います", "兄弟が12人います", "子どもが2人います"]},
+    {"id": "l1-13", "audio_es": "Son noventa pesos.", "ja": "90ペソです", "choices": ["90ペソです", "19ペソです", "9ペソです", "80ペソです"]},
+    {"id": "l1-14", "kind": "reply", "audio_es": "¿Cómo se llama?", "ja": "お名前は？",
+     "choices": ["Me llamo Yuta.", "Tengo treinta años.", "Soy de Japón.", "Muy bien, gracias."],
+     "answer": "Me llamo Yuta.",
+     "choices_ja": ["私の名前はユタです", "30歳です", "日本から来ました", "とても元気です、ありがとう"]},
+    {"id": "l1-15", "kind": "reply", "audio_es": "¿De dónde es usted?", "ja": "どちらからいらっしゃいましたか",
+     "choices": ["Soy de Japón.", "Me llamo Japón.", "Tengo treinta años.", "De nada."],
+     "answer": "Soy de Japón.",
+     "choices_ja": ["日本から来ました", "私の名前は日本です", "30歳です", "どういたしまして"]},
+    {"id": "l1-16", "kind": "reply", "audio_es": "¿Cuántos años tienes?", "ja": "何歳？",
+     "choices": ["Tengo treinta años.", "Tengo dos hermanos.", "Son treinta pesos.", "Soy de Japón."],
+     "answer": "Tengo treinta años.",
+     "choices_ja": ["30歳です", "兄弟が2人います", "30ペソです", "日本から来ました"]},
+    {"id": "l1-17", "kind": "reply", "audio_es": "¡Muchas gracias!", "ja": "どうもありがとう！",
+     "choices": ["De nada.", "Por favor.", "Perdón.", "No entiendo."],
+     "answer": "De nada.",
+     "choices_ja": ["どういたしまして", "お願いします", "すみません", "わかりません"]},
+    {"id": "l1-18", "kind": "reply", "audio_es": "Buenos días. ¿Cómo está?", "ja": "おはようございます。お元気ですか",
+     "choices": ["Bien, gracias. ¿Y usted?", "Me llamo Yuta. ¿Y usted?", "Hasta luego.", "Soy de Japón."],
+     "answer": "Bien, gracias. ¿Y usted?",
+     "choices_ja": ["元気です、ありがとう。あなたは？", "私の名前はユタです。あなたは？", "またね", "日本から来ました"]},
+    {"id": "l1-19", "kind": "reply", "audio_es": "Perdón, ¿habla español?", "ja": "すみません、スペイン語を話せますか",
+     "choices": ["Hablo un poco de español.", "¿Habla inglés?", "Tengo veinte años.", "De nada."],
+     "answer": "Hablo un poco de español.",
+     "choices_ja": ["スペイン語を少し話します", "英語を話せますか", "20歳です", "どういたしまして"]},
+    {"id": "l1-20", "kind": "reply", "audio_es": "¡Buenas noches! Bienvenido al hotel.", "ja": "こんばんは！ホテルへようこそ",
+     "choices": ["Buenas noches.", "Buenos días.", "Adiós.", "De nada."],
+     "answer": "Buenas noches.",
+     "choices_ja": ["こんばんは", "おはようございます", "さようなら", "どういたしまして"]}
+  ],
+  "missions": [
+    {
+      "id": "m-plaza",
+      "title": "広場で友だちになる",
+      "npc": "広場で会った若者",
+      "char": "chavo",
+      "steps": [
+        {"npc_es": "¡Hola! ¿Qué onda? ¿Cómo estás?", "npc_ja": "やあ！どうも！元気？",
+         "replies": [
+           {"es": "Hola. Bien, gracias. ¿Y tú?", "ja": "こんにちは。元気だよ、ありがとう。きみは？", "yomi": "オラ ビエン グラシアス イ トゥ", "next": 1, "accept": ["Bien, gracias. ¿Y tú?", "Hola. Bien. ¿Y tú?"]},
+           {"es": "Tengo treinta años.", "ja": "30歳です", "yomi": "テンゴ トレインタ アニョス", "bad": true, "react_es": "¿Mande?", "react_ja": "え？なんて？"}
+         ]},
+        {"npc_es": "Muy bien. Me llamo Diego. ¿Cómo te llamas?", "npc_ja": "元気だよ。ぼくはディエゴ。きみの名前は？",
+         "replies": [
+           {"es": "Me llamo Yuta.", "ja": "ぼくの名前はユタです", "yomi": "メ ジャモ ユタ", "next": 2, "accept": ["Soy Yuta.", "Mi nombre es Yuta.", "Yo me llamo Yuta."]},
+           {"es": "Adiós.", "ja": "さようなら", "yomi": "アディオス", "bad": true, "react_es": "¿Mande? ¿Ya te vas?", "react_ja": "え？もう行っちゃうの？"}
+         ]},
+        {"npc_es": "¡Mucho gusto, Yuta! ¿De dónde eres?", "npc_ja": "はじめまして、ユタ！どこから来たの？",
+         "replies": [
+           {"es": "Mucho gusto. Soy de Japón.", "ja": "はじめまして。日本から来たよ", "yomi": "ムーチョ グスト ソイ デ ハポン", "next": 3, "accept": ["Soy de Japón.", "Igualmente. Soy de Japón."]},
+           {"es": "De nada.", "ja": "どういたしまして", "yomi": "デ ナダ", "bad": true, "react_es": "¿Mande?", "react_ja": "え？なんて？"}
+         ]},
+        {"npc_es": "¡Japón! ¡Qué padre! ¿Cuántos años tienes?", "npc_ja": "日本！いいね！何歳？",
+         "replies": [
+           {"es": "Tengo treinta años.", "ja": "30歳だよ", "yomi": "テンゴ トレインタ アニョス", "next": 4, "accept": ["Tengo 30 años.", "Yo tengo treinta años."]},
+           {"es": "Buenas noches.", "ja": "こんばんは／おやすみ", "yomi": "ブエナス ノチェス", "bad": true, "react_es": "¿Mande? ¡Todavía es de día!", "react_ja": "え？まだ昼だよ！"}
+         ]},
+        {"npc_es": "Yo tengo veintidós. ¿Eres estudiante?", "npc_ja": "ぼくは22歳。きみは学生？",
+         "replies": [
+           {"es": "No, soy youtuber.", "ja": "ううん、ユーチューバーだよ", "yomi": "ノ ソイ ジュトゥベル", "next": 5, "accept": ["Soy youtuber.", "No. Soy youtuber."]},
+           {"es": "Sí, soy estudiante de español.", "ja": "うん、スペイン語の学生だよ", "yomi": "シ ソイ エストゥディアンテ デ エスパニョール", "next": 6, "accept": ["Sí, soy estudiante.", "Soy estudiante de español."]},
+           {"es": "Me llamo Japón.", "ja": "私の名前は日本です", "yomi": "メ ジャモ ハポン", "bad": true, "react_es": "¿Mande? ¿Te llamas Japón?", "react_ja": "え？名前が日本なの？"}
+         ]},
+        {"npc_es": "¡Órale, qué padre! ¿Hablas español en tus videos?", "npc_ja": "おお、すごい！動画でスペイン語を話すの？",
+         "replies": [
+           {"es": "Sí, hablo un poco de español.", "ja": "うん、スペイン語を少し話すよ", "yomi": "シ アブロ ウン ポコ デ エスパニョール", "next": 6, "accept": ["Hablo un poco de español.", "Sí, un poco."]},
+           {"es": "No entiendo. Más despacio, por favor.", "ja": "わからない。もっとゆっくりお願い", "yomi": "ノ エンティエンド マス デスパシオ ポル ファボール", "next": 6, "accept": ["No entiendo.", "Más despacio, por favor."]},
+           {"es": "Tengo doce años.", "ja": "12歳です", "yomi": "テンゴ ドセ アニョス", "bad": true, "react_es": "¿Mande? ¿Doce?", "react_ja": "え？12歳？"}
+         ]},
+        {"npc_es": "¡Qué bien! Bueno, me voy. ¡Hasta luego, Yuta!", "npc_ja": "いいね！じゃあ、行くね。またね、ユタ！",
+         "replies": [
+           {"es": "Hasta luego, Diego.", "ja": "またね、ディエゴ", "yomi": "アスタ ルエゴ ディエゴ", "next": null, "accept": ["Hasta luego.", "¡Hasta luego!"]},
+           {"es": "Adiós. Gracias.", "ja": "さようなら。ありがとう", "yomi": "アディオス グラシアス", "next": null, "accept": ["Adiós.", "Gracias. Adiós."]},
+           {"es": "Por favor.", "ja": "お願いします", "yomi": "ポル ファボール", "bad": true, "react_es": "¿Mande?", "react_ja": "え？なんて？"}
+         ]}
+      ]
+    },
+    {
+      "id": "m-hotel",
+      "title": "ホテルのチェックイン",
+      "npc": "ホテルの受付",
+      "char": "recepcionista",
+      "steps": [
+        {"npc_es": "Buenas noches. Bienvenido al Hotel Sol.", "npc_ja": "こんばんは。ホテル・ソルへようこそ",
+         "replies": [
+           {"es": "Buenas noches. Tengo una reservación.", "ja": "こんばんは。予約しています", "yomi": "ブエナス ノチェス テンゴ ウナ レセルバシオン", "next": 1, "accept": ["Tengo una reservación.", "Buenas noches. Tengo reservación."]},
+           {"es": "Buenas noches. Me llamo Yuta.", "ja": "こんばんは。ユタといいます", "yomi": "ブエナス ノチェス メ ジャモ ユタ", "next": 2, "accept": ["Me llamo Yuta.", "Buenas noches. Soy Yuta."]},
+           {"es": "Buenos días.", "ja": "おはようございます", "yomi": "ブエノス ディアス", "bad": true, "react_es": "¿Mande? Ya es de noche.", "react_ja": "え？もう夜ですよ"}
+         ]},
+        {"npc_es": "Muy bien. ¿Cómo se llama?", "npc_ja": "かしこまりました。お名前は？",
+         "replies": [
+           {"es": "Me llamo Yuta.", "ja": "ユタといいます", "yomi": "メ ジャモ ユタ", "next": 2, "accept": ["Soy Yuta.", "Mi nombre es Yuta."]},
+           {"es": "Tengo treinta años.", "ja": "30歳です", "yomi": "テンゴ トレインタ アニョス", "bad": true, "react_es": "¿Mande?", "react_ja": "え？なんて？"}
+         ]},
+        {"npc_es": "Gracias, señor. Su pasaporte, por favor.", "npc_ja": "ありがとうございます。パスポートをお願いします",
+         "replies": [
+           {"es": "Sí, aquí tiene.", "ja": "はい、どうぞ", "yomi": "シ アキ ティエネ", "next": 4, "accept": ["Aquí tiene.", "Sí. Aquí está."]},
+           {"es": "Perdón. ¿Puede repetir, por favor?", "ja": "すみません。もう一度お願いします", "yomi": "ペルドン プエデ レペティル ポル ファボール", "next": 3, "accept": ["¿Puede repetir, por favor?", "Perdón, no entiendo."]},
+           {"es": "De nada.", "ja": "どういたしまして", "yomi": "デ ナダ", "bad": true, "react_es": "¿Mande?", "react_ja": "え？なんて？"}
+         ]},
+        {"npc_es": "Claro. Su pa-sa-por-te, por favor.", "npc_ja": "はい。パ・ス・ポー・ト をお願いします",
+         "replies": [
+           {"es": "Ah, sí. Aquí tiene.", "ja": "あ、はい。どうぞ", "yomi": "ア シ アキ ティエネ", "next": 4, "accept": ["Aquí tiene.", "Sí, aquí tiene."]},
+           {"es": "Hasta luego.", "ja": "またね", "yomi": "アスタ ルエゴ", "bad": true, "react_es": "¿Mande? ¿Ya se va?", "react_ja": "え？もうお帰りですか？"}
+         ]},
+        {"npc_es": "Gracias. ¿Es usted de Japón?", "npc_ja": "ありがとうございます。日本の方ですか？",
+         "replies": [
+           {"es": "Sí, soy de Japón.", "ja": "はい、日本から来ました", "yomi": "シ ソイ デ ハポン", "next": 5, "accept": ["Soy de Japón.", "Sí."]},
+           {"es": "Sí, soy japonés.", "ja": "はい、日本人です", "yomi": "シ ソイ ハポネス", "next": 5, "accept": ["Soy japonés."]},
+           {"es": "No, gracias.", "ja": "いいえ、けっこうです", "yomi": "ノ グラシアス", "bad": true, "react_es": "¿Mande? Su pasaporte dice Japón.", "react_ja": "え？パスポートには日本とありますが"}
+         ]},
+        {"npc_es": "Muy bien. Su habitación es la doce. ¡Buenas noches!", "npc_ja": "かしこまりました。お部屋は12号室です。おやすみなさいませ！",
+         "replies": [
+           {"es": "Muchas gracias. Buenas noches.", "ja": "ありがとうございます。おやすみなさい", "yomi": "ムーチャス グラシアス ブエナス ノチェス", "next": null, "accept": ["Gracias. Buenas noches.", "Muchas gracias."]},
+           {"es": "Gracias. Hasta luego.", "ja": "ありがとう。ではまた", "yomi": "グラシアス アスタ ルエゴ", "next": null, "accept": ["Gracias.", "Hasta luego."]},
+           {"es": "Tengo doce años.", "ja": "12歳です", "yomi": "テンゴ ドセ アニョス", "bad": true, "react_es": "¿Mande? Su habitación es la doce.", "react_ja": "え？お部屋が12号室ですよ"}
+         ]}
+      ]
+    }
+  ]
+}

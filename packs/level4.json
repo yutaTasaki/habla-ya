@@ -1,0 +1,2081 @@
+{
+ "level": 4,
+ "title": "できる・したい・好き",
+ "words": [
+  {
+   "id": "w4-comer",
+   "es": "comer",
+   "ja": "食べる",
+   "yomi": "コメル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🍽️"
+  },
+  {
+   "id": "w4-beber",
+   "es": "beber",
+   "ja": "飲む",
+   "yomi": "ベベル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🥤"
+  },
+  {
+   "id": "w4-ver",
+   "es": "ver",
+   "ja": "見る",
+   "yomi": "ベル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "👀"
+  },
+  {
+   "id": "w4-hablar",
+   "es": "hablar",
+   "ja": "話す",
+   "yomi": "アブラル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🗣️"
+  },
+  {
+   "id": "w4-bailar",
+   "es": "bailar",
+   "ja": "踊る",
+   "yomi": "バイラル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "💃"
+  },
+  {
+   "id": "w4-nadar",
+   "es": "nadar",
+   "ja": "泳ぐ",
+   "yomi": "ナダル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "🏊"
+  },
+  {
+   "id": "w4-tomar-fotos",
+   "es": "tomar fotos",
+   "ja": "写真を撮る",
+   "yomi": "トマル フォトス",
+   "tags": [
+    "動詞",
+    "動画づくり"
+   ],
+   "emoji": "📷"
+  },
+  {
+   "id": "w4-grabar",
+   "es": "grabar",
+   "ja": "録画する・撮る",
+   "yomi": "グラバル",
+   "tags": [
+    "動詞",
+    "動画づくり"
+   ],
+   "emoji": "🎥"
+  },
+  {
+   "id": "w4-pagar",
+   "es": "pagar",
+   "ja": "払う",
+   "yomi": "パガル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "💳"
+  },
+  {
+   "id": "w4-ayudar",
+   "es": "ayudar",
+   "ja": "手伝う・助ける",
+   "yomi": "アユダル",
+   "tags": [
+    "動詞",
+    "困ったとき"
+   ],
+   "emoji": "🤝"
+  },
+  {
+   "id": "w4-cantar",
+   "es": "cantar",
+   "ja": "歌う",
+   "yomi": "カンタル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "🎤"
+  },
+  {
+   "id": "w4-caminar",
+   "es": "caminar",
+   "ja": "歩く",
+   "yomi": "カミナル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🚶‍♂️"
+  },
+  {
+   "id": "w4-correr",
+   "es": "correr",
+   "ja": "走る",
+   "yomi": "コレル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "🏃"
+  },
+  {
+   "id": "w4-jugar",
+   "es": "jugar",
+   "ja": "遊ぶ・（スポーツを）する",
+   "yomi": "フガル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "⚽"
+  },
+  {
+   "id": "w4-leer",
+   "es": "leer",
+   "ja": "読む",
+   "yomi": "レエル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "📖"
+  },
+  {
+   "id": "w4-escribir",
+   "es": "escribir",
+   "ja": "書く",
+   "yomi": "エスクリビル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "✍️"
+  },
+  {
+   "id": "w4-escuchar",
+   "es": "escuchar",
+   "ja": "聞く",
+   "yomi": "エスクチャル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🎧"
+  },
+  {
+   "id": "w4-aprender",
+   "es": "aprender",
+   "ja": "習う・学ぶ",
+   "yomi": "アプレンデル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "📚"
+  },
+  {
+   "id": "w4-viajar",
+   "es": "viajar",
+   "ja": "旅行する",
+   "yomi": "ビアハル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "✈️"
+  },
+  {
+   "id": "w4-cocinar",
+   "es": "cocinar",
+   "ja": "料理する",
+   "yomi": "コシナル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "🍳"
+  },
+  {
+   "id": "w4-dormir",
+   "es": "dormir",
+   "ja": "寝る",
+   "yomi": "ドルミル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "😴"
+  },
+  {
+   "id": "w4-descansar",
+   "es": "descansar",
+   "ja": "休む",
+   "yomi": "デスカンサル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🛋️"
+  },
+  {
+   "id": "w4-entrar",
+   "es": "entrar",
+   "ja": "入る",
+   "yomi": "エントラル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🚪"
+  },
+  {
+   "id": "w4-salir",
+   "es": "salir",
+   "ja": "出る・出かける",
+   "yomi": "サリル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🏃‍♀️"
+  },
+  {
+   "id": "w4-probar",
+   "es": "probar",
+   "ja": "ためす・味見する",
+   "yomi": "プロバル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "😋"
+  },
+  {
+   "id": "w4-usar",
+   "es": "usar",
+   "ja": "使う",
+   "yomi": "ウサル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🛠️"
+  },
+  {
+   "id": "w4-abrir",
+   "es": "abrir",
+   "ja": "開ける",
+   "yomi": "アブリル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "📂"
+  },
+  {
+   "id": "w4-cerrar",
+   "es": "cerrar",
+   "ja": "閉める",
+   "yomi": "セラル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🔒"
+  },
+  {
+   "id": "w4-llamar",
+   "es": "llamar",
+   "ja": "呼ぶ・電話する",
+   "yomi": "ジャマル",
+   "tags": [
+    "動詞",
+    "困ったとき"
+   ],
+   "emoji": "📞"
+  },
+  {
+   "id": "w4-esperar",
+   "es": "esperar",
+   "ja": "待つ",
+   "yomi": "エスペラル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "⏳"
+  },
+  {
+   "id": "w4-manejar",
+   "es": "manejar",
+   "ja": "運転する",
+   "yomi": "マネハル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🚗"
+  },
+  {
+   "id": "w4-subir",
+   "es": "subir",
+   "ja": "上がる・（動画を）アップする",
+   "yomi": "スビル",
+   "tags": [
+    "動詞",
+    "動画づくり"
+   ],
+   "emoji": "⬆️"
+  },
+  {
+   "id": "w4-editar",
+   "es": "editar",
+   "ja": "編集する",
+   "yomi": "エディタル",
+   "tags": [
+    "動詞",
+    "動画づくり"
+   ],
+   "emoji": "🎞️"
+  },
+  {
+   "id": "w4-entender",
+   "es": "entender",
+   "ja": "わかる・理解する",
+   "yomi": "エンテンデル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "💡"
+  },
+  {
+   "id": "w4-repetir",
+   "es": "repetir",
+   "ja": "くり返す",
+   "yomi": "レペティル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🔁"
+  },
+  {
+   "id": "w4-hacer",
+   "es": "hacer",
+   "ja": "する・作る",
+   "yomi": "アセル",
+   "tags": [
+    "動詞"
+   ],
+   "emoji": "🔨"
+  },
+  {
+   "id": "w4-tocar",
+   "es": "tocar",
+   "ja": "（楽器を）弾く・さわる",
+   "yomi": "トカル",
+   "tags": [
+    "動詞",
+    "趣味"
+   ],
+   "emoji": "🎸"
+  },
+  {
+   "id": "w4-futbol",
+   "es": "el fútbol",
+   "ja": "サッカー",
+   "yomi": "エル フトボル",
+   "tags": [
+    "趣味"
+   ],
+   "emoji": "⚽"
+  },
+  {
+   "id": "w4-musica",
+   "es": "la música",
+   "ja": "音楽",
+   "yomi": "ラ ムシカ",
+   "tags": [
+    "趣味"
+   ],
+   "emoji": "🎶"
+  },
+  {
+   "id": "w4-cine",
+   "es": "el cine",
+   "ja": "映画館・映画",
+   "yomi": "エル シネ",
+   "tags": [
+    "趣味"
+   ],
+   "emoji": "🎬"
+  },
+  {
+   "id": "w4-videojuegos",
+   "es": "los videojuegos",
+   "ja": "テレビゲーム",
+   "yomi": "ロス ビデオフエゴス",
+   "tags": [
+    "趣味"
+   ],
+   "emoji": "🎮"
+  },
+  {
+   "id": "w4-guitarra",
+   "es": "la guitarra",
+   "ja": "ギター",
+   "yomi": "ラ ギタラ",
+   "tags": [
+    "趣味"
+   ],
+   "emoji": "🎸"
+  },
+  {
+   "id": "w4-camara",
+   "es": "la cámara",
+   "ja": "カメラ",
+   "yomi": "ラ カマラ",
+   "tags": [
+    "動画づくり"
+   ],
+   "emoji": "📸"
+  },
+  {
+   "id": "w4-canal",
+   "es": "el canal",
+   "ja": "（YouTube の）チャンネル",
+   "yomi": "エル カナル",
+   "tags": [
+    "動画づくり"
+   ],
+   "emoji": "📺"
+  },
+  {
+   "id": "w4-lucha-libre",
+   "es": "la lucha libre",
+   "ja": "ルチャリブレ（メキシコのプロレス）",
+   "yomi": "ラ ルチャ リブレ",
+   "tags": [
+    "趣味"
+   ],
+   "emoji": "🤼"
+  },
+  {
+   "id": "w4-cabeza",
+   "es": "la cabeza",
+   "ja": "頭",
+   "yomi": "ラ カベサ",
+   "tags": [
+    "体"
+   ],
+   "emoji": "🙆"
+  },
+  {
+   "id": "w4-estomago",
+   "es": "el estómago",
+   "ja": "おなか・胃",
+   "yomi": "エル エストマゴ",
+   "tags": [
+    "体"
+   ],
+   "emoji": "🤢"
+  },
+  {
+   "id": "w4-garganta",
+   "es": "la garganta",
+   "ja": "のど",
+   "yomi": "ラ ガルガンタ",
+   "tags": [
+    "体"
+   ],
+   "emoji": "😷"
+  },
+  {
+   "id": "w4-muela",
+   "es": "la muela",
+   "ja": "奥歯・歯",
+   "yomi": "ラ ムエラ",
+   "tags": [
+    "体"
+   ],
+   "emoji": "🦷"
+  },
+  {
+   "id": "w4-espalda",
+   "es": "la espalda",
+   "ja": "背中・腰",
+   "yomi": "ラ エスパルダ",
+   "tags": [
+    "体"
+   ],
+   "emoji": "🧍"
+  },
+  {
+   "id": "w4-pie",
+   "es": "el pie",
+   "ja": "足（足首から先）",
+   "yomi": "エル ピエ",
+   "tags": [
+    "体"
+   ],
+   "emoji": "🦶"
+  },
+  {
+   "id": "w4-mano",
+   "es": "la mano",
+   "ja": "手",
+   "yomi": "ラ マノ",
+   "tags": [
+    "体"
+   ],
+   "emoji": "✋"
+  },
+  {
+   "id": "w4-medicina",
+   "es": "la medicina",
+   "ja": "薬",
+   "yomi": "ラ メディシナ",
+   "tags": [
+    "薬・病気"
+   ],
+   "emoji": "💊"
+  },
+  {
+   "id": "w4-pastilla",
+   "es": "la pastilla",
+   "ja": "錠剤",
+   "yomi": "ラ パスティジャ",
+   "tags": [
+    "薬・病気"
+   ],
+   "emoji": "💊"
+  },
+  {
+   "id": "w4-fiebre",
+   "es": "la fiebre",
+   "ja": "熱",
+   "yomi": "ラ フィエブレ",
+   "tags": [
+    "薬・病気"
+   ],
+   "emoji": "🤒"
+  },
+  {
+   "id": "w4-tos",
+   "es": "la tos",
+   "ja": "せき",
+   "yomi": "ラ トス",
+   "tags": [
+    "薬・病気"
+   ],
+   "emoji": "😮‍💨"
+  },
+  {
+   "id": "w4-gripa",
+   "es": "la gripa",
+   "ja": "かぜ",
+   "yomi": "ラ グリパ",
+   "tags": [
+    "薬・病気"
+   ],
+   "emoji": "🤧"
+  },
+  {
+   "id": "w4-alergia",
+   "es": "la alergia",
+   "ja": "アレルギー",
+   "yomi": "ラ アレルヒア",
+   "tags": [
+    "薬・病気"
+   ],
+   "emoji": "🌼"
+  },
+  {
+   "id": "w4-medico",
+   "es": "el médico",
+   "ja": "医者",
+   "yomi": "エル メディコ",
+   "tags": [
+    "薬・病気",
+    "困ったとき"
+   ],
+   "emoji": "🧑‍⚕️"
+  },
+  {
+   "id": "w4-policia",
+   "es": "la policía",
+   "ja": "警察",
+   "yomi": "ラ ポリシア",
+   "tags": [
+    "困ったとき"
+   ],
+   "emoji": "👮"
+  },
+  {
+   "id": "w4-pasaporte",
+   "es": "el pasaporte",
+   "ja": "パスポート",
+   "yomi": "エル パサポルテ",
+   "tags": [
+    "困ったとき"
+   ],
+   "emoji": "🛂"
+  },
+  {
+   "id": "w4-cartera",
+   "es": "la cartera",
+   "ja": "財布",
+   "yomi": "ラ カルテラ",
+   "tags": [
+    "困ったとき"
+   ],
+   "emoji": "👛"
+  },
+  {
+   "id": "w4-mochila",
+   "es": "la mochila",
+   "ja": "リュック",
+   "yomi": "ラ モチラ",
+   "tags": [
+    "困ったとき"
+   ],
+   "emoji": "🎒"
+  },
+  {
+   "id": "w4-mucho",
+   "es": "mucho",
+   "ja": "とても・たくさん",
+   "yomi": "ムチョ",
+   "tags": [
+    "ことば"
+   ],
+   "emoji": "💯"
+  },
+  {
+   "id": "w4-tambien",
+   "es": "también",
+   "ja": "〜も",
+   "yomi": "タンビエン",
+   "tags": [
+    "ことば"
+   ],
+   "emoji": "➕"
+  },
+  {
+   "id": "w4-tampoco",
+   "es": "tampoco",
+   "ja": "〜もない",
+   "yomi": "タンポコ",
+   "tags": [
+    "ことば"
+   ],
+   "emoji": "🚫"
+  },
+  {
+   "id": "w4-manana",
+   "es": "mañana",
+   "ja": "明日",
+   "yomi": "マニャナ",
+   "tags": [
+    "ことば"
+   ],
+   "emoji": "📅"
+  },
+  {
+   "id": "w4-juntos",
+   "es": "juntos",
+   "ja": "いっしょに",
+   "yomi": "フントス",
+   "tags": [
+    "ことば"
+   ],
+   "emoji": "👫"
+  }
+ ],
+ "phrases": [
+  {
+   "id": "p4-ayuda",
+   "es": "¡Ayuda!",
+   "ja": "助けて！",
+   "yomi": "アユダ",
+   "cat": "困ったとき",
+   "emoji": "🆘"
+  },
+  {
+   "id": "p4-puede-ayudarme",
+   "es": "¿Puede ayudarme?",
+   "ja": "手伝ってもらえますか",
+   "yomi": "プエデ アユダルメ",
+   "cat": "困ったとき",
+   "emoji": "🙏"
+  },
+  {
+   "id": "p4-necesito-medico",
+   "es": "Necesito un médico.",
+   "ja": "医者が必要です",
+   "yomi": "ネセシト ウン メディコ",
+   "cat": "困ったとき",
+   "emoji": "🧑‍⚕️"
+  },
+  {
+   "id": "p4-no-me-siento-bien",
+   "es": "No me siento bien.",
+   "ja": "気分が悪いです",
+   "yomi": "ノ メ シエント ビエン",
+   "cat": "困ったとき",
+   "emoji": "🤢"
+  },
+  {
+   "id": "p4-perdi-pasaporte",
+   "es": "Perdí mi pasaporte.",
+   "ja": "パスポートをなくしました",
+   "yomi": "ペルディ ミ パサポルテ",
+   "cat": "困ったとき",
+   "emoji": "🛂"
+  },
+  {
+   "id": "p4-llame-policia",
+   "es": "Llame a la policía.",
+   "ja": "警察を呼んでください",
+   "yomi": "ジャメ ア ラ ポリシア",
+   "cat": "困ったとき",
+   "emoji": "🚓"
+  },
+  {
+   "id": "p4-me-puede-ayudar",
+   "es": "¿Me puede ayudar?",
+   "ja": "手伝ってもらえますか（よく使う言い方）",
+   "yomi": "メ プエデ アユダル",
+   "cat": "困ったとき",
+   "emoji": "🤝"
+  },
+  {
+   "id": "p4-me-duele-cabeza",
+   "es": "Me duele la cabeza.",
+   "ja": "頭が痛いです",
+   "yomi": "メ ドゥエレ ラ カベサ",
+   "cat": "困ったとき",
+   "emoji": "🤕"
+  },
+  {
+   "id": "p4-me-duele-estomago",
+   "es": "Me duele el estómago.",
+   "ja": "おなかが痛いです",
+   "yomi": "メ ドゥエレ エル エストマゴ",
+   "cat": "困ったとき",
+   "emoji": "🤢"
+  },
+  {
+   "id": "p4-tengo-fiebre",
+   "es": "Tengo fiebre.",
+   "ja": "熱があります",
+   "yomi": "テンゴ フィエブレ",
+   "cat": "困ったとき",
+   "emoji": "🤒"
+  },
+  {
+   "id": "p4-mas-despacio",
+   "es": "¿Puede hablar más despacio?",
+   "ja": "もっとゆっくり話してもらえますか",
+   "yomi": "プエデ アブラル マス デスパシオ",
+   "cat": "困ったとき",
+   "emoji": "🐢"
+  },
+  {
+   "id": "p4-farmacia-cerca",
+   "es": "¿Hay una farmacia cerca?",
+   "ja": "近くに薬局はありますか",
+   "yomi": "アイ ウナ ファルマシア セルカ",
+   "cat": "困ったとき",
+   "emoji": "🏥"
+  },
+  {
+   "id": "p4-te-gusta",
+   "es": "¿Te gusta la comida mexicana?",
+   "ja": "メキシコ料理は好き？",
+   "yomi": "テ グスタ ラ コミダ メヒカナ",
+   "cat": "好き",
+   "emoji": "🌮"
+  },
+  {
+   "id": "p4-me-encanta",
+   "es": "¡Me encanta!",
+   "ja": "大好き！",
+   "yomi": "メ エンカンタ",
+   "cat": "好き",
+   "emoji": "😍"
+  },
+  {
+   "id": "p4-no-me-gusta",
+   "es": "No me gusta.",
+   "ja": "好きじゃありません",
+   "yomi": "ノ メ グスタ",
+   "cat": "好き",
+   "emoji": "🙅"
+  },
+  {
+   "id": "p4-que-te-gusta-hacer",
+   "es": "¿Qué te gusta hacer?",
+   "ja": "何をするのが好き？",
+   "yomi": "ケ テ グスタ アセル",
+   "cat": "好き",
+   "emoji": "🤔"
+  },
+  {
+   "id": "p4-a-mi-tambien",
+   "es": "A mí también.",
+   "ja": "私も（好き）",
+   "yomi": "ア ミ タンビエン",
+   "cat": "友だち",
+   "emoji": "🙌"
+  },
+  {
+   "id": "p4-a-mi-no",
+   "es": "A mí no.",
+   "ja": "私は（好きじゃ）ない",
+   "yomi": "ア ミ ノ",
+   "cat": "友だち",
+   "emoji": "🤷"
+  },
+  {
+   "id": "p4-que-padre",
+   "es": "¡Qué padre!",
+   "ja": "いいね！すごい！",
+   "yomi": "ケ パドレ",
+   "cat": "友だち",
+   "emoji": "🤩"
+  },
+  {
+   "id": "p4-quieres-ir",
+   "es": "¿Quieres ir?",
+   "ja": "行きたい？（いっしょに行く？）",
+   "yomi": "キエレス イル",
+   "cat": "友だち",
+   "emoji": "👉"
+  },
+  {
+   "id": "p4-vamos",
+   "es": "¡Vamos!",
+   "ja": "行こう！",
+   "yomi": "バモス",
+   "cat": "友だち",
+   "emoji": "🏃"
+  },
+  {
+   "id": "p4-no-puedo",
+   "es": "No puedo.",
+   "ja": "できません・行けません",
+   "yomi": "ノ プエド",
+   "cat": "友だち",
+   "emoji": "🙅‍♂️"
+  },
+  {
+   "id": "p4-claro",
+   "es": "¡Claro!",
+   "ja": "もちろん！",
+   "yomi": "クラロ",
+   "cat": "友だち",
+   "emoji": "👍"
+  },
+  {
+   "id": "p4-ahorita-no",
+   "es": "Ahorita no, gracias.",
+   "ja": "今はいいです、ありがとう",
+   "yomi": "アオリタ ノ グラシアス",
+   "cat": "友だち",
+   "emoji": "✋"
+  },
+  {
+   "id": "p4-sigueme",
+   "es": "Sígueme en YouTube.",
+   "ja": "YouTube でフォローしてね",
+   "yomi": "シゲメ エン ユートゥーブ",
+   "cat": "友だち",
+   "emoji": "▶️"
+  },
+  {
+   "id": "p4-tomarnos-foto",
+   "es": "¿Puede tomarnos una foto?",
+   "ja": "私たちの写真を撮ってもらえますか",
+   "yomi": "プエデ トマルノス ウナ フォト",
+   "cat": "お願い",
+   "emoji": "📸"
+  },
+  {
+   "id": "p4-puedo-tomar-foto",
+   "es": "¿Puedo tomar una foto?",
+   "ja": "写真を撮ってもいいですか",
+   "yomi": "プエド トマル ウナ フォト",
+   "cat": "お願い",
+   "emoji": "📷"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "pt4-puedo",
+   "es": "Puedo ___.",
+   "ja": "私は〜できる／〜してもいいですか？",
+   "note": "後ろに動詞の原形を入れるだけ。¿Puedo …? と聞くと「〜してもいいですか」になる。できないときは No puedo …",
+   "emoji": "💪",
+   "drills": [
+    {
+     "ja": "私は泳げます",
+     "es": "Puedo nadar.",
+     "yomi": "プエド ナダル",
+     "accept": [
+      "Sí, puedo nadar."
+     ]
+    },
+    {
+     "ja": "スペイン語が少し話せます",
+     "es": "Puedo hablar un poco de español.",
+     "yomi": "プエド アブラル ウン ポコ デ エスパニョル",
+     "accept": [
+      "Puedo hablar un poco español."
+     ]
+    },
+    {
+     "ja": "運転できます",
+     "es": "Puedo manejar.",
+     "yomi": "プエド マネハル",
+     "accept": [
+      "Sí, puedo manejar."
+     ]
+    },
+    {
+     "ja": "明日なら行けます",
+     "es": "Mañana puedo ir.",
+     "yomi": "マニャナ プエド イル",
+     "accept": [
+      "Puedo ir mañana."
+     ]
+    },
+    {
+     "ja": "カードで払えますか？",
+     "es": "¿Puedo pagar con tarjeta?",
+     "yomi": "プエド パガル コン タルヘタ",
+     "accept": [
+      "¿Puedo pagar con tarjeta, por favor?"
+     ]
+    },
+    {
+     "ja": "ここで写真を撮ってもいいですか？",
+     "es": "¿Puedo tomar fotos aquí?",
+     "yomi": "プエド トマル フォトス アキ",
+     "accept": [
+      "¿Puedo tomar una foto aquí?",
+      "¿Aquí puedo tomar fotos?"
+     ]
+    },
+    {
+     "ja": "辛いものは食べられません",
+     "es": "No puedo comer picante.",
+     "yomi": "ノ プエド コメル ピカンテ",
+     "accept": [
+      "No puedo comer comida picante.",
+      "No puedo comer chile."
+     ]
+    },
+    {
+     "ja": "ギターが弾けます",
+     "es": "Puedo tocar la guitarra.",
+     "yomi": "プエド トカル ラ ギタラ",
+     "accept": [
+      "Puedo tocar guitarra."
+     ]
+    },
+    {
+     "ja": "ここで動画を撮ってもいいですか？",
+     "es": "¿Puedo grabar aquí?",
+     "yomi": "プエド グラバル アキ",
+     "accept": [
+      "¿Puedo grabar un video aquí?",
+      "¿Aquí puedo grabar?"
+     ]
+    },
+    {
+     "ja": "今日は行けません",
+     "es": "Hoy no puedo ir.",
+     "yomi": "オイ ノ プエド イル",
+     "accept": [
+      "No puedo ir hoy."
+     ]
+    },
+    {
+     "ja": "入ってもいいですか？",
+     "es": "¿Puedo entrar?",
+     "yomi": "プエド エントラル",
+     "accept": [
+      "¿Puedo pasar?",
+      "¿Puedo entrar, por favor?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt4-puede",
+   "es": "¿Puede ___?",
+   "ja": "〜してもらえますか（店の人・知らない人に）",
+   "note": "後ろに動詞の原形を入れる。ていねいな「お願い」。¿Me puede …? の形もよく使う。友だちには ¿Puedes …?",
+   "emoji": "🙏",
+   "drills": [
+    {
+     "ja": "手伝ってもらえますか",
+     "es": "¿Puede ayudarme?",
+     "yomi": "プエデ アユダルメ",
+     "accept": [
+      "¿Me puede ayudar?",
+      "¿Me puede ayudar, por favor?",
+      "¿Puede ayudarme, por favor?"
+     ]
+    },
+    {
+     "ja": "私たちの写真を撮ってもらえますか",
+     "es": "¿Puede tomarnos una foto?",
+     "yomi": "プエデ トマルノス ウナ フォト",
+     "accept": [
+      "¿Nos puede tomar una foto?",
+      "¿Puede tomarnos una foto, por favor?"
+     ]
+    },
+    {
+     "ja": "もっとゆっくり話してもらえますか",
+     "es": "¿Puede hablar más despacio?",
+     "yomi": "プエデ アブラル マス デスパシオ",
+     "accept": [
+      "¿Puede hablar más despacio, por favor?"
+     ]
+    },
+    {
+     "ja": "もう一度言ってもらえますか",
+     "es": "¿Puede repetir, por favor?",
+     "yomi": "プエデ レペティル ポル ファボル",
+     "accept": [
+      "¿Puede repetir?",
+      "¿Me lo puede repetir?"
+     ]
+    },
+    {
+     "ja": "ここに書いてもらえますか",
+     "es": "¿Puede escribirlo aquí?",
+     "yomi": "プエデ エスクリビルロ アキ",
+     "accept": [
+      "¿Puede escribir aquí?",
+      "¿Me lo puede escribir aquí?"
+     ]
+    },
+    {
+     "ja": "警察を呼んでもらえますか",
+     "es": "¿Puede llamar a la policía?",
+     "yomi": "プエデ ジャマル ア ラ ポリシア",
+     "accept": [
+      "¿Puede llamar a la policía, por favor?"
+     ]
+    },
+    {
+     "ja": "窓を閉めてもらえますか",
+     "es": "¿Puede cerrar la ventana?",
+     "yomi": "プエデ セラル ラ ベンタナ",
+     "accept": [
+      "¿Puede cerrar la ventana, por favor?"
+     ]
+    },
+    {
+     "ja": "少し待ってもらえますか",
+     "es": "¿Puede esperar un momento?",
+     "yomi": "プエデ エスペラル ウン モメント",
+     "accept": [
+      "¿Puede esperar?",
+      "¿Me puede esperar un momento?"
+     ]
+    },
+    {
+     "ja": "ドアを開けてもらえますか",
+     "es": "¿Puede abrir la puerta?",
+     "yomi": "プエデ アブリル ラ プエルタ",
+     "accept": [
+      "¿Puede abrir la puerta, por favor?"
+     ]
+    },
+    {
+     "ja": "英語で話してもらえますか",
+     "es": "¿Puede hablar en inglés?",
+     "yomi": "プエデ アブラル エン イングレス",
+     "accept": [
+      "¿Puede hablar inglés?"
+     ]
+    },
+    {
+     "ja": "医者を呼んでもらえますか",
+     "es": "¿Puede llamar a un médico?",
+     "yomi": "プエデ ジャマル ア ウン メディコ",
+     "accept": [
+      "¿Puede llamar a un doctor?",
+      "¿Puede llamar a un médico, por favor?"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt4-me-gusta",
+   "es": "Me gusta ___.",
+   "ja": "〜が好きです／〜するのが好きです",
+   "note": "後ろに動詞の原形か、el / la のついた物を1つ入れる。とても好きなら Me gusta mucho …、好きじゃないなら No me gusta …",
+   "emoji": "❤️",
+   "drills": [
+    {
+     "ja": "踊るのが好きです",
+     "es": "Me gusta bailar.",
+     "yomi": "メ グスタ バイラル",
+     "accept": [
+      "Me gusta mucho bailar."
+     ]
+    },
+    {
+     "ja": "歌うのが好きです",
+     "es": "Me gusta cantar.",
+     "yomi": "メ グスタ カンタル",
+     "accept": [
+      "Me gusta mucho cantar."
+     ]
+    },
+    {
+     "ja": "動画を作るのが好きです",
+     "es": "Me gusta hacer videos.",
+     "yomi": "メ グスタ アセル ビデオス",
+     "accept": [
+      "Me gusta grabar videos."
+     ]
+    },
+    {
+     "ja": "メキシコ料理が好きです",
+     "es": "Me gusta la comida mexicana.",
+     "yomi": "メ グスタ ラ コミダ メヒカナ",
+     "accept": [
+      "Me gusta mucho la comida mexicana."
+     ]
+    },
+    {
+     "ja": "サッカーが大好きです",
+     "es": "Me gusta mucho el fútbol.",
+     "yomi": "メ グスタ ムチョ エル フトボル",
+     "accept": [
+      "Me encanta el fútbol."
+     ]
+    },
+    {
+     "ja": "音楽が好きです",
+     "es": "Me gusta la música.",
+     "yomi": "メ グスタ ラ ムシカ",
+     "accept": [
+      "Me gusta mucho la música."
+     ]
+    },
+    {
+     "ja": "旅行するのが好きです",
+     "es": "Me gusta viajar.",
+     "yomi": "メ グスタ ビアハル",
+     "accept": [
+      "Me gusta mucho viajar."
+     ]
+    },
+    {
+     "ja": "この町が好きです",
+     "es": "Me gusta esta ciudad.",
+     "yomi": "メ グスタ エスタ シウダ",
+     "accept": [
+      "Me gusta mucho esta ciudad."
+     ]
+    },
+    {
+     "ja": "料理するのは好きじゃありません",
+     "es": "No me gusta cocinar.",
+     "yomi": "ノ メ グスタ コシナル",
+     "accept": [
+      "No me gusta mucho cocinar."
+     ]
+    },
+    {
+     "ja": "本を読むのが好きです",
+     "es": "Me gusta leer.",
+     "yomi": "メ グスタ レエル",
+     "accept": [
+      "Me gusta mucho leer."
+     ]
+    },
+    {
+     "ja": "メキシコのコーヒーが好きです",
+     "es": "Me gusta el café de México.",
+     "yomi": "メ グスタ エル カフェ デ メヒコ",
+     "accept": [
+      "Me gusta el café mexicano."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt4-quiero-verbo",
+   "es": "Quiero ___.",
+   "ja": "〜したいです",
+   "note": "レベル2では Quiero ＋ 物（〜がほしい）。ここでは Quiero ＋ 動詞の原形で「〜したい」",
+   "emoji": "✨",
+   "drills": [
+    {
+     "ja": "タコスを食べたいです",
+     "es": "Quiero comer tacos.",
+     "yomi": "キエロ コメル タコス",
+     "accept": [
+      "Quiero comer unos tacos."
+     ]
+    },
+    {
+     "ja": "ビーチに行きたいです",
+     "es": "Quiero ir a la playa.",
+     "yomi": "キエロ イル ア ラ プラジャ",
+     "accept": [
+      "Quiero ir a la playa, por favor."
+     ]
+    },
+    {
+     "ja": "ここで動画を撮りたいです",
+     "es": "Quiero grabar un video aquí.",
+     "yomi": "キエロ グラバル ウン ビデオ アキ",
+     "accept": [
+      "Quiero grabar aquí."
+     ]
+    },
+    {
+     "ja": "スペイン語を習いたいです",
+     "es": "Quiero aprender español.",
+     "yomi": "キエロ アプレンデル エスパニョル",
+     "accept": [
+      "Quiero aprender el español."
+     ]
+    },
+    {
+     "ja": "休みたいです",
+     "es": "Quiero descansar.",
+     "yomi": "キエロ デスカンサル",
+     "accept": [
+      "Quiero descansar un poco."
+     ]
+    },
+    {
+     "ja": "サルサを踊りたいです",
+     "es": "Quiero bailar salsa.",
+     "yomi": "キエロ バイラル サルサ",
+     "accept": [
+      "Quiero bailar la salsa."
+     ]
+    },
+    {
+     "ja": "ルチャリブレを見たいです",
+     "es": "Quiero ver la lucha libre.",
+     "yomi": "キエロ ベル ラ ルチャ リブレ",
+     "accept": [
+      "Quiero ver lucha libre."
+     ]
+    },
+    {
+     "ja": "カードで払いたいです",
+     "es": "Quiero pagar con tarjeta.",
+     "yomi": "キエロ パガル コン タルヘタ",
+     "accept": [
+      "Quiero pagar con tarjeta, por favor."
+     ]
+    },
+    {
+     "ja": "寝たいです",
+     "es": "Quiero dormir.",
+     "yomi": "キエロ ドルミル",
+     "accept": [
+      "Quiero dormir un poco."
+     ]
+    },
+    {
+     "ja": "友だちと話したいです",
+     "es": "Quiero hablar con mis amigos.",
+     "yomi": "キエロ アブラル コン ミス アミゴス",
+     "accept": [
+      "Quiero hablar con mis amigas."
+     ]
+    },
+    {
+     "ja": "メスカルを飲んでみたいです",
+     "es": "Quiero probar el mezcal.",
+     "yomi": "キエロ プロバル エル メスカル",
+     "accept": [
+      "Quiero probar mezcal."
+     ]
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "l4-01",
+   "audio_es": "¿Puede hablar más despacio?",
+   "ja": "もっとゆっくり話してもらえますか",
+   "choices": [
+    "もっと大きな声で話してもらえますか",
+    "もっとゆっくり話してもらえますか",
+    "もう一度言ってもらえますか",
+    "英語で話してもらえますか"
+   ]
+  },
+  {
+   "id": "l4-02",
+   "audio_es": "Me gusta mucho bailar.",
+   "ja": "踊るのが大好きです",
+   "choices": [
+    "歌うのが大好きです",
+    "踊るのは好きじゃありません",
+    "踊るのが大好きです",
+    "踊りたいです"
+   ]
+  },
+  {
+   "id": "l4-03",
+   "audio_es": "No puedo comer picante.",
+   "ja": "辛いものは食べられません",
+   "choices": [
+    "辛いものが好きです",
+    "辛いものは食べられません",
+    "辛いものを食べたいです",
+    "甘いものは食べられません"
+   ]
+  },
+  {
+   "id": "l4-04",
+   "audio_es": "Quiero aprender español.",
+   "ja": "スペイン語を習いたいです",
+   "choices": [
+    "スペイン語を習いたいです",
+    "スペイン語が話せます",
+    "スペイン語が好きです",
+    "英語を習いたいです"
+   ]
+  },
+  {
+   "id": "l4-05",
+   "audio_es": "¿Puedo tomar fotos aquí?",
+   "ja": "ここで写真を撮ってもいいですか",
+   "choices": [
+    "写真を撮ってもらえますか",
+    "ここで動画を撮ってもいいですか",
+    "ここで食べてもいいですか",
+    "ここで写真を撮ってもいいですか"
+   ]
+  },
+  {
+   "id": "l4-06",
+   "audio_es": "Me duele el estómago.",
+   "ja": "おなかが痛いです",
+   "choices": [
+    "頭が痛いです",
+    "のどが痛いです",
+    "おなかが痛いです",
+    "背中が痛いです"
+   ]
+  },
+  {
+   "id": "l4-07",
+   "audio_es": "Tome una pastilla cada ocho horas.",
+   "ja": "8時間ごとに1錠飲んでください",
+   "choices": [
+    "6時間ごとに1錠飲んでください",
+    "8時間ごとに1錠飲んでください",
+    "8時間ごとに2錠飲んでください",
+    "1日に1錠飲んでください"
+   ]
+  },
+  {
+   "id": "l4-08",
+   "audio_es": "¿Te gusta el fútbol?",
+   "ja": "サッカーは好き？",
+   "choices": [
+    "サッカーは好き？",
+    "サッカーしたい？",
+    "サッカーできる？",
+    "野球は好き？"
+   ]
+  },
+  {
+   "id": "l4-09",
+   "audio_es": "Quiero grabar un video aquí.",
+   "ja": "ここで動画を撮りたいです",
+   "choices": [
+    "ここで写真を撮りたいです",
+    "ここで動画を見たいです",
+    "ここで動画を撮れます",
+    "ここで動画を撮りたいです"
+   ]
+  },
+  {
+   "id": "l4-10",
+   "audio_es": "No me gusta nadar.",
+   "ja": "泳ぐのは好きじゃありません",
+   "choices": [
+    "泳ぐのが好きです",
+    "泳ぐのは好きじゃありません",
+    "泳げません",
+    "泳ぎたくありません"
+   ]
+  },
+  {
+   "id": "l4-11",
+   "audio_es": "Llame a la policía, por favor.",
+   "ja": "警察を呼んでください",
+   "choices": [
+    "救急車を呼んでください",
+    "警察に行ってください",
+    "警察を呼んでください",
+    "友だちを呼んでください"
+   ]
+  },
+  {
+   "id": "l4-12",
+   "audio_es": "¿Puede cerrar la ventana?",
+   "ja": "窓を閉めてもらえますか",
+   "choices": [
+    "窓を開けてもらえますか",
+    "ドアを閉めてもらえますか",
+    "窓を閉めてもいいですか",
+    "窓を閉めてもらえますか"
+   ]
+  },
+  {
+   "id": "l4-13",
+   "audio_es": "Mañana quiero ir al cine.",
+   "ja": "明日、映画に行きたいです",
+   "choices": [
+    "明日、映画に行きたいです",
+    "今日、映画に行きたいです",
+    "明日、海に行きたいです",
+    "明日なら映画に行けます"
+   ]
+  },
+  {
+   "id": "l4-14",
+   "kind": "reply",
+   "audio_es": "¿Te gusta la comida mexicana?",
+   "ja": "メキシコ料理は好き？",
+   "choices": [
+    "Sí, puedo.",
+    "Sí, me gusta mucho.",
+    "Quiero comer.",
+    "Me duele la cabeza."
+   ],
+   "answer": "Sí, me gusta mucho.",
+   "choices_ja": [
+    "うん、できるよ",
+    "うん、大好き",
+    "食べたい",
+    "頭が痛い"
+   ]
+  },
+  {
+   "id": "l4-15",
+   "kind": "reply",
+   "audio_es": "¿Puedes bailar salsa?",
+   "ja": "サルサ踊れる？",
+   "choices": [
+    "No, no quiero comer.",
+    "Sí, me duele.",
+    "No, no puedo.",
+    "Sí, está aquí."
+   ],
+   "answer": "No, no puedo.",
+   "choices_ja": [
+    "ううん、食べたくない",
+    "うん、痛い",
+    "ううん、踊れない",
+    "うん、ここにあるよ"
+   ]
+  },
+  {
+   "id": "l4-16",
+   "kind": "reply",
+   "audio_es": "Me gusta mucho tu canal.",
+   "ja": "あなたのチャンネル、大好き！",
+   "choices": [
+    "De nada.",
+    "Mucho gusto.",
+    "No puedo.",
+    "¡Muchas gracias!"
+   ],
+   "answer": "¡Muchas gracias!",
+   "choices_ja": [
+    "どういたしまして",
+    "はじめまして",
+    "できません",
+    "ありがとう！"
+   ]
+  },
+  {
+   "id": "l4-17",
+   "kind": "reply",
+   "audio_es": "¿Qué tiene?",
+   "ja": "（薬局で）どうしましたか？",
+   "choices": [
+    "Me duele la garganta.",
+    "Tengo veinticinco años.",
+    "Me gusta la medicina.",
+    "Voy a la farmacia."
+   ],
+   "answer": "Me duele la garganta.",
+   "choices_ja": [
+    "のどが痛いです",
+    "25歳です",
+    "薬が好きです",
+    "薬局に行きます"
+   ]
+  },
+  {
+   "id": "l4-18",
+   "kind": "reply",
+   "audio_es": "¿Quieres ir al cine mañana?",
+   "ja": "明日、映画に行かない？",
+   "choices": [
+    "Sí, está a la derecha.",
+    "¡Sí, qué padre!",
+    "No, no tengo cine.",
+    "Me gusta el cine."
+   ],
+   "answer": "¡Sí, qué padre!",
+   "choices_ja": [
+    "うん、右にあるよ",
+    "うん、いいね！",
+    "ううん、映画館は持ってない",
+    "映画館が好き"
+   ]
+  },
+  {
+   "id": "l4-19",
+   "kind": "reply",
+   "audio_es": "¿Me puede tomar una foto?",
+   "ja": "写真を撮ってもらえますか？",
+   "choices": [
+    "No me gusta la foto.",
+    "Quiero una foto.",
+    "¡Claro!",
+    "Sí, me duele."
+   ],
+   "answer": "¡Claro!",
+   "choices_ja": [
+    "その写真は好きじゃない",
+    "写真がほしい",
+    "もちろん！",
+    "はい、痛いです"
+   ]
+  },
+  {
+   "id": "l4-20",
+   "kind": "reply",
+   "audio_es": "¿Dónde perdió su pasaporte?",
+   "ja": "どこでパスポートをなくしましたか？",
+   "choices": [
+    "Es mi pasaporte.",
+    "Perdí mi pasaporte.",
+    "Sí, puedo.",
+    "En el metro, creo."
+   ],
+   "answer": "En el metro, creo.",
+   "choices_ja": [
+    "私のパスポートです",
+    "パスポートをなくしました",
+    "はい、できます",
+    "地下鉄だと思います"
+   ]
+  }
+ ],
+ "missions": [
+  {
+   "id": "m-farmacia",
+   "title": "薬局で症状を伝える",
+   "npc": "薬局の人",
+   "char": "farmaceutica",
+   "steps": [
+    {
+     "npc_es": "Buenas tardes. ¿En qué le puedo ayudar?",
+     "npc_ja": "こんにちは。どうしましたか？",
+     "replies": [
+      {
+       "es": "No me siento bien.",
+       "ja": "気分が悪いです",
+       "yomi": "ノ メ シエント ビエン",
+       "next": 1
+      },
+      {
+       "es": "Me duele la cabeza.",
+       "ja": "頭が痛いです",
+       "yomi": "メ ドゥエレ ラ カベサ",
+       "next": 2
+      },
+      {
+       "es": "Quiero bailar.",
+       "ja": "踊りたいです",
+       "yomi": "キエロ バイラル",
+       "bad": true,
+       "react_es": "¿Mande?",
+       "react_ja": "え？なんて？"
+      }
+     ]
+    },
+    {
+     "npc_es": "¿Qué tiene?",
+     "npc_ja": "どんな具合ですか？",
+     "replies": [
+      {
+       "es": "Me duele la cabeza.",
+       "ja": "頭が痛いです",
+       "yomi": "メ ドゥエレ ラ カベサ",
+       "next": 2
+      },
+      {
+       "es": "Me duele el estómago.",
+       "ja": "おなかが痛いです",
+       "yomi": "メ ドゥエレ エル エストマゴ",
+       "next": 2
+      },
+      {
+       "es": "Me gusta el fútbol.",
+       "ja": "サッカーが好きです",
+       "yomi": "メ グスタ エル フトボル",
+       "bad": true,
+       "react_es": "¿Cómo? ¿Qué le duele?",
+       "react_ja": "え？どこが痛いんですか？"
+      }
+     ]
+    },
+    {
+     "npc_es": "¿Tiene fiebre también?",
+     "npc_ja": "熱もありますか？",
+     "replies": [
+      {
+       "es": "Sí, tengo fiebre.",
+       "ja": "はい、熱があります",
+       "yomi": "シ テンゴ フィエブレ",
+       "next": 3,
+       "accept": [
+        "Sí, un poco."
+       ]
+      },
+      {
+       "es": "No, no tengo fiebre.",
+       "ja": "いいえ、熱はありません",
+       "yomi": "ノ ノ テンゴ フィエブレ",
+       "next": 3,
+       "accept": [
+        "No."
+       ]
+      },
+      {
+       "es": "Quiero ir a la playa.",
+       "ja": "ビーチに行きたいです",
+       "yomi": "キエロ イル ア ラ プラジャ",
+       "bad": true,
+       "react_es": "¿Mande?",
+       "react_ja": "え？なんて？"
+      }
+     ]
+    },
+    {
+     "npc_es": "Tome una pastilla cada ocho horas.",
+     "npc_ja": "8時間ごとに1錠飲んでください",
+     "replies": [
+      {
+       "es": "Muy bien. ¿Cuánto cuesta?",
+       "ja": "わかりました。いくらですか？",
+       "yomi": "ムイ ビエン クアント クエスタ",
+       "next": 4,
+       "accept": [
+        "¿Cuánto cuesta?"
+       ]
+      },
+      {
+       "es": "¿Puede repetir, por favor?",
+       "ja": "もう一度言ってもらえますか",
+       "yomi": "プエデ レペティル ポル ファボル",
+       "next": 4,
+       "accept": [
+        "¿Puede repetir?"
+       ]
+      },
+      {
+       "es": "No me gusta.",
+       "ja": "好きじゃありません",
+       "yomi": "ノ メ グスタ",
+       "bad": true,
+       "react_es": "Es medicina, no es comida.",
+       "react_ja": "薬ですよ、食べ物じゃありません"
+      }
+     ]
+    },
+    {
+     "npc_es": "Cada ocho horas. Son ochenta pesos.",
+     "npc_ja": "8時間ごとです。80ペソです",
+     "replies": [
+      {
+       "es": "¿Puedo pagar con tarjeta?",
+       "ja": "カードで払えますか？",
+       "yomi": "プエド パガル コン タルヘタ",
+       "next": 5
+      },
+      {
+       "es": "Aquí tiene.",
+       "ja": "はい、どうぞ",
+       "yomi": "アキ ティエネ",
+       "next": 5
+      },
+      {
+       "es": "Tengo ochenta años.",
+       "ja": "80歳です",
+       "yomi": "テンゴ オチェンタ アニョス",
+       "bad": true,
+       "react_es": "¿Mande? Son ochenta pesos.",
+       "react_ja": "え？80ペソですよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "Sí, claro. Que se mejore.",
+     "npc_ja": "はい、どうぞ。お大事に",
+     "replies": [
+      {
+       "es": "Muchas gracias.",
+       "ja": "ありがとうございます",
+       "yomi": "ムチャス グラシアス",
+       "next": null
+      },
+      {
+       "es": "Gracias. Hasta luego.",
+       "ja": "ありがとう。さようなら",
+       "yomi": "グラシアス アスタ ルエゴ",
+       "next": null
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-amigos",
+   "title": "友だちと遊びの相談",
+   "npc": "メキシコの友だち",
+   "char": "amiga",
+   "steps": [
+    {
+     "npc_es": "¡Hola, Yuta! ¿Qué quieres hacer hoy?",
+     "npc_ja": "やあ、ユタ！今日は何したい？",
+     "replies": [
+      {
+       "es": "Quiero ir a la playa.",
+       "ja": "ビーチに行きたい",
+       "yomi": "キエロ イル ア ラ プラジャ",
+       "next": 1
+      },
+      {
+       "es": "Quiero comer tacos.",
+       "ja": "タコスを食べたい",
+       "yomi": "キエロ コメル タコス",
+       "next": 2
+      },
+      {
+       "es": "Son cincuenta pesos.",
+       "ja": "50ペソです",
+       "yomi": "ソン シンクエンタ ペソス",
+       "bad": true,
+       "react_es": "¿Qué? Jaja, ¿Mande?",
+       "react_ja": "え？ははは、なんて？"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Qué padre! ¿Puedes nadar?",
+     "npc_ja": "いいね！泳げる？",
+     "replies": [
+      {
+       "es": "Sí, puedo nadar.",
+       "ja": "うん、泳げるよ",
+       "yomi": "シ プエド ナダル",
+       "next": 3
+      },
+      {
+       "es": "No, no puedo nadar.",
+       "ja": "ううん、泳げない",
+       "yomi": "ノ ノ プエド ナダル",
+       "next": 3
+      },
+      {
+       "es": "Sí, me gusta la cabeza.",
+       "ja": "うん、頭が好き",
+       "yomi": "シ メ グスタ ラ カベサ",
+       "bad": true,
+       "react_es": "¿Mande? Jaja.",
+       "react_ja": "え？なんて？（笑）"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Va! ¿Te gusta la comida picante?",
+     "npc_ja": "オッケー！辛い料理は好き？",
+     "replies": [
+      {
+       "es": "Sí, me gusta mucho.",
+       "ja": "うん、大好き",
+       "yomi": "シ メ グスタ ムチョ",
+       "next": 3
+      },
+      {
+       "es": "No mucho. No puedo comer picante.",
+       "ja": "あんまり。辛いのは食べられない",
+       "yomi": "ノ ムチョ ノ プエド コメル ピカンテ",
+       "next": 3,
+       "accept": [
+        "No puedo comer picante."
+       ]
+      },
+      {
+       "es": "Perdí mi pasaporte.",
+       "ja": "パスポートをなくした",
+       "yomi": "ペルディ ミ パサポルテ",
+       "bad": true,
+       "react_es": "¿Qué? ¿Ahorita?",
+       "react_ja": "えっ？今？"
+      }
+     ]
+    },
+    {
+     "npc_es": "¿Quieres grabar un video para tu canal?",
+     "npc_ja": "チャンネル用に動画を撮りたい？",
+     "replies": [
+      {
+       "es": "¡Sí! Quiero grabar un video.",
+       "ja": "うん！動画を撮りたい",
+       "yomi": "シ キエロ グラバル ウン ビデオ",
+       "next": 4,
+       "accept": [
+        "Sí, quiero grabar."
+       ]
+      },
+      {
+       "es": "Ahorita no, gracias.",
+       "ja": "今はいいや、ありがとう",
+       "yomi": "アオリタ ノ グラシアス",
+       "next": 4
+      },
+      {
+       "es": "¿Dónde está el baño?",
+       "ja": "トイレはどこ？",
+       "yomi": "ドンデ エスタ エル バニョ",
+       "bad": true,
+       "react_es": "Jaja, ¿Mande? Hablo del video.",
+       "react_ja": "ははは、なんて？動画の話だよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "Va. Nos vemos a las cinco.",
+     "npc_ja": "オッケー。5時に会おう",
+     "replies": [
+      {
+       "es": "¡Va! Nos vemos.",
+       "ja": "オッケー！またね",
+       "yomi": "バ ノス ベモス",
+       "next": null
+      },
+      {
+       "es": "¡Qué padre! Hasta luego.",
+       "ja": "いいね！じゃあね",
+       "yomi": "ケ パドレ アスタ ルエゴ",
+       "next": null
+      },
+      {
+       "es": "Necesito un médico.",
+       "ja": "医者が必要です",
+       "yomi": "ネセシト ウン メディコ",
+       "bad": true,
+       "react_es": "¿Qué? ¿Estás bien?",
+       "react_ja": "えっ？大丈夫？"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-ayuda",
+   "title": "困ったとき：なくし物",
+   "npc": "おまわりさん",
+   "char": "policia",
+   "steps": [
+    {
+     "npc_es": "Buenas noches. ¿Qué le pasa?",
+     "npc_ja": "こんばんは。どうしましたか？",
+     "replies": [
+      {
+       "es": "Perdí mi pasaporte.",
+       "ja": "パスポートをなくしました",
+       "yomi": "ペルディ ミ パサポルテ",
+       "next": 1
+      },
+      {
+       "es": "Perdí mi cartera.",
+       "ja": "財布をなくしました",
+       "yomi": "ペルディ ミ カルテラ",
+       "next": 2
+      },
+      {
+       "es": "Me gusta bailar.",
+       "ja": "踊るのが好きです",
+       "yomi": "メ グスタ バイラル",
+       "bad": true,
+       "react_es": "¿Mande?",
+       "react_ja": "え？なんて？"
+      }
+     ]
+    },
+    {
+     "npc_es": "¿Dónde lo perdió?",
+     "npc_ja": "どこでなくしましたか？",
+     "replies": [
+      {
+       "es": "En el metro, creo.",
+       "ja": "地下鉄だと思います",
+       "yomi": "エン エル メトロ クレオ",
+       "next": 3,
+       "accept": [
+        "En el metro."
+       ]
+      },
+      {
+       "es": "No sé.",
+       "ja": "わかりません",
+       "yomi": "ノ セ",
+       "next": 3
+      },
+      {
+       "es": "Quiero comer tacos.",
+       "ja": "タコスを食べたいです",
+       "yomi": "キエロ コメル タコス",
+       "bad": true,
+       "react_es": "¿Mande? ¿Y su pasaporte?",
+       "react_ja": "え？パスポートは？"
+      }
+     ]
+    },
+    {
+     "npc_es": "¿Qué tenía en la cartera?",
+     "npc_ja": "財布に何が入っていましたか？",
+     "replies": [
+      {
+       "es": "Mi dinero y mi tarjeta.",
+       "ja": "お金とカードです",
+       "yomi": "ミ ディネロ イ ミ タルヘタ",
+       "next": 3
+      },
+      {
+       "es": "Mil pesos, más o menos.",
+       "ja": "だいたい1000ペソです",
+       "yomi": "ミル ペソス マス オ メノス",
+       "next": 3,
+       "accept": [
+        "Mil pesos."
+       ]
+      },
+      {
+       "es": "Me duele el pie.",
+       "ja": "足が痛いです",
+       "yomi": "メ ドゥエレ エル ピエ",
+       "bad": true,
+       "react_es": "¿Cómo? Hablo de la cartera.",
+       "react_ja": "え？財布の話ですよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "Muy bien. ¿Cómo se llama?",
+     "npc_ja": "わかりました。お名前は？",
+     "replies": [
+      {
+       "es": "Me llamo Yuta.",
+       "ja": "ユタです",
+       "yomi": "メ ジャモ ユタ",
+       "next": 4
+      },
+      {
+       "es": "Soy Yuta, de Japón.",
+       "ja": "日本から来たユタです",
+       "yomi": "ソイ ユタ デ ハポン",
+       "next": 4
+      },
+      {
+       "es": "Tengo veinte años.",
+       "ja": "20歳です",
+       "yomi": "テンゴ ベインテ アニョス",
+       "bad": true,
+       "react_es": "Su nombre, por favor.",
+       "react_ja": "お名前をお願いします"
+      }
+     ]
+    },
+    {
+     "npc_es": "Bien, Yuta. Vaya a la embajada de Japón. ¿Puede ir mañana?",
+     "npc_ja": "では、ユタさん。日本大使館に行ってください。明日行けますか？",
+     "replies": [
+      {
+       "es": "Sí, puedo ir mañana.",
+       "ja": "はい、明日行けます",
+       "yomi": "シ プエド イル マニャナ",
+       "next": 5,
+       "accept": [
+        "Sí, mañana puedo ir."
+       ]
+      },
+      {
+       "es": "Sí. ¿Puede escribirlo aquí?",
+       "ja": "はい。ここに書いてもらえますか",
+       "yomi": "シ プエデ エスクリビルロ アキ",
+       "next": 5,
+       "accept": [
+        "¿Puede escribirlo aquí?"
+       ]
+      },
+      {
+       "es": "Me gusta la embajada.",
+       "ja": "大使館が好きです",
+       "yomi": "メ グスタ ラ エンバハダ",
+       "bad": true,
+       "react_es": "¿Mande?",
+       "react_ja": "え？なんて？"
+      }
+     ]
+    },
+    {
+     "npc_es": "Claro. Aquí tiene la dirección.",
+     "npc_ja": "もちろん。これが住所です",
+     "replies": [
+      {
+       "es": "Muchas gracias.",
+       "ja": "ありがとうございます",
+       "yomi": "ムチャス グラシアス",
+       "next": null
+      },
+      {
+       "es": "Gracias, oficial.",
+       "ja": "ありがとうございます、おまわりさん",
+       "yomi": "グラシアス オフィシアル",
+       "next": null
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

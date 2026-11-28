@@ -1,0 +1,315 @@
+{
+  "level": 3,
+  "title": "移動・場所",
+  "words": [
+    {"id": "w3-estacion", "es": "la estación", "ja": "駅", "yomi": "ラ エスタシオン", "emoji": "🚉", "tags": ["場所"]},
+    {"id": "w3-bano", "es": "el baño", "ja": "トイレ", "yomi": "エル バニョ", "emoji": "🚻", "tags": ["場所"]},
+    {"id": "w3-hotel", "es": "el hotel", "ja": "ホテル", "yomi": "エル オテル", "emoji": "🏨", "tags": ["場所", "建物"]},
+    {"id": "w3-aeropuerto", "es": "el aeropuerto", "ja": "空港", "yomi": "エル アエロプエルト", "emoji": "🛫", "tags": ["場所", "建物"]},
+    {"id": "w3-banco", "es": "el banco", "ja": "銀行", "yomi": "エル バンコ", "emoji": "🏦", "tags": ["場所", "建物"]},
+    {"id": "w3-cajero", "es": "el cajero", "ja": "ATM（現金を引き出す機械）", "yomi": "エル カヘロ", "emoji": "🏧", "tags": ["場所"]},
+    {"id": "w3-farmacia", "es": "la farmacia", "ja": "薬局", "yomi": "ラ ファルマシア", "emoji": "💊", "tags": ["場所", "建物"]},
+    {"id": "w3-hospital", "es": "el hospital", "ja": "病院", "yomi": "エル オスピタル", "emoji": "🏥", "tags": ["場所", "建物"]},
+    {"id": "w3-museo", "es": "el museo", "ja": "博物館・美術館", "yomi": "エル ムセオ", "emoji": "🏛️", "tags": ["場所", "建物"]},
+    {"id": "w3-iglesia", "es": "la iglesia", "ja": "教会", "yomi": "ラ イグレシア", "emoji": "⛪", "tags": ["場所", "建物"]},
+    {"id": "w3-parque", "es": "el parque", "ja": "公園", "yomi": "エル パルケ", "emoji": "🌳", "tags": ["場所"]},
+    {"id": "w3-playa", "es": "la playa", "ja": "ビーチ・海辺", "yomi": "ラ プラジャ", "emoji": "🏖️", "tags": ["場所"]},
+    {"id": "w3-centro", "es": "el centro", "ja": "中心街（セントロ）", "yomi": "エル セントロ", "emoji": "🏙️", "tags": ["場所"]},
+    {"id": "w3-zocalo", "es": "el Zócalo", "ja": "ソカロ（メキシコシティの中央広場）", "yomi": "エル ソカロ", "emoji": "🇲🇽", "tags": ["場所", "地名"]},
+    {"id": "w3-plaza", "es": "la plaza", "ja": "広場", "yomi": "ラ プラサ", "emoji": "⛲", "tags": ["場所"]},
+    {"id": "w3-colonia", "es": "la colonia", "ja": "地区（住所に使う町の名前）", "yomi": "ラ コロニア", "emoji": "🏘️", "tags": ["場所"]},
+    {"id": "w3-calle", "es": "la calle", "ja": "通り・道", "yomi": "ラ カジェ", "emoji": "🛣️", "tags": ["場所", "道"]},
+    {"id": "w3-avenida", "es": "la avenida", "ja": "大通り", "yomi": "ラ アベニダ", "emoji": "🚗", "tags": ["場所", "道"]},
+    {"id": "w3-esquina", "es": "la esquina", "ja": "角（かど）", "yomi": "ラ エスキナ", "emoji": "📐", "tags": ["場所", "道"]},
+    {"id": "w3-cuadra", "es": "la cuadra", "ja": "ブロック（区画ひとつ分）", "yomi": "ラ クアドラ", "emoji": "🧱", "tags": ["道", "距離"]},
+    {"id": "w3-semaforo", "es": "el semáforo", "ja": "信号", "yomi": "エル セマフォロ", "emoji": "🚦", "tags": ["道"]},
+    {"id": "w3-parada", "es": "la parada", "ja": "停留所・バス停", "yomi": "ラ パラダ", "emoji": "🚏", "tags": ["場所", "乗り物"]},
+    {"id": "w3-sitio", "es": "el sitio de taxis", "ja": "タクシー乗り場", "yomi": "エル シティオ デ タクシス", "emoji": "🚖", "tags": ["場所", "乗り物"]},
+    {"id": "w3-taquilla", "es": "la taquilla", "ja": "切符売り場", "yomi": "ラ タキジャ", "emoji": "🎫", "tags": ["場所", "乗り物"]},
+    {"id": "w3-anden", "es": "el andén", "ja": "（駅の）ホーム", "yomi": "エル アンデン", "emoji": "🛤️", "tags": ["場所", "乗り物"]},
+    {"id": "w3-entrada", "es": "la entrada", "ja": "入口", "yomi": "ラ エントラダ", "emoji": "🚪", "tags": ["場所"]},
+    {"id": "w3-salida", "es": "la salida", "ja": "出口", "yomi": "ラ サリダ", "emoji": "🏃", "tags": ["場所"]},
+    {"id": "w3-gasolinera", "es": "la gasolinera", "ja": "ガソリンスタンド", "yomi": "ラ ガソリネラ", "emoji": "⛽", "tags": ["場所", "建物"]},
+    {"id": "w3-embajada", "es": "la embajada", "ja": "大使館", "yomi": "ラ エンバハダ", "emoji": "🏢", "tags": ["場所", "建物"]},
+    {"id": "w3-metro", "es": "el metro", "ja": "地下鉄（メトロ）", "yomi": "エル メトロ", "emoji": "🚇", "tags": ["乗り物"]},
+    {"id": "w3-camion", "es": "el camión", "ja": "バス（メキシコ式の言い方）", "yomi": "エル カミオン", "emoji": "🚌", "tags": ["乗り物"]},
+    {"id": "w3-metrobus", "es": "el metrobús", "ja": "メトロブス（専用レーンを走るバス）", "yomi": "エル メトロブス", "emoji": "🚍", "tags": ["乗り物"]},
+    {"id": "w3-taxi", "es": "el taxi", "ja": "タクシー", "yomi": "エル タクシ", "emoji": "🚕", "tags": ["乗り物"]},
+    {"id": "w3-carro", "es": "el carro", "ja": "車", "yomi": "エル カロ", "emoji": "🚙", "tags": ["乗り物"]},
+    {"id": "w3-tren", "es": "el tren", "ja": "電車・列車", "yomi": "エル トレン", "emoji": "🚆", "tags": ["乗り物"]},
+    {"id": "w3-avion", "es": "el avión", "ja": "飛行機", "yomi": "エル アビオン", "emoji": "✈️", "tags": ["乗り物"]},
+    {"id": "w3-bici", "es": "la bici", "ja": "自転車", "yomi": "ラ ビシ", "emoji": "🚲", "tags": ["乗り物"]},
+    {"id": "w3-chofer", "es": "el chofer", "ja": "運転手", "yomi": "エル チョフェル", "emoji": "🧢", "tags": ["乗り物", "人"]},
+    {"id": "w3-boleto", "es": "el boleto", "ja": "切符・チケット", "yomi": "エル ボレト", "emoji": "🎟️", "tags": ["乗り物", "物"]},
+    {"id": "w3-tarjeta", "es": "la tarjeta", "ja": "カード（メトロのカードなど）", "yomi": "ラ タルヘタ", "emoji": "💳", "tags": ["乗り物", "物"]},
+    {"id": "w3-linea", "es": "la línea", "ja": "（メトロの）〜号線", "yomi": "ラ リネア", "emoji": "〰️", "tags": ["乗り物"]},
+    {"id": "w3-mapa", "es": "el mapa", "ja": "地図", "yomi": "エル マパ", "emoji": "🗺️", "tags": ["物"]},
+    {"id": "w3-maleta", "es": "la maleta", "ja": "スーツケース", "yomi": "ラ マレタ", "emoji": "🧳", "tags": ["物"]},
+    {"id": "w3-direccion", "es": "la dirección", "ja": "住所", "yomi": "ラ ディレクシオン", "emoji": "📍", "tags": ["物", "道"]},
+    {"id": "w3-trafico", "es": "el tráfico", "ja": "渋滞・交通量", "yomi": "エル トラフィコ", "emoji": "🚥", "tags": ["道"]},
+    {"id": "w3-derecha", "es": "la derecha", "ja": "右", "yomi": "ラ デレチャ", "emoji": "➡️", "tags": ["方向"]},
+    {"id": "w3-izquierda", "es": "la izquierda", "ja": "左", "yomi": "ラ イスキエルダ", "emoji": "⬅️", "tags": ["方向"]},
+    {"id": "w3-derecho", "es": "derecho", "ja": "まっすぐ", "yomi": "デレチョ", "emoji": "⬆️", "tags": ["方向"]},
+    {"id": "w3-aqui", "es": "aquí", "ja": "ここ", "yomi": "アキ", "emoji": "👇", "tags": ["方向", "場所"]},
+    {"id": "w3-ahi", "es": "ahí", "ja": "そこ", "yomi": "アイ", "emoji": "👉", "tags": ["方向", "場所"]},
+    {"id": "w3-alla", "es": "allá", "ja": "あっち・向こう", "yomi": "アジャ", "emoji": "🔭", "tags": ["方向", "場所"]},
+    {"id": "w3-cerca", "es": "cerca", "ja": "近い・近くに", "yomi": "セルカ", "emoji": "🤏", "tags": ["距離"]},
+    {"id": "w3-lejos", "es": "lejos", "ja": "遠い・遠くに", "yomi": "レホス", "emoji": "🏔️", "tags": ["距離"]},
+    {"id": "w3-enfrente", "es": "enfrente", "ja": "向かい側に", "yomi": "エンフレンテ", "emoji": "↔️", "tags": ["方向"]},
+    {"id": "w3-al-lado", "es": "al lado", "ja": "となりに", "yomi": "アル ラド", "emoji": "👫", "tags": ["方向"]},
+    {"id": "w3-atras", "es": "atrás", "ja": "後ろに", "yomi": "アトラス", "emoji": "🔙", "tags": ["方向"]},
+    {"id": "w3-arriba", "es": "arriba", "ja": "上に", "yomi": "アリバ", "emoji": "🔼", "tags": ["方向"]},
+    {"id": "w3-abajo", "es": "abajo", "ja": "下に", "yomi": "アバホ", "emoji": "🔽", "tags": ["方向"]},
+    {"id": "w3-minuto", "es": "el minuto", "ja": "分（時間）", "yomi": "エル ミヌト", "emoji": "⏱️", "tags": ["時間"]},
+    {"id": "w3-hora", "es": "la hora", "ja": "時間・〜時", "yomi": "ラ オラ", "emoji": "🕐", "tags": ["時間"]},
+    {"id": "w3-media-hora", "es": "media hora", "ja": "30分（半時間）", "yomi": "メディア オラ", "emoji": "🕧", "tags": ["時間"]},
+    {"id": "w3-kilometro", "es": "el kilómetro", "ja": "キロメートル", "yomi": "エル キロメトロ", "emoji": "📏", "tags": ["距離"]},
+    {"id": "w3-ahorita", "es": "ahorita", "ja": "今すぐ・もうすぐ（メキシコでよく使う）", "yomi": "アオリタ", "emoji": "⏳", "tags": ["時間"]},
+    {"id": "w3-temprano", "es": "temprano", "ja": "早く・早い時間に", "yomi": "テンプラノ", "emoji": "🌅", "tags": ["時間"]},
+    {"id": "w3-luego", "es": "luego", "ja": "そのあと・それから", "yomi": "ルエゴ", "emoji": "🔜", "tags": ["時間"]},
+    {"id": "w3-ir", "es": "ir", "ja": "行く", "yomi": "イル", "emoji": "🚶", "tags": ["動詞"]},
+    {"id": "w3-llegar", "es": "llegar", "ja": "着く", "yomi": "ジェガル", "emoji": "🏁", "tags": ["動詞"]},
+    {"id": "w3-bajarse", "es": "bajarse", "ja": "（乗り物から）降りる", "yomi": "バハルセ", "emoji": "⬇️", "tags": ["動詞", "乗り物"]},
+    {"id": "w3-subirse", "es": "subirse", "ja": "（乗り物に）乗る", "yomi": "スビルセ", "emoji": "🆙", "tags": ["動詞", "乗り物"]},
+    {"id": "w3-dar-vuelta", "es": "dar vuelta", "ja": "曲がる", "yomi": "ダル ブエルタ", "emoji": "↪️", "tags": ["動詞", "方向"]},
+    {"id": "w3-a-pie", "es": "a pie", "ja": "歩いて", "yomi": "ア ピエ", "emoji": "👟", "tags": ["方向"]}
+  ],
+  "phrases": [
+    {"id": "p3-donde-estacion", "es": "¿Dónde está la estación?", "ja": "駅はどこですか", "yomi": "ドンデ エスタ ラ エスタシオン", "emoji": "🚉", "cat": "移動"},
+    {"id": "p3-donde-bano", "es": "¿Dónde está el baño?", "ja": "トイレはどこですか", "yomi": "ドンデ エスタ エル バニョ", "emoji": "🚻", "cat": "移動"},
+    {"id": "p3-derecha", "es": "A la derecha.", "ja": "右です", "yomi": "ア ラ デレチャ", "emoji": "➡️", "cat": "移動"},
+    {"id": "p3-izquierda", "es": "A la izquierda.", "ja": "左です", "yomi": "ア ラ イスキエルダ", "emoji": "⬅️", "cat": "移動"},
+    {"id": "p3-todo-derecho", "es": "Todo derecho.", "ja": "まっすぐです", "yomi": "トド デレチョ", "emoji": "⬆️", "cat": "移動"},
+    {"id": "p3-lejos", "es": "¿Está lejos?", "ja": "遠いですか", "yomi": "エスタ レホス", "emoji": "🏔️", "cat": "移動"},
+    {"id": "p3-hora-tren", "es": "¿A qué hora sale el tren?", "ja": "電車は何時に出ますか", "yomi": "ア ケ オラ サレ エル トレン", "emoji": "🚆", "cat": "移動"},
+    {"id": "p3-me-deja", "es": "¿Me deja aquí, por favor?", "ja": "ここで降ろしてください", "yomi": "メ デハ アキ ポル ファボル", "emoji": "🛑", "cat": "乗り物"},
+    {"id": "p3-cuanto-aeropuerto", "es": "¿Cuánto cuesta hasta el aeropuerto?", "ja": "空港までいくらですか", "yomi": "クアント クエスタ アスタ エル アエロプエルト", "emoji": "💰", "cat": "乗り物"},
+    {"id": "p3-esta-direccion", "es": "A esta dirección, por favor.", "ja": "この住所までお願いします", "yomi": "ア エスタ ディレクシオン ポル ファボル", "emoji": "📍", "cat": "乗り物"},
+    {"id": "p3-voy-aeropuerto", "es": "Voy al aeropuerto.", "ja": "空港へ行きます", "yomi": "ボイ アル アエロプエルト", "emoji": "🛫", "cat": "乗り物"},
+    {"id": "p3-que-camion", "es": "¿Qué camión va al Zócalo?", "ja": "ソカロへ行くバスはどれですか", "yomi": "ケ カミオン バ アル ソカロ", "emoji": "🚌", "cat": "乗り物"},
+    {"id": "p3-parada", "es": "¿Dónde está la parada del camión?", "ja": "バス停はどこですか", "yomi": "ドンデ エスタ ラ パラダ デル カミオン", "emoji": "🚏", "cat": "乗り物"},
+    {"id": "p3-este-camion", "es": "¿Este camión va al centro?", "ja": "このバスはセントロへ行きますか", "yomi": "エステ カミオン バ アル セントロ", "emoji": "🚍", "cat": "乗り物"},
+    {"id": "p3-donde-bajo", "es": "¿Dónde me bajo?", "ja": "どこで降りればいいですか", "yomi": "ドンデ メ バホ", "emoji": "⬇️", "cat": "乗り物"},
+    {"id": "p3-una-tarjeta", "es": "Una tarjeta, por favor.", "ja": "（メトロの）カードを1枚ください", "yomi": "ウナ タルヘタ ポル ファボル", "emoji": "💳", "cat": "乗り物"},
+    {"id": "p3-necesito-taxi", "es": "Necesito un taxi.", "ja": "タクシーが必要です", "yomi": "ネセシト ウン タクシ", "emoji": "🚕", "cat": "乗り物"},
+    {"id": "p3-aqui-bien", "es": "Aquí está bien, gracias.", "ja": "ここで大丈夫です、ありがとう", "yomi": "アキ エスタ ビエン グラシアス", "emoji": "👍", "cat": "乗り物"},
+    {"id": "p3-cuanto-tiempo", "es": "¿Cuánto tiempo se hace?", "ja": "どのくらい時間がかかりますか", "yomi": "クアント ティエンポ セ アセ", "emoji": "⏱️", "cat": "乗り物"},
+    {"id": "p3-ahorita", "es": "Ahorita llegamos.", "ja": "もうすぐ着きますよ", "yomi": "アオリタ ジェガモス", "emoji": "⏳", "cat": "乗り物"},
+    {"id": "p3-dos-cuadras", "es": "Está a dos cuadras.", "ja": "2ブロック先です", "yomi": "エスタ ア ドス クアドラス", "emoji": "🧱", "cat": "道案内"},
+    {"id": "p3-esquina", "es": "Está en la esquina.", "ja": "角にあります", "yomi": "エスタ エン ラ エスキナ", "emoji": "📐", "cat": "道案内"},
+    {"id": "p3-cerca", "es": "Está cerca.", "ja": "近いです", "yomi": "エスタ セルカ", "emoji": "🤏", "cat": "道案内"},
+    {"id": "p3-siga", "es": "Siga todo derecho.", "ja": "まっすぐ行ってください", "yomi": "シガ トド デレチョ", "emoji": "🚶", "cat": "道案内"},
+    {"id": "p3-de-vuelta", "es": "Dé vuelta a la derecha.", "ja": "右に曲がってください", "yomi": "デ ブエルタ ア ラ デレチャ", "emoji": "↪️", "cat": "道案内"},
+    {"id": "p3-como-llego", "es": "¿Cómo llego al metro?", "ja": "メトロへはどう行けばいいですか", "yomi": "コモ ジェゴ アル メトロ", "emoji": "🚇", "cat": "道案内"},
+    {"id": "p3-hay-bano", "es": "¿Hay un baño por aquí?", "ja": "この近くにトイレはありますか", "yomi": "アイ ウン バニョ ポル アキ", "emoji": "🚾", "cat": "道案内"},
+    {"id": "p3-perdido", "es": "Estoy perdido.", "ja": "道に迷いました（女性は perdida）", "yomi": "エストイ ペルディド", "emoji": "😵", "cat": "道案内"}
+  ],
+  "patterns": [
+    {
+      "id": "pt3-donde",
+      "es": "¿Dónde está ___?",
+      "ja": "〜はどこですか",
+      "emoji": "📍",
+      "note": "探している場所の名前を入れるだけ。el／la（その）を付けると自然。「Disculpe,（すみません）」を前に付けるとていねい",
+      "drills": [
+        {"ja": "銀行はどこですか", "es": "¿Dónde está el banco?", "yomi": "ドンデ エスタ エル バンコ", "accept": ["Disculpe, ¿dónde está el banco?", "¿Dónde está el banco, por favor?"]},
+        {"ja": "メトロの駅はどこですか", "es": "¿Dónde está la estación del metro?", "yomi": "ドンデ エスタ ラ エスタシオン デル メトロ", "accept": ["¿Dónde está el metro?", "¿Dónde está la estación de metro?"]},
+        {"ja": "バス停はどこですか", "es": "¿Dónde está la parada del camión?", "yomi": "ドンデ エスタ ラ パラダ デル カミオン", "accept": ["¿Dónde está la parada?", "¿Dónde está la parada de camión?"]},
+        {"ja": "ホテルはどこですか", "es": "¿Dónde está el hotel?", "yomi": "ドンデ エスタ エル オテル", "accept": ["¿Dónde está mi hotel?", "¿Dónde está el hotel, por favor?"]},
+        {"ja": "薬局はどこですか", "es": "¿Dónde está la farmacia?", "yomi": "ドンデ エスタ ラ ファルマシア", "accept": ["¿Dónde está una farmacia?", "¿Dónde está la farmacia, por favor?"]},
+        {"ja": "ATMはどこですか", "es": "¿Dónde está el cajero?", "yomi": "ドンデ エスタ エル カヘロ", "accept": ["¿Dónde está el cajero automático?", "¿Dónde está un cajero?"]},
+        {"ja": "出口はどこですか", "es": "¿Dónde está la salida?", "yomi": "ドンデ エスタ ラ サリダ", "accept": ["¿Dónde está la salida, por favor?"]},
+        {"ja": "切符売り場はどこですか", "es": "¿Dónde está la taquilla?", "yomi": "ドンデ エスタ ラ タキジャ", "accept": ["¿Dónde está la taquilla, por favor?"]},
+        {"ja": "ソカロはどこですか", "es": "¿Dónde está el Zócalo?", "yomi": "ドンデ エスタ エル ソカロ", "accept": ["¿Dónde está el Zócalo, por favor?"]},
+        {"ja": "タクシー乗り場はどこですか", "es": "¿Dónde está el sitio de taxis?", "yomi": "ドンデ エスタ エル シティオ デ タクシス", "accept": ["¿Dónde está el sitio?", "¿Dónde está el sitio de taxi?"]},
+        {"ja": "病院はどこですか", "es": "¿Dónde está el hospital?", "yomi": "ドンデ エスタ エル オスピタル", "accept": ["¿Dónde está un hospital?", "¿Dónde está el hospital, por favor?"]},
+        {"ja": "博物館はどこですか", "es": "¿Dónde está el museo?", "yomi": "ドンデ エスタ エル ムセオ", "accept": ["¿Dónde está el museo, por favor?"]}
+      ]
+    },
+    {
+      "id": "pt3-voy",
+      "es": "Voy a ___.",
+      "ja": "〜へ行きます",
+      "emoji": "🚶",
+      "note": "行き先を入れるだけ。タクシーで行き先を言うときにも使える。a のあとに el が来ると al になる（Voy al centro）",
+      "drills": [
+        {"ja": "ビーチへ行きます", "es": "Voy a la playa.", "yomi": "ボイ ア ラ プラジャ", "accept": ["Voy a la playa, por favor."]},
+        {"ja": "コヨアカンへ行きます", "es": "Voy a Coyoacán.", "yomi": "ボイ ア コジョアカン", "accept": ["Voy a Coyoacán, por favor."]},
+        {"ja": "ローマ地区へ行きます", "es": "Voy a la Roma.", "yomi": "ボイ ア ラ ロマ", "accept": ["Voy a la colonia Roma.", "Voy a la Roma, por favor."]},
+        {"ja": "（自分の）ホテルへ行きます", "es": "Voy a mi hotel.", "yomi": "ボイ ア ミ オテル", "accept": ["Voy a mi hotel, por favor."]},
+        {"ja": "駅へ行きます", "es": "Voy a la estación.", "yomi": "ボイ ア ラ エスタシオン", "accept": ["Voy a la estación, por favor."]},
+        {"ja": "薬局へ行きます", "es": "Voy a la farmacia.", "yomi": "ボイ ア ラ ファルマシア", "accept": ["Voy a una farmacia."]},
+        {"ja": "ポランコへ行きます", "es": "Voy a Polanco.", "yomi": "ボイ ア ポランコ", "accept": ["Voy a Polanco, por favor."]},
+        {"ja": "広場へ行きます", "es": "Voy a la plaza.", "yomi": "ボイ ア ラ プラサ", "accept": ["Voy a la plaza, por favor."]},
+        {"ja": "グアダラハラへ行きます", "es": "Voy a Guadalajara.", "yomi": "ボイ ア グアダラハラ", "accept": []},
+        {"ja": "マデロ通りへ行きます", "es": "Voy a la calle Madero.", "yomi": "ボイ ア ラ カジェ マデロ", "accept": ["Voy a Madero.", "Voy a la calle Madero, por favor."]},
+        {"ja": "この住所へ行きます", "es": "Voy a esta dirección.", "yomi": "ボイ ア エスタ ディレクシオン", "accept": ["Voy a esta dirección, por favor."]},
+        {"ja": "グアダルーペ寺院（バシリカ）へ行きます", "es": "Voy a la Basílica.", "yomi": "ボイ ア ラ バシリカ", "accept": ["Voy a la Basílica, por favor.", "Voy a la Villa."]}
+      ]
+    },
+    {
+      "id": "pt3-necesito",
+      "es": "Necesito ___.",
+      "ja": "〜が必要です／〜しないといけない",
+      "emoji": "🙋",
+      "note": "後ろに物の名前か、動詞の辞書の形を入れるだけ。Quiero（〜がほしい）より「困っている」感じが伝わる",
+      "drills": [
+        {"ja": "タクシーが必要です", "es": "Necesito un taxi.", "yomi": "ネセシト ウン タクシ", "accept": ["Necesito un taxi, por favor."]},
+        {"ja": "地図が必要です", "es": "Necesito un mapa.", "yomi": "ネセシト ウン マパ", "accept": ["Necesito un mapa, por favor."]},
+        {"ja": "切符が必要です", "es": "Necesito un boleto.", "yomi": "ネセシト ウン ボレト", "accept": ["Necesito un boleto, por favor."]},
+        {"ja": "メトロのカードが必要です", "es": "Necesito una tarjeta del metro.", "yomi": "ネセシト ウナ タルヘタ デル メトロ", "accept": ["Necesito una tarjeta.", "Necesito una tarjeta de metro."]},
+        {"ja": "トイレに行きたいです", "es": "Necesito ir al baño.", "yomi": "ネセシト イル アル バニョ", "accept": ["Necesito un baño."]},
+        {"ja": "ATMが必要です", "es": "Necesito un cajero.", "yomi": "ネセシト ウン カヘロ", "accept": ["Necesito un cajero automático."]},
+        {"ja": "助けが必要です", "es": "Necesito ayuda.", "yomi": "ネセシト アジュダ", "accept": ["Necesito ayuda, por favor."]},
+        {"ja": "空港へ行かないといけません", "es": "Necesito ir al aeropuerto.", "yomi": "ネセシト イル アル アエロプエルト", "accept": ["Necesito ir al aeropuerto, por favor."]},
+        {"ja": "ここで降りたいです", "es": "Necesito bajarme aquí.", "yomi": "ネセシト バハルメ アキ", "accept": ["Necesito bajarme aquí, por favor."]},
+        {"ja": "3時に着かないといけません", "es": "Necesito llegar a las tres.", "yomi": "ネセシト ジェガル ア ラス トレス", "accept": []},
+        {"ja": "ホテルが必要です", "es": "Necesito un hotel.", "yomi": "ネセシト ウン オテル", "accept": []},
+        {"ja": "車が必要です", "es": "Necesito un carro.", "yomi": "ネセシト ウン カロ", "accept": []}
+      ]
+    }
+  ],
+  "listening": [
+    {"id": "l3-01", "audio_es": "Está a dos cuadras.", "ja": "2ブロック先です", "choices": ["2ブロック先です", "3ブロック先です", "2分です", "12ブロック先です"]},
+    {"id": "l3-02", "audio_es": "Siga todo derecho y luego a la izquierda.", "ja": "まっすぐ行って、それから左です", "choices": ["まっすぐ行って、それから左です", "まっすぐ行って、それから右です", "左に曲がって、それからまっすぐです", "右に曲がって、それから左です"]},
+    {"id": "l3-03", "audio_es": "Está en la esquina.", "ja": "角にあります", "choices": ["角にあります", "向かい側にあります", "となりにあります", "2ブロック先にあります"]},
+    {"id": "l3-04", "audio_es": "Dé vuelta a la derecha en el semáforo.", "ja": "信号を右に曲がってください", "choices": ["信号を右に曲がってください", "信号を左に曲がってください", "角を右に曲がってください", "信号をまっすぐ行ってください"]},
+    {"id": "l3-05", "audio_es": "Está enfrente del banco.", "ja": "銀行の向かい側です", "choices": ["銀行の向かい側です", "銀行のとなりです", "銀行の後ろです", "病院の向かい側です"]},
+    {"id": "l3-06", "audio_es": "Está al lado de la farmacia.", "ja": "薬局のとなりです", "choices": ["薬局のとなりです", "薬局の向かい側です", "病院のとなりです", "薬局の後ろです"]},
+    {"id": "l3-07", "audio_es": "Está muy cerca, a cinco minutos.", "ja": "とても近いです。5分です", "choices": ["とても近いです。5分です", "とても近いです。15分です", "とても遠いです。5時間です", "少し遠いです。50分です"]},
+    {"id": "l3-08", "audio_es": "Está lejos. Mejor tome un taxi.", "ja": "遠いです。タクシーに乗ったほうがいいです", "choices": ["遠いです。タクシーに乗ったほうがいいです", "近いです。歩いて行けます", "遠いです。メトロに乗ったほうがいいです", "近いです。タクシーはいりません"]},
+    {"id": "l3-09", "audio_es": "El tren sale a las diez.", "ja": "電車は10時に出ます", "choices": ["電車は10時に出ます", "電車は2時に出ます", "電車は12時に出ます", "電車は10時に着きます"]},
+    {"id": "l3-10", "audio_es": "Bájese en la siguiente parada.", "ja": "次の停留所で降りてください", "choices": ["次の停留所で降りてください", "次の停留所で乗ってください", "2つ先の停留所で降りてください", "この停留所で降りてください"]},
+    {"id": "l3-11", "audio_es": "Son ciento cincuenta pesos.", "ja": "150ペソです", "choices": ["150ペソです", "115ペソです", "50ペソです", "500ペソです"]},
+    {"id": "l3-12", "audio_es": "Tome la línea dos, dirección Cuatro Caminos.", "ja": "2号線のクアトロ・カミノス方面に乗ってください", "choices": ["2号線のクアトロ・カミノス方面に乗ってください", "12号線のクアトロ・カミノス方面に乗ってください", "3号線のクアトロ・カミノス方面に乗ってください", "2号線で4つ目の駅で降りてください"]},
+    {"id": "l3-13", "audio_es": "La estación está a tres cuadras, a la izquierda.", "ja": "駅は3ブロック先の左です", "choices": ["駅は3ブロック先の左です", "駅は3ブロック先の右です", "駅は2ブロック先の左です", "駅は3分先の左です"]},
+    {"id": "l3-14", "kind": "reply", "audio_es": "Buenas tardes. ¿A dónde lo llevo?", "ja": "こんにちは。どちらまでお連れしますか", "choices": ["Al Zócalo, por favor.", "Está en la esquina.", "Dos boletos, por favor.", "Sí, está cerca."], "answer": "Al Zócalo, por favor.", "choices_ja": ["ソカロまでお願いします", "角にあります", "切符を2枚ください", "はい、近いです"]},
+    {"id": "l3-15", "kind": "reply", "audio_es": "¿Lo dejo aquí o en la esquina?", "ja": "ここで降ろしますか、それとも角で？", "choices": ["En la esquina, por favor.", "A la izquierda, por favor.", "A dos cuadras.", "Voy en metro."], "answer": "En la esquina, por favor.", "choices_ja": ["角でお願いします", "左にお願いします", "2ブロック先です", "メトロで行きます"]},
+    {"id": "l3-16", "kind": "reply", "audio_es": "¿Cuántas tarjetas quiere?", "ja": "カードは何枚にしますか", "choices": ["Una, por favor.", "A la una.", "La línea uno.", "Está a una cuadra."], "answer": "Una, por favor.", "choices_ja": ["1枚お願いします", "1時に", "1号線です", "1ブロック先です"]},
+    {"id": "l3-17", "kind": "reply", "audio_es": "¿Necesita ayuda?", "ja": "何かお困りですか", "choices": ["Sí, ¿dónde está la estación?", "Sí, a la derecha.", "Son cien pesos.", "Voy a las tres."], "answer": "Sí, ¿dónde está la estación?", "choices_ja": ["はい、駅はどこですか", "はい、右です", "100ペソです", "3時に行きます"]},
+    {"id": "l3-18", "kind": "reply", "audio_es": "Son ochenta pesos.", "ja": "80ペソです", "choices": ["Aquí tiene. Gracias.", "A la derecha.", "Voy a la Roma.", "¿Está lejos?"], "answer": "Aquí tiene. Gracias.", "choices_ja": ["はい、どうぞ。ありがとう", "右です", "ローマ地区へ行きます", "遠いですか"]},
+    {"id": "l3-19", "kind": "reply", "audio_es": "¿Va a ir en metro o en taxi?", "ja": "メトロで行きますか、それともタクシーで？", "choices": ["En metro.", "A la izquierda.", "Sí, está lejos.", "A las ocho."], "answer": "En metro.", "choices_ja": ["メトロで", "左です", "はい、遠いです", "8時に"]},
+    {"id": "l3-20", "kind": "reply", "audio_es": "Ya llegamos. ¿Aquí está bien?", "ja": "着きました。ここでいいですか", "choices": ["Sí, aquí está bien, gracias.", "Sí, a dos cuadras.", "Necesito un boleto.", "¿Dónde está el baño?"], "answer": "Sí, aquí está bien, gracias.", "choices_ja": ["はい、ここで大丈夫です。ありがとう", "はい、2ブロック先です", "切符が必要です", "トイレはどこですか"]}
+  ],
+  "missions": [
+    {
+      "id": "m-taxi",
+      "title": "タクシーで行き先を言う",
+      "npc": "タクシー運転手",
+      "char": "taxista",
+      "steps": [
+        {"npc_es": "Buenas tardes. ¿A dónde lo llevo?", "npc_ja": "こんにちは。どちらまで？",
+         "replies": [
+           {"es": "A Coyoacán, por favor.", "ja": "コヨアカンまでお願いします", "yomi": "ア コジョアカン ポル ファボル", "next": 1, "accept": ["Voy a Coyoacán.", "Voy a Coyoacán, por favor."]},
+           {"es": "¿Cuánto cuesta a Coyoacán?", "ja": "コヨアカンまでいくらですか", "yomi": "クアント クエスタ ア コジョアカン", "next": 2, "accept": ["¿Cuánto cuesta hasta Coyoacán?"]},
+           {"es": "Quiero tres tacos.", "ja": "タコスを3つください", "yomi": "キエロ トレス タコス", "bad": true, "react_es": "¿Mande? Aquí no hay tacos, joven.", "react_ja": "え？ここにタコスはないよ"}
+         ]},
+        {"npc_es": "Sale. ¿A qué parte de Coyoacán?", "npc_ja": "了解。コヨアカンのどのあたり？",
+         "replies": [
+           {"es": "A la plaza, por favor.", "ja": "広場までお願いします", "yomi": "ア ラ プラサ ポル ファボル", "next": 3, "accept": ["Voy a la plaza."]},
+           {"es": "A esta dirección, por favor.", "ja": "この住所までお願いします", "yomi": "ア エスタ ディレクシオン ポル ファボル", "next": 3, "accept": ["Voy a esta dirección."]},
+           {"es": "Tengo veinte años.", "ja": "20歳です", "yomi": "テンゴ ベインテ アニョス", "bad": true, "react_es": "¿Mande?", "react_ja": "え？なんて？"}
+         ]},
+        {"npc_es": "Son como ciento cincuenta pesos. ¿Está bien?", "npc_ja": "150ペソくらいです。いいですか？",
+         "replies": [
+           {"es": "Sí, está bien. A la plaza, por favor.", "ja": "はい、大丈夫です。広場までお願いします", "yomi": "シ エスタ ビエン ア ラ プラサ ポル ファボル", "next": 3, "accept": ["Sí, a la plaza, por favor."]},
+           {"es": "A la izquierda.", "ja": "左です", "yomi": "ア ラ イスキエルダ", "bad": true, "react_es": "¿Mande? Todavía no salimos.", "react_ja": "え？まだ出発してないよ"}
+         ]},
+        {"npc_es": "Hay mucho tráfico. Se hace como media hora.", "npc_ja": "すごく混んでるね。30分くらいかかるよ",
+         "replies": [
+           {"es": "Está bien, gracias.", "ja": "大丈夫です、ありがとう", "yomi": "エスタ ビエン グラシアス", "next": 4},
+           {"es": "¿Está lejos?", "ja": "遠いですか", "yomi": "エスタ レホス", "next": 4},
+           {"es": "Dos boletos, por favor.", "ja": "切符を2枚ください", "yomi": "ドス ボレトス ポル ファボル", "bad": true, "react_es": "¿Mande? Esto es un taxi, no el metro.", "react_ja": "え？これはタクシーだよ、メトロじゃないよ"}
+         ]},
+        {"npc_es": "Ahorita llegamos. ¿Lo dejo aquí o en la esquina?", "npc_ja": "もうすぐ着くよ。ここで降ろす？それとも角で？",
+         "replies": [
+           {"es": "Aquí está bien, gracias.", "ja": "ここで大丈夫です、ありがとう", "yomi": "アキ エスタ ビエン グラシアス", "next": 5, "accept": ["¿Me deja aquí, por favor?"]},
+           {"es": "En la esquina, por favor.", "ja": "角でお願いします", "yomi": "エン ラ エスキナ ポル ファボル", "next": 5},
+           {"es": "Voy a la playa.", "ja": "ビーチへ行きます", "yomi": "ボイ ア ラ プラジャ", "bad": true, "react_es": "¿Mande? ¿No era Coyoacán?", "react_ja": "え？コヨアカンじゃなかったの？"}
+         ]},
+        {"npc_es": "Listo. Son ciento cincuenta pesos.", "npc_ja": "着きました。150ペソです",
+         "replies": [
+           {"es": "Aquí tiene. Gracias.", "ja": "はい、どうぞ。ありがとう", "yomi": "アキ ティエネ グラシアス", "next": null, "accept": ["Aquí tiene.", "Gracias, aquí tiene."]},
+           {"es": "Necesito un mapa.", "ja": "地図が必要です", "yomi": "ネセシト ウン マパ", "bad": true, "react_es": "¿Mande? Primero son ciento cincuenta pesos.", "react_ja": "え？まずは150ペソね"}
+         ]}
+      ]
+    },
+    {
+      "id": "m-camino",
+      "title": "道を聞く",
+      "npc": "近所のおばあさん",
+      "char": "abuelita",
+      "steps": [
+        {"npc_es": "¿Necesita algo, joven? ¿Está perdido?", "npc_ja": "何か困ってる？道に迷ったの？",
+         "replies": [
+           {"es": "Sí, ¿dónde está la estación del metro?", "ja": "はい、メトロの駅はどこですか", "yomi": "シ ドンデ エスタ ラ エスタシオン デル メトロ", "next": 1, "accept": ["¿Dónde está el metro?", "Sí, ¿dónde está el metro?"]},
+           {"es": "Sí, ¿hay una farmacia por aquí?", "ja": "はい、この近くに薬局はありますか", "yomi": "シ アイ ウナ ファルマシア ポル アキ", "next": 3, "accept": ["¿Dónde está la farmacia?", "Sí, ¿dónde está la farmacia?"]},
+           {"es": "Son cincuenta pesos.", "ja": "50ペソです", "yomi": "ソン シンクエンタ ペソス", "bad": true, "react_es": "¿Mande? Yo no vendo nada, mijo.", "react_ja": "え？わたしは何も売ってないよ"}
+         ]},
+        {"npc_es": "¿El metro? Está a tres cuadras. Siga todo derecho.", "npc_ja": "メトロ？3ブロック先だよ。まっすぐ行ってね",
+         "replies": [
+           {"es": "¿Todo derecho?", "ja": "まっすぐですか", "yomi": "トド デレチョ", "next": 2},
+           {"es": "A la derecha, gracias.", "ja": "右ですね、ありがとう", "yomi": "ア ラ デレチャ グラシアス", "bad": true, "react_es": "No, mijo, todo derecho.", "react_ja": "ちがうよ、まっすぐだよ"}
+         ]},
+        {"npc_es": "Sí, todo derecho, y en la esquina dé vuelta a la izquierda.", "npc_ja": "そう、まっすぐ。それから角を左に曲がるの",
+         "replies": [
+           {"es": "¿Está lejos?", "ja": "遠いですか", "yomi": "エスタ レホス", "next": 4},
+           {"es": "A la izquierda. Muchas gracias.", "ja": "左ですね。どうもありがとう", "yomi": "ア ラ イスキエルダ ムチャス グラシアス", "next": 5},
+           {"es": "A la derecha. Gracias.", "ja": "右ですね。ありがとう", "yomi": "ア ラ デレチャ グラシアス", "bad": true, "react_es": "No, no, a la izquierda.", "react_ja": "ちがうちがう、左だよ"}
+         ]},
+        {"npc_es": "Sí, hay una aquí cerquita, enfrente del banco.", "npc_ja": "あるよ。すぐそこ、銀行の向かいだよ",
+         "replies": [
+           {"es": "¿Está lejos?", "ja": "遠いですか", "yomi": "エスタ レホス", "next": 4},
+           {"es": "Muchas gracias, señora.", "ja": "どうもありがとうございます", "yomi": "ムチャス グラシアス セニョラ", "next": 5},
+           {"es": "¿A qué hora sale el tren?", "ja": "電車は何時に出ますか", "yomi": "ア ケ オラ サレ エル トレン", "bad": true, "react_es": "¿Mande? ¿El tren? Aquí no hay tren.", "react_ja": "え？電車？ここに電車はないよ"}
+         ]},
+        {"npc_es": "No, está cerca. Como cinco minutos a pie.", "npc_ja": "ううん、近いよ。歩いて5分くらい",
+         "replies": [
+           {"es": "Muchas gracias, señora.", "ja": "どうもありがとうございます", "yomi": "ムチャス グラシアス セニョラ", "next": 5},
+           {"es": "Necesito un taxi.", "ja": "タクシーが必要です", "yomi": "ネセシト ウン タクシ", "bad": true, "react_es": "¿Mande? ¿Para cinco minutos?", "react_ja": "え？たった5分なのに？"}
+         ]},
+        {"npc_es": "De nada, joven. ¡Que le vaya bien!", "npc_ja": "どういたしまして。気をつけてね！",
+         "replies": [
+           {"es": "Gracias, igualmente.", "ja": "ありがとう、あなたも", "yomi": "グラシアス イグアルメンテ", "next": null, "accept": ["Gracias.", "Muchas gracias."]},
+           {"es": "Voy a la playa.", "ja": "ビーチへ行きます", "yomi": "ボイ ア ラ プラジャ", "bad": true, "react_es": "¿Mande? ¿No iba al metro?", "react_ja": "え？メトロに行くんじゃなかったの？"}
+         ]}
+      ]
+    },
+    {
+      "id": "m-metro",
+      "title": "メトロの切符売り場で",
+      "npc": "お店の人",
+      "char": "vendedor",
+      "steps": [
+        {"npc_es": "Buenas. ¿Qué va a querer?", "npc_ja": "どうぞ。何にしますか",
+         "replies": [
+           {"es": "Una tarjeta, por favor.", "ja": "カードを1枚ください", "yomi": "ウナ タルヘタ ポル ファボル", "next": 2, "accept": ["Necesito una tarjeta.", "Quiero una tarjeta, por favor."]},
+           {"es": "¿Cuánto cuesta el metro?", "ja": "メトロはいくらですか", "yomi": "クアント クエスタ エル メトロ", "next": 1, "accept": ["¿Cuánto cuesta un viaje?"]},
+           {"es": "Tengo veinte años.", "ja": "20歳です", "yomi": "テンゴ ベインテ アニョス", "bad": true, "react_es": "¿Mande?", "react_ja": "え？なんて？"}
+         ]},
+        {"npc_es": "El viaje cuesta cinco pesos, pero necesita una tarjeta.", "npc_ja": "1回5ペソです。でもカードが必要ですよ",
+         "replies": [
+           {"es": "Una tarjeta, por favor.", "ja": "カードを1枚ください", "yomi": "ウナ タルヘタ ポル ファボル", "next": 2, "accept": ["Necesito una tarjeta."]},
+           {"es": "A la derecha.", "ja": "右です", "yomi": "ア ラ デレチャ", "bad": true, "react_es": "¿Mande?", "react_ja": "え？なんて？"}
+         ]},
+        {"npc_es": "La tarjeta cuesta quince pesos. ¿Cuánto le pongo de saldo?", "npc_ja": "カードは15ペソです。いくらチャージしますか",
+         "replies": [
+           {"es": "Cincuenta pesos, por favor.", "ja": "50ペソお願いします", "yomi": "シンクエンタ ペソス ポル ファボル", "next": 3, "accept": ["Cincuenta, por favor."]},
+           {"es": "Cien pesos, por favor.", "ja": "100ペソお願いします", "yomi": "シエン ペソス ポル ファボル", "next": 3, "accept": ["Cien, por favor."]},
+           {"es": "En la esquina.", "ja": "角にあります", "yomi": "エン ラ エスキナ", "bad": true, "react_es": "¿Mande? ¿Cuánto le pongo?", "react_ja": "え？いくら入れますか？"}
+         ]},
+        {"npc_es": "Listo. Aquí tiene su tarjeta.", "npc_ja": "はい、できました。カードをどうぞ",
+         "replies": [
+           {"es": "Gracias. ¿Dónde está la línea tres?", "ja": "ありがとう。3号線はどこですか", "yomi": "グラシアス ドンデ エスタ ラ リネア トレス", "next": 4, "accept": ["¿Dónde está la línea tres?"]},
+           {"es": "Muchas gracias.", "ja": "どうもありがとう", "yomi": "ムチャス グラシアス", "next": null, "accept": ["Gracias."]},
+           {"es": "Quiero tres tacos.", "ja": "タコスを3つください", "yomi": "キエロ トレス タコス", "bad": true, "react_es": "¿Mande? Aquí solo hay tarjetas.", "react_ja": "え？ここはカードしか売ってないよ"}
+         ]},
+        {"npc_es": "La línea tres está por allá, a la izquierda.", "npc_ja": "3号線はあっち、左ですよ",
+         "replies": [
+           {"es": "A la izquierda. ¡Gracias!", "ja": "左ですね。ありがとう！", "yomi": "ア ラ イスキエルダ グラシアス", "next": null, "accept": ["Gracias.", "Muchas gracias."]},
+           {"es": "A la derecha, gracias.", "ja": "右ですね、ありがとう", "yomi": "ア ラ デレチャ グラシアス", "bad": true, "react_es": "No, joven, a la izquierda.", "react_ja": "いや、左ですよ"}
+         ]}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2352 @@
+{
+  "level": 2,
+  "title": "食べる・買う",
+  "words": [
+    {
+      "id": "w2-taco",
+      "es": "taco",
+      "ja": "タコス",
+      "yomi": "タコ",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🌮"
+    },
+    {
+      "id": "w2-tortilla",
+      "es": "tortilla",
+      "ja": "トルティーヤ",
+      "yomi": "トルティジャ",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🫓"
+    },
+    {
+      "id": "w2-salsa",
+      "es": "salsa",
+      "ja": "サルサ（ソース）",
+      "yomi": "サルサ",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🥫"
+    },
+    {
+      "id": "w2-quesadilla",
+      "es": "quesadilla",
+      "ja": "ケサディーヤ（チーズ入りの包み焼き）",
+      "yomi": "ケサディジャ",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🧀"
+    },
+    {
+      "id": "w2-torta",
+      "es": "torta",
+      "ja": "トルタ（メキシコのサンドイッチ）",
+      "yomi": "トルタ",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🥪"
+    },
+    {
+      "id": "w2-tamal",
+      "es": "tamal",
+      "ja": "タマル（トウモロコシの蒸し料理）",
+      "yomi": "タマル",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🫔"
+    },
+    {
+      "id": "w2-elote",
+      "es": "elote",
+      "ja": "トウモロコシ（屋台のゆでトウモロコシ）",
+      "yomi": "エロテ",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🌽"
+    },
+    {
+      "id": "w2-pozole",
+      "es": "pozole",
+      "ja": "ポソレ（トウモロコシと肉のスープ）",
+      "yomi": "ポソレ",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🍲"
+    },
+    {
+      "id": "w2-enchiladas",
+      "es": "enchiladas",
+      "ja": "エンチラーダ（ソースをかけた巻きトルティーヤ）",
+      "yomi": "エンチラダス",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🌯"
+    },
+    {
+      "id": "w2-guacamole",
+      "es": "guacamole",
+      "ja": "ワカモレ（アボカドのディップ）",
+      "yomi": "グアカモレ",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🥑"
+    },
+    {
+      "id": "w2-pastor",
+      "es": "al pastor",
+      "ja": "パストール（味付け豚肉のタコス）",
+      "yomi": "アル パストール",
+      "tags": [
+        "食べ物",
+        "メキシコ料理"
+      ],
+      "emoji": "🍖"
+    },
+    {
+      "id": "w2-comida-corrida",
+      "es": "comida corrida",
+      "ja": "日替わり定食",
+      "yomi": "コミダ コリダ",
+      "tags": [
+        "食べ物",
+        "食堂"
+      ],
+      "emoji": "🍱"
+    },
+    {
+      "id": "w2-frijoles",
+      "es": "frijoles",
+      "ja": "煮豆",
+      "yomi": "フリホレス",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🫘"
+    },
+    {
+      "id": "w2-arroz",
+      "es": "arroz",
+      "ja": "ご飯（米）",
+      "yomi": "アロス",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🍚"
+    },
+    {
+      "id": "w2-carne",
+      "es": "carne",
+      "ja": "肉",
+      "yomi": "カルネ",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🥩"
+    },
+    {
+      "id": "w2-pollo",
+      "es": "pollo",
+      "ja": "鶏肉",
+      "yomi": "ポジョ",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🍗"
+    },
+    {
+      "id": "w2-pescado",
+      "es": "pescado",
+      "ja": "魚（料理した魚）",
+      "yomi": "ペスカド",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🐟"
+    },
+    {
+      "id": "w2-queso",
+      "es": "queso",
+      "ja": "チーズ",
+      "yomi": "ケソ",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🧀"
+    },
+    {
+      "id": "w2-huevo",
+      "es": "huevo",
+      "ja": "卵",
+      "yomi": "ウエボ",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🥚"
+    },
+    {
+      "id": "w2-pan",
+      "es": "pan",
+      "ja": "パン",
+      "yomi": "パン",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🍞"
+    },
+    {
+      "id": "w2-sopa",
+      "es": "sopa",
+      "ja": "スープ",
+      "yomi": "ソパ",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🥣"
+    },
+    {
+      "id": "w2-papas",
+      "es": "papas",
+      "ja": "ポテト／じゃがいも",
+      "yomi": "パパス",
+      "tags": [
+        "食べ物",
+        "野菜"
+      ],
+      "emoji": "🍟"
+    },
+    {
+      "id": "w2-postre",
+      "es": "postre",
+      "ja": "デザート",
+      "yomi": "ポストレ",
+      "tags": [
+        "食べ物"
+      ],
+      "emoji": "🍮"
+    },
+    {
+      "id": "w2-chile",
+      "es": "chile",
+      "ja": "唐辛子",
+      "yomi": "チレ",
+      "tags": [
+        "野菜",
+        "味"
+      ],
+      "emoji": "🌶️"
+    },
+    {
+      "id": "w2-picante",
+      "es": "picante",
+      "ja": "辛い",
+      "yomi": "ピカンテ",
+      "tags": [
+        "味"
+      ],
+      "emoji": "🔥"
+    },
+    {
+      "id": "w2-cebolla",
+      "es": "cebolla",
+      "ja": "玉ねぎ",
+      "yomi": "セボジャ",
+      "tags": [
+        "野菜"
+      ],
+      "emoji": "🧅"
+    },
+    {
+      "id": "w2-cilantro",
+      "es": "cilantro",
+      "ja": "パクチー",
+      "yomi": "シラントロ",
+      "tags": [
+        "野菜"
+      ],
+      "emoji": "🌿"
+    },
+    {
+      "id": "w2-jitomate",
+      "es": "jitomate",
+      "ja": "トマト",
+      "yomi": "ヒトマテ",
+      "tags": [
+        "野菜"
+      ],
+      "emoji": "🍅"
+    },
+    {
+      "id": "w2-aguacate",
+      "es": "aguacate",
+      "ja": "アボカド",
+      "yomi": "アグアカテ",
+      "tags": [
+        "野菜"
+      ],
+      "emoji": "🥑"
+    },
+    {
+      "id": "w2-lechuga",
+      "es": "lechuga",
+      "ja": "レタス",
+      "yomi": "レチュガ",
+      "tags": [
+        "野菜"
+      ],
+      "emoji": "🥬"
+    },
+    {
+      "id": "w2-zanahoria",
+      "es": "zanahoria",
+      "ja": "にんじん",
+      "yomi": "サナオリア",
+      "tags": [
+        "野菜"
+      ],
+      "emoji": "🥕"
+    },
+    {
+      "id": "w2-limon",
+      "es": "limón",
+      "ja": "ライム（メキシコの小さい緑のレモン）",
+      "yomi": "リモン",
+      "tags": [
+        "果物"
+      ],
+      "emoji": "🍋"
+    },
+    {
+      "id": "w2-mango",
+      "es": "mango",
+      "ja": "マンゴー",
+      "yomi": "マンゴ",
+      "tags": [
+        "果物"
+      ],
+      "emoji": "🥭"
+    },
+    {
+      "id": "w2-platano",
+      "es": "plátano",
+      "ja": "バナナ",
+      "yomi": "プラタノ",
+      "tags": [
+        "果物"
+      ],
+      "emoji": "🍌"
+    },
+    {
+      "id": "w2-pina",
+      "es": "piña",
+      "ja": "パイナップル",
+      "yomi": "ピニャ",
+      "tags": [
+        "果物"
+      ],
+      "emoji": "🍍"
+    },
+    {
+      "id": "w2-manzana",
+      "es": "manzana",
+      "ja": "りんご",
+      "yomi": "マンサナ",
+      "tags": [
+        "果物"
+      ],
+      "emoji": "🍎"
+    },
+    {
+      "id": "w2-naranja",
+      "es": "naranja",
+      "ja": "オレンジ",
+      "yomi": "ナランハ",
+      "tags": [
+        "果物"
+      ],
+      "emoji": "🍊"
+    },
+    {
+      "id": "w2-sandia",
+      "es": "sandía",
+      "ja": "スイカ",
+      "yomi": "サンディア",
+      "tags": [
+        "果物"
+      ],
+      "emoji": "🍉"
+    },
+    {
+      "id": "w2-fresa",
+      "es": "fresa",
+      "ja": "いちご",
+      "yomi": "フレサ",
+      "tags": [
+        "果物"
+      ],
+      "emoji": "🍓"
+    },
+    {
+      "id": "w2-agua",
+      "es": "agua",
+      "ja": "水",
+      "yomi": "アグア",
+      "tags": [
+        "飲み物"
+      ],
+      "emoji": "💧"
+    },
+    {
+      "id": "w2-cafe",
+      "es": "café",
+      "ja": "コーヒー",
+      "yomi": "カフェ",
+      "tags": [
+        "飲み物"
+      ],
+      "emoji": "☕"
+    },
+    {
+      "id": "w2-refresco",
+      "es": "refresco",
+      "ja": "炭酸飲料（コーラなど）",
+      "yomi": "レフレスコ",
+      "tags": [
+        "飲み物"
+      ],
+      "emoji": "🥤"
+    },
+    {
+      "id": "w2-jugo",
+      "es": "jugo",
+      "ja": "ジュース",
+      "yomi": "フゴ",
+      "tags": [
+        "飲み物"
+      ],
+      "emoji": "🧃"
+    },
+    {
+      "id": "w2-horchata",
+      "es": "horchata",
+      "ja": "オルチャータ（お米の甘い飲み物）",
+      "yomi": "オルチャータ",
+      "tags": [
+        "飲み物",
+        "メキシコ料理"
+      ],
+      "emoji": "🥛"
+    },
+    {
+      "id": "w2-leche",
+      "es": "leche",
+      "ja": "牛乳",
+      "yomi": "レチェ",
+      "tags": [
+        "飲み物"
+      ],
+      "emoji": "🍼"
+    },
+    {
+      "id": "w2-te",
+      "es": "té",
+      "ja": "お茶",
+      "yomi": "テ",
+      "tags": [
+        "飲み物"
+      ],
+      "emoji": "🍵"
+    },
+    {
+      "id": "w2-cerveza",
+      "es": "cerveza",
+      "ja": "ビール",
+      "yomi": "セルベサ",
+      "tags": [
+        "飲み物"
+      ],
+      "emoji": "🍺"
+    },
+    {
+      "id": "w2-peso",
+      "es": "peso",
+      "ja": "ペソ（メキシコのお金）",
+      "yomi": "ペソ",
+      "tags": [
+        "お金"
+      ],
+      "emoji": "💰"
+    },
+    {
+      "id": "w2-dinero",
+      "es": "dinero",
+      "ja": "お金",
+      "yomi": "ディネロ",
+      "tags": [
+        "お金"
+      ],
+      "emoji": "💵"
+    },
+    {
+      "id": "w2-efectivo",
+      "es": "efectivo",
+      "ja": "現金",
+      "yomi": "エフェクティボ",
+      "tags": [
+        "お金"
+      ],
+      "emoji": "💴"
+    },
+    {
+      "id": "w2-tarjeta",
+      "es": "tarjeta",
+      "ja": "カード",
+      "yomi": "タルヘタ",
+      "tags": [
+        "お金"
+      ],
+      "emoji": "💳"
+    },
+    {
+      "id": "w2-cambio",
+      "es": "cambio",
+      "ja": "おつり／小銭",
+      "yomi": "カンビオ",
+      "tags": [
+        "お金"
+      ],
+      "emoji": "🪙"
+    },
+    {
+      "id": "w2-precio",
+      "es": "precio",
+      "ja": "値段",
+      "yomi": "プレシオ",
+      "tags": [
+        "お金",
+        "買い物"
+      ],
+      "emoji": "🏷️"
+    },
+    {
+      "id": "w2-cuenta",
+      "es": "cuenta",
+      "ja": "お会計（伝票）",
+      "yomi": "クエンタ",
+      "tags": [
+        "お金",
+        "食堂"
+      ],
+      "emoji": "🧾"
+    },
+    {
+      "id": "w2-propina",
+      "es": "propina",
+      "ja": "チップ",
+      "yomi": "プロピナ",
+      "tags": [
+        "お金",
+        "食堂"
+      ],
+      "emoji": "🤝"
+    },
+    {
+      "id": "w2-barato",
+      "es": "barato",
+      "ja": "安い",
+      "yomi": "バラト",
+      "tags": [
+        "買い物"
+      ],
+      "emoji": "👍"
+    },
+    {
+      "id": "w2-caro",
+      "es": "caro",
+      "ja": "（値段が）高い",
+      "yomi": "カロ",
+      "tags": [
+        "買い物"
+      ],
+      "emoji": "💸"
+    },
+    {
+      "id": "w2-kilo",
+      "es": "kilo",
+      "ja": "キロ（重さ）",
+      "yomi": "キロ",
+      "tags": [
+        "買い物"
+      ],
+      "emoji": "⚖️"
+    },
+    {
+      "id": "w2-bolsa",
+      "es": "bolsa",
+      "ja": "袋／バッグ",
+      "yomi": "ボルサ",
+      "tags": [
+        "買い物",
+        "服"
+      ],
+      "emoji": "👜"
+    },
+    {
+      "id": "w2-talla",
+      "es": "talla",
+      "ja": "（服の）サイズ",
+      "yomi": "タジャ",
+      "tags": [
+        "買い物",
+        "服"
+      ],
+      "emoji": "📏"
+    },
+    {
+      "id": "w2-camisa",
+      "es": "camisa",
+      "ja": "シャツ",
+      "yomi": "カミサ",
+      "tags": [
+        "服"
+      ],
+      "emoji": "👔"
+    },
+    {
+      "id": "w2-playera",
+      "es": "playera",
+      "ja": "Tシャツ",
+      "yomi": "プラジェラ",
+      "tags": [
+        "服"
+      ],
+      "emoji": "👕"
+    },
+    {
+      "id": "w2-pantalones",
+      "es": "pantalones",
+      "ja": "ズボン",
+      "yomi": "パンタロネス",
+      "tags": [
+        "服"
+      ],
+      "emoji": "👖"
+    },
+    {
+      "id": "w2-vestido",
+      "es": "vestido",
+      "ja": "ワンピース",
+      "yomi": "ベスティド",
+      "tags": [
+        "服"
+      ],
+      "emoji": "👗"
+    },
+    {
+      "id": "w2-zapatos",
+      "es": "zapatos",
+      "ja": "靴",
+      "yomi": "サパトス",
+      "tags": [
+        "服"
+      ],
+      "emoji": "👞"
+    },
+    {
+      "id": "w2-sombrero",
+      "es": "sombrero",
+      "ja": "つばの広い帽子",
+      "yomi": "ソンブレロ",
+      "tags": [
+        "服"
+      ],
+      "emoji": "👒"
+    },
+    {
+      "id": "w2-mercado",
+      "es": "mercado",
+      "ja": "市場",
+      "yomi": "メルカド",
+      "tags": [
+        "場所"
+      ],
+      "emoji": "🧺"
+    },
+    {
+      "id": "w2-puesto",
+      "es": "puesto",
+      "ja": "屋台／お店のスタンド",
+      "yomi": "プエスト",
+      "tags": [
+        "場所"
+      ],
+      "emoji": "⛺"
+    },
+    {
+      "id": "w2-mesa",
+      "es": "mesa",
+      "ja": "テーブル",
+      "yomi": "メサ",
+      "tags": [
+        "食堂"
+      ],
+      "emoji": "🍽️"
+    },
+    {
+      "id": "w2-servilleta",
+      "es": "servilleta",
+      "ja": "紙ナプキン",
+      "yomi": "セルビジェタ",
+      "tags": [
+        "食堂"
+      ],
+      "emoji": "🧻"
+    },
+    {
+      "id": "w2-cuatrocientos",
+      "es": "cuatrocientos",
+      "ja": "400",
+      "yomi": "クアトロシエントス",
+      "tags": [
+        "数"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "w2-doscientos",
+      "es": "doscientos",
+      "ja": "200",
+      "yomi": "ドスシエントス",
+      "tags": [
+        "数"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "w2-trescientos",
+      "es": "trescientos",
+      "ja": "300",
+      "yomi": "トレスシエントス",
+      "tags": [
+        "数"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "w2-quinientos",
+      "es": "quinientos",
+      "ja": "500",
+      "yomi": "キニエントス",
+      "tags": [
+        "数"
+      ],
+      "emoji": "🔢"
+    },
+    {
+      "id": "w2-mil",
+      "es": "mil",
+      "ja": "1000",
+      "yomi": "ミル",
+      "tags": [
+        "数"
+      ],
+      "emoji": "🔢"
+    }
+  ],
+  "phrases": [
+    {
+      "id": "p2-mesa-dos",
+      "es": "Una mesa para dos, por favor.",
+      "ja": "2人用のテーブルをお願いします",
+      "yomi": "ウナ メサ パラ ドス ポル ファボール",
+      "cat": "レストラン",
+      "emoji": "🍽️"
+    },
+    {
+      "id": "p2-menu",
+      "es": "El menú, por favor.",
+      "ja": "メニューをお願いします",
+      "yomi": "エル メヌー ポル ファボール",
+      "cat": "レストラン",
+      "emoji": "📋"
+    },
+    {
+      "id": "p2-agua",
+      "es": "Quiero agua, por favor.",
+      "ja": "水をください",
+      "yomi": "キエロ アグア ポル ファボール",
+      "cat": "レストラン",
+      "emoji": "💧"
+    },
+    {
+      "id": "p2-quisiera-cafe",
+      "es": "Quisiera un café.",
+      "ja": "コーヒーをいただきたいです",
+      "yomi": "キシエラ ウン カフェ",
+      "cat": "レストラン",
+      "emoji": "☕"
+    },
+    {
+      "id": "p2-esto",
+      "es": "Esto, por favor.",
+      "ja": "これをください（指さして）",
+      "yomi": "エスト ポル ファボール",
+      "cat": "レストラン",
+      "emoji": "👉"
+    },
+    {
+      "id": "p2-sin-carne",
+      "es": "Sin carne, por favor.",
+      "ja": "肉なしでお願いします",
+      "yomi": "シン カルネ ポル ファボール",
+      "cat": "レストラン",
+      "emoji": "🥗"
+    },
+    {
+      "id": "p2-muy-rico",
+      "es": "¡Está muy rico!",
+      "ja": "とても美味しい！",
+      "yomi": "エスタ ムイ リコ",
+      "cat": "レストラン",
+      "emoji": "😋"
+    },
+    {
+      "id": "p2-cuenta",
+      "es": "La cuenta, por favor.",
+      "ja": "お会計をお願いします",
+      "yomi": "ラ クエンタ ポル ファボール",
+      "cat": "レストラン",
+      "emoji": "🧾"
+    },
+    {
+      "id": "p2-tarjeta",
+      "es": "¿Puedo pagar con tarjeta?",
+      "ja": "カードで払えますか",
+      "yomi": "プエド パガール コン タルヘタ",
+      "cat": "レストラン",
+      "emoji": "💳"
+    },
+    {
+      "id": "p2-cuanto-cuesta",
+      "es": "¿Cuánto cuesta?",
+      "ja": "いくらですか",
+      "yomi": "クアント クエスタ",
+      "cat": "買い物",
+      "emoji": "🏷️"
+    },
+    {
+      "id": "p2-muy-caro",
+      "es": "Es muy caro.",
+      "ja": "高すぎます",
+      "yomi": "エス ムイ カロ",
+      "cat": "買い物",
+      "emoji": "💸"
+    },
+    {
+      "id": "p2-mirando",
+      "es": "Solo estoy mirando.",
+      "ja": "見ているだけです",
+      "yomi": "ソロ エストイ ミランド",
+      "cat": "買い物",
+      "emoji": "👀"
+    },
+    {
+      "id": "p2-me-lo-llevo",
+      "es": "Me lo llevo.",
+      "ja": "これにします（買います）",
+      "yomi": "メ ロ イェボ",
+      "cat": "買い物",
+      "emoji": "🛍️"
+    },
+    {
+      "id": "p2-otra-talla",
+      "es": "¿Tiene otra talla?",
+      "ja": "別のサイズはありますか",
+      "yomi": "ティエネ オトラ タジャ",
+      "cat": "買い物",
+      "emoji": "📏"
+    },
+    {
+      "id": "p2-para-llevar",
+      "es": "Para llevar, por favor.",
+      "ja": "持ち帰りでお願いします",
+      "yomi": "パラ ジェバール ポル ファボール",
+      "cat": "屋台・食堂",
+      "emoji": "🥡"
+    },
+    {
+      "id": "p2-para-aqui",
+      "es": "Para aquí.",
+      "ja": "ここで食べます",
+      "yomi": "パラ アキ",
+      "cat": "屋台・食堂",
+      "emoji": "🪑"
+    },
+    {
+      "id": "p2-con-todo",
+      "es": "Con todo, por favor.",
+      "ja": "全部のせでお願いします（玉ねぎとパクチー入り）",
+      "yomi": "コン トド ポル ファボール",
+      "cat": "屋台・食堂",
+      "emoji": "🌮"
+    },
+    {
+      "id": "p2-sin-cebolla",
+      "es": "Sin cebolla, por favor.",
+      "ja": "玉ねぎ抜きでお願いします",
+      "yomi": "シン セボジャ ポル ファボール",
+      "cat": "屋台・食堂",
+      "emoji": "🧅"
+    },
+    {
+      "id": "p2-me-da",
+      "es": "¿Me da dos tacos, por favor?",
+      "ja": "タコスを2つもらえますか",
+      "yomi": "メ ダ ドス タコス ポル ファボール",
+      "cat": "屋台・食堂",
+      "emoji": "✌️"
+    },
+    {
+      "id": "p2-recomienda",
+      "es": "¿Qué me recomienda?",
+      "ja": "おすすめは何ですか",
+      "yomi": "ケ メ レコミエンダ",
+      "cat": "屋台・食堂",
+      "emoji": "⭐"
+    },
+    {
+      "id": "p2-pica",
+      "es": "¿Pica mucho?",
+      "ja": "すごく辛いですか",
+      "yomi": "ピカ ムーチョ",
+      "cat": "屋台・食堂",
+      "emoji": "🌶️"
+    },
+    {
+      "id": "p2-no-picante",
+      "es": "No muy picante, por favor.",
+      "ja": "あまり辛くしないでください",
+      "yomi": "ノ ムイ ピカンテ ポル ファボール",
+      "cat": "屋台・食堂",
+      "emoji": "🙏"
+    },
+    {
+      "id": "p2-es-todo",
+      "es": "Es todo, gracias.",
+      "ja": "以上です、ありがとう",
+      "yomi": "エス トド グラシアス",
+      "cat": "屋台・食堂",
+      "emoji": "✅"
+    },
+    {
+      "id": "p2-provecho",
+      "es": "¡Buen provecho!",
+      "ja": "どうぞ召し上がれ（食事中の人へのあいさつ）",
+      "yomi": "ブエン プロベチョ",
+      "cat": "屋台・食堂",
+      "emoji": "🍴"
+    },
+    {
+      "id": "p2-cuanto-es",
+      "es": "¿Cuánto es?",
+      "ja": "全部でいくらですか",
+      "yomi": "クアント エス",
+      "cat": "買い物",
+      "emoji": "🧮"
+    },
+    {
+      "id": "p2-descuento",
+      "es": "¿Me hace un descuento?",
+      "ja": "まけてもらえますか",
+      "yomi": "メ アセ ウン デスクエント",
+      "cat": "買い物",
+      "emoji": "🤏"
+    },
+    {
+      "id": "p2-tiene-cambio",
+      "es": "¿Tiene cambio?",
+      "ja": "おつり（細かいお金）はありますか",
+      "yomi": "ティエネ カンビオ",
+      "cat": "買い物",
+      "emoji": "🪙"
+    },
+    {
+      "id": "p2-aqui-tiene",
+      "es": "Aquí tiene.",
+      "ja": "はい、どうぞ（お金や物を渡して）",
+      "yomi": "アキ ティエネ",
+      "cat": "買い物",
+      "emoji": "🤲"
+    },
+    {
+      "id": "p2-quedese",
+      "es": "Quédese con el cambio.",
+      "ja": "おつりはとっておいてください",
+      "yomi": "ケデセ コン エル カンビオ",
+      "cat": "買い物",
+      "emoji": "😊"
+    }
+  ],
+  "patterns": [
+    {
+      "id": "pt2-quiero",
+      "es": "Quiero ___.",
+      "ja": "〜がほしい／〜をください",
+      "emoji": "🙋",
+      "note": "Quiero（キエロ）のあとに、ほしい物の名前を入れるだけ。お店で一番使う形。最後に por favor を付けるとていねい",
+      "drills": [
+        {
+          "ja": "タコスを3つください",
+          "es": "Quiero tres tacos.",
+          "yomi": "キエロ トレス タコス",
+          "accept": [
+            "Quiero tres tacos, por favor.",
+            "Quiero tres tacos por favor"
+          ]
+        },
+        {
+          "ja": "水がほしい",
+          "es": "Quiero agua.",
+          "yomi": "キエロ アグア",
+          "accept": [
+            "Quiero agua, por favor.",
+            "Quiero un agua."
+          ]
+        },
+        {
+          "ja": "コーヒーを1つください",
+          "es": "Quiero un café.",
+          "yomi": "キエロ ウン カフェ",
+          "accept": [
+            "Quiero café.",
+            "Quiero un café, por favor."
+          ]
+        },
+        {
+          "ja": "ケサディーヤを1つください",
+          "es": "Quiero una quesadilla.",
+          "yomi": "キエロ ウナ ケサディジャ",
+          "accept": [
+            "Quiero una quesadilla, por favor.",
+            "Quiero quesadilla."
+          ]
+        },
+        {
+          "ja": "オルチャータがほしい",
+          "es": "Quiero una horchata.",
+          "yomi": "キエロ ウナ オルチャータ",
+          "accept": [
+            "Quiero horchata.",
+            "Quiero un agua de horchata."
+          ]
+        },
+        {
+          "ja": "炭酸飲料を1つください",
+          "es": "Quiero un refresco.",
+          "yomi": "キエロ ウン レフレスコ",
+          "accept": [
+            "Quiero refresco.",
+            "Quiero un refresco, por favor."
+          ]
+        },
+        {
+          "ja": "パストールのタコスを2つください",
+          "es": "Quiero dos tacos al pastor.",
+          "yomi": "キエロ ドス タコス アル パストール",
+          "accept": [
+            "Quiero dos tacos de pastor.",
+            "Quiero dos tacos al pastor, por favor."
+          ]
+        },
+        {
+          "ja": "ビールを1つください",
+          "es": "Quiero una cerveza.",
+          "yomi": "キエロ ウナ セルベサ",
+          "accept": [
+            "Quiero cerveza.",
+            "Quiero una cerveza, por favor."
+          ]
+        },
+        {
+          "ja": "マンゴージュースがほしい",
+          "es": "Quiero un jugo de mango.",
+          "yomi": "キエロ ウン フゴ デ マンゴ",
+          "accept": [
+            "Quiero jugo de mango.",
+            "Quiero un jugo de mango, por favor."
+          ]
+        },
+        {
+          "ja": "トルタを1つください",
+          "es": "Quiero una torta.",
+          "yomi": "キエロ ウナ トルタ",
+          "accept": [
+            "Quiero torta.",
+            "Quiero una torta, por favor."
+          ]
+        },
+        {
+          "ja": "これがほしい",
+          "es": "Quiero esto.",
+          "yomi": "キエロ エスト",
+          "accept": [
+            "Quiero este.",
+            "Quiero esto, por favor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt2-tiene",
+      "es": "¿Tiene ___?",
+      "ja": "〜はありますか",
+      "emoji": "🔍",
+      "note": "Tiene（ティエネ）＝「（あなたは）持っていますか」。店の人に、ほしい物があるか聞くときに使う。語尾を上げて言う",
+      "drills": [
+        {
+          "ja": "トルティーヤはありますか",
+          "es": "¿Tiene tortillas?",
+          "yomi": "ティエネ トルティジャス",
+          "accept": [
+            "¿Tiene tortilla?",
+            "¿Tiene tortillas, por favor?"
+          ]
+        },
+        {
+          "ja": "別のサイズはありますか",
+          "es": "¿Tiene otra talla?",
+          "yomi": "ティエネ オトラ タジャ",
+          "accept": [
+            "¿Tiene otra talla, por favor?"
+          ]
+        },
+        {
+          "ja": "ライムはありますか",
+          "es": "¿Tiene limones?",
+          "yomi": "ティエネ リモネス",
+          "accept": [
+            "¿Tiene limón?",
+            "¿Tiene limones, por favor?"
+          ]
+        },
+        {
+          "ja": "炭酸飲料はありますか",
+          "es": "¿Tiene refrescos?",
+          "yomi": "ティエネ レフレスコス",
+          "accept": [
+            "¿Tiene refresco?"
+          ]
+        },
+        {
+          "ja": "おつり（細かいお金）はありますか",
+          "es": "¿Tiene cambio?",
+          "yomi": "ティエネ カンビオ",
+          "accept": [
+            "¿Tiene cambio, por favor?"
+          ]
+        },
+        {
+          "ja": "サルサはありますか",
+          "es": "¿Tiene salsa?",
+          "yomi": "ティエネ サルサ",
+          "accept": [
+            "¿Tiene salsas?",
+            "¿Tiene salsa, por favor?"
+          ]
+        },
+        {
+          "ja": "小さいサイズはありますか",
+          "es": "¿Tiene talla chica?",
+          "yomi": "ティエネ タジャ チカ",
+          "accept": [
+            "¿Tiene una talla chica?",
+            "¿Tiene talla más chica?"
+          ]
+        },
+        {
+          "ja": "袋はありますか",
+          "es": "¿Tiene una bolsa?",
+          "yomi": "ティエネ ウナ ボルサ",
+          "accept": [
+            "¿Tiene bolsa?",
+            "¿Tiene una bolsa, por favor?"
+          ]
+        },
+        {
+          "ja": "英語のメニューはありますか",
+          "es": "¿Tiene menú en inglés?",
+          "yomi": "ティエネ メヌー エン イングレス",
+          "accept": [
+            "¿Tiene un menú en inglés?",
+            "¿Tiene el menú en inglés?"
+          ]
+        },
+        {
+          "ja": "肉なしの料理はありますか",
+          "es": "¿Tiene algo sin carne?",
+          "yomi": "ティエネ アルゴ シン カルネ",
+          "accept": [
+            "¿Tiene comida sin carne?",
+            "¿Tiene algo vegetariano?"
+          ]
+        },
+        {
+          "ja": "アボカドはありますか",
+          "es": "¿Tiene aguacates?",
+          "yomi": "ティエネ アグアカテス",
+          "accept": [
+            "¿Tiene aguacate?",
+            "¿Tiene aguacates, por favor?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt2-cuanto",
+      "es": "¿Cuánto cuesta ___?",
+      "ja": "〜はいくらですか",
+      "emoji": "💲",
+      "note": "¿Cuánto cuesta?（いくら？）のあとに物を入れる。1つの物に使う形（este／esta＝この）",
+      "drills": [
+        {
+          "ja": "これはいくらですか",
+          "es": "¿Cuánto cuesta esto?",
+          "yomi": "クアント クエスタ エスト",
+          "accept": [
+            "¿Cuánto cuesta este?",
+            "¿Cuánto cuesta esta?"
+          ]
+        },
+        {
+          "ja": "タコス1つはいくらですか",
+          "es": "¿Cuánto cuesta un taco?",
+          "yomi": "クアント クエスタ ウン タコ",
+          "accept": [
+            "¿Cuánto cuesta el taco?"
+          ]
+        },
+        {
+          "ja": "このシャツはいくらですか",
+          "es": "¿Cuánto cuesta esta camisa?",
+          "yomi": "クアント クエスタ エスタ カミサ",
+          "accept": [
+            "¿Cuánto cuesta la camisa?"
+          ]
+        },
+        {
+          "ja": "コーヒーはいくらですか",
+          "es": "¿Cuánto cuesta un café?",
+          "yomi": "クアント クエスタ ウン カフェ",
+          "accept": [
+            "¿Cuánto cuesta el café?"
+          ]
+        },
+        {
+          "ja": "この帽子はいくらですか",
+          "es": "¿Cuánto cuesta este sombrero?",
+          "yomi": "クアント クエスタ エステ ソンブレロ",
+          "accept": [
+            "¿Cuánto cuesta el sombrero?"
+          ]
+        },
+        {
+          "ja": "マンゴー1キロはいくらですか",
+          "es": "¿Cuánto cuesta el kilo de mango?",
+          "yomi": "クアント クエスタ エル キロ デ マンゴ",
+          "accept": [
+            "¿Cuánto cuesta un kilo de mango?",
+            "¿Cuánto cuesta el kilo de mangos?"
+          ]
+        },
+        {
+          "ja": "アボカド1つはいくらですか",
+          "es": "¿Cuánto cuesta un aguacate?",
+          "yomi": "クアント クエスタ ウン アグアカテ",
+          "accept": [
+            "¿Cuánto cuesta el aguacate?"
+          ]
+        },
+        {
+          "ja": "ビールはいくらですか",
+          "es": "¿Cuánto cuesta una cerveza?",
+          "yomi": "クアント クエスタ ウナ セルベサ",
+          "accept": [
+            "¿Cuánto cuesta la cerveza?"
+          ]
+        },
+        {
+          "ja": "このバッグはいくらですか",
+          "es": "¿Cuánto cuesta esta bolsa?",
+          "yomi": "クアント クエスタ エスタ ボルサ",
+          "accept": [
+            "¿Cuánto cuesta la bolsa?"
+          ]
+        },
+        {
+          "ja": "トルタはいくらですか",
+          "es": "¿Cuánto cuesta una torta?",
+          "yomi": "クアント クエスタ ウナ トルタ",
+          "accept": [
+            "¿Cuánto cuesta la torta?"
+          ]
+        },
+        {
+          "ja": "このTシャツはいくらですか",
+          "es": "¿Cuánto cuesta esta playera?",
+          "yomi": "クアント クエスタ エスタ プラジェラ",
+          "accept": [
+            "¿Cuánto cuesta la playera?"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pt2-porfavor",
+      "es": "___, por favor.",
+      "ja": "〜をお願いします",
+      "emoji": "🙏",
+      "note": "ほしい物や、してほしいことのあとに por favor（ポル ファボール）を付けるだけ。単語ひとつでも通じる",
+      "drills": [
+        {
+          "ja": "メニューをお願いします",
+          "es": "El menú, por favor.",
+          "yomi": "エル メヌー ポル ファボール",
+          "accept": [
+            "Menú, por favor.",
+            "El menú."
+          ]
+        },
+        {
+          "ja": "お会計をお願いします",
+          "es": "La cuenta, por favor.",
+          "yomi": "ラ クエンタ ポル ファボール",
+          "accept": [
+            "La cuenta.",
+            "Cuenta, por favor."
+          ]
+        },
+        {
+          "ja": "持ち帰りでお願いします",
+          "es": "Para llevar, por favor.",
+          "yomi": "パラ ジェバール ポル ファボール",
+          "accept": [
+            "Para llevar."
+          ]
+        },
+        {
+          "ja": "玉ねぎ抜きでお願いします",
+          "es": "Sin cebolla, por favor.",
+          "yomi": "シン セボジャ ポル ファボール",
+          "accept": [
+            "Sin cebolla."
+          ]
+        },
+        {
+          "ja": "全部のせでお願いします",
+          "es": "Con todo, por favor.",
+          "yomi": "コン トド ポル ファボール",
+          "accept": [
+            "Con todo."
+          ]
+        },
+        {
+          "ja": "水を1つお願いします",
+          "es": "Un agua, por favor.",
+          "yomi": "ウン アグア ポル ファボール",
+          "accept": [
+            "Agua, por favor.",
+            "Un agua."
+          ]
+        },
+        {
+          "ja": "タコスを3つお願いします",
+          "es": "Tres tacos, por favor.",
+          "yomi": "トレス タコス ポル ファボール",
+          "accept": [
+            "Tres tacos."
+          ]
+        },
+        {
+          "ja": "もう1つお願いします",
+          "es": "Otro, por favor.",
+          "yomi": "オトロ ポル ファボール",
+          "accept": [
+            "Otro más, por favor.",
+            "Uno más, por favor."
+          ]
+        },
+        {
+          "ja": "サルサをもっとお願いします",
+          "es": "Más salsa, por favor.",
+          "yomi": "マス サルサ ポル ファボール",
+          "accept": [
+            "Más salsa."
+          ]
+        },
+        {
+          "ja": "紙ナプキンをお願いします",
+          "es": "Una servilleta, por favor.",
+          "yomi": "ウナ セルビジェタ ポル ファボール",
+          "accept": [
+            "Servilletas, por favor.",
+            "Una servilleta."
+          ]
+        },
+        {
+          "ja": "カードでお願いします",
+          "es": "Con tarjeta, por favor.",
+          "yomi": "コン タルヘタ ポル ファボール",
+          "accept": [
+            "Con tarjeta.",
+            "Tarjeta, por favor."
+          ]
+        }
+      ]
+    }
+  ],
+  "listening": [
+    {
+      "id": "l2-01",
+      "audio_es": "Son cincuenta pesos.",
+      "ja": "50ペソです",
+      "choices": [
+        "15ペソです",
+        "50ペソです",
+        "500ペソです",
+        "5ペソです"
+      ]
+    },
+    {
+      "id": "l2-02",
+      "audio_es": "Son quince pesos.",
+      "ja": "15ペソです",
+      "choices": [
+        "50ペソです",
+        "150ペソです",
+        "15ペソです",
+        "5ペソです"
+      ]
+    },
+    {
+      "id": "l2-03",
+      "audio_es": "Son quinientos pesos.",
+      "ja": "500ペソです",
+      "choices": [
+        "50ペソです",
+        "550ペソです",
+        "5ペソです",
+        "500ペソです"
+      ]
+    },
+    {
+      "id": "l2-04",
+      "audio_es": "Son doscientos pesos.",
+      "ja": "200ペソです",
+      "choices": [
+        "200ペソです",
+        "20ペソです",
+        "2ペソです",
+        "300ペソです"
+      ]
+    },
+    {
+      "id": "l2-05",
+      "audio_es": "Cuesta cien pesos.",
+      "ja": "100ペソです",
+      "choices": [
+        "10ペソです",
+        "100ペソです",
+        "1000ペソです",
+        "110ペソです"
+      ]
+    },
+    {
+      "id": "l2-06",
+      "audio_es": "Son mil pesos.",
+      "ja": "1000ペソです",
+      "choices": [
+        "100ペソです",
+        "10ペソです",
+        "1100ペソです",
+        "1000ペソです"
+      ]
+    },
+    {
+      "id": "l2-07",
+      "audio_es": "Son ciento veinte pesos.",
+      "ja": "120ペソです",
+      "choices": [
+        "220ペソです",
+        "120ペソです",
+        "20ペソです",
+        "112ペソです"
+      ]
+    },
+    {
+      "id": "l2-08",
+      "audio_es": "¿Para cuántas personas?",
+      "ja": "何人ですか",
+      "choices": [
+        "何人ですか",
+        "何個ですか",
+        "いくらですか",
+        "何時ですか"
+      ]
+    },
+    {
+      "id": "l2-09",
+      "audio_es": "¿Qué va a tomar?",
+      "ja": "飲み物は何にしますか",
+      "choices": [
+        "食べ物は何にしますか",
+        "飲み物は何にしますか",
+        "どこへ行きますか",
+        "何を買いますか"
+      ]
+    },
+    {
+      "id": "l2-10",
+      "audio_es": "¿Le pongo salsa?",
+      "ja": "サルサをかけましょうか",
+      "choices": [
+        "袋に入れましょうか",
+        "ライムはいりますか",
+        "サルサをかけましょうか",
+        "辛いのは好きですか"
+      ]
+    },
+    {
+      "id": "l2-11",
+      "audio_es": "Ya no hay.",
+      "ja": "もうありません（売り切れです）",
+      "choices": [
+        "まだあります",
+        "もうありません（売り切れです）",
+        "ここにあります",
+        "もうすぐできます"
+      ]
+    },
+    {
+      "id": "l2-12",
+      "audio_es": "Ahorita se lo traigo.",
+      "ja": "すぐにお持ちします",
+      "choices": [
+        "今日はお休みです",
+        "あとで払ってください",
+        "すぐにお持ちします",
+        "ここに置いてください"
+      ]
+    },
+    {
+      "id": "l2-13",
+      "audio_es": "Aquí está su cambio.",
+      "ja": "おつりです",
+      "choices": [
+        "お会計です",
+        "メニューです",
+        "袋です",
+        "おつりです"
+      ]
+    },
+    {
+      "id": "l2-14",
+      "kind": "reply",
+      "audio_es": "¡Buenas! ¿Qué le doy?",
+      "ja": "いらっしゃい！何にしますか",
+      "choices": [
+        "Dos tacos al pastor, por favor.",
+        "La cuenta, por favor.",
+        "Soy de Japón.",
+        "Es muy caro."
+      ],
+      "choices_ja": [
+        "パストールのタコスを2つお願いします",
+        "お会計をお願いします",
+        "日本から来ました",
+        "高すぎます"
+      ],
+      "answer": "Dos tacos al pastor, por favor."
+    },
+    {
+      "id": "l2-15",
+      "kind": "reply",
+      "audio_es": "¿Para llevar o para aquí?",
+      "ja": "持ち帰りですか、ここで食べますか",
+      "choices": [
+        "Para llevar, por favor.",
+        "Son cincuenta pesos.",
+        "Me llamo Yuta.",
+        "Buenos días."
+      ],
+      "choices_ja": [
+        "持ち帰りでお願いします",
+        "50ペソです",
+        "私の名前はユタです",
+        "おはようございます"
+      ],
+      "answer": "Para llevar, por favor."
+    },
+    {
+      "id": "l2-16",
+      "kind": "reply",
+      "audio_es": "¿Algo más?",
+      "ja": "ほかに何かありますか",
+      "choices": [
+        "Tengo veinte años.",
+        "No, es todo, gracias.",
+        "Mucho gusto.",
+        "Sin carne, por favor."
+      ],
+      "choices_ja": [
+        "20歳です",
+        "いいえ、以上です。ありがとう",
+        "はじめまして",
+        "肉なしでお願いします"
+      ],
+      "answer": "No, es todo, gracias."
+    },
+    {
+      "id": "l2-17",
+      "kind": "reply",
+      "audio_es": "Son ochenta pesos.",
+      "ja": "80ペソです",
+      "choices": [
+        "Para aquí.",
+        "Mucho gusto.",
+        "Aquí tiene.",
+        "¿Tiene otra talla?"
+      ],
+      "choices_ja": [
+        "ここで食べます",
+        "はじめまして",
+        "はい、どうぞ",
+        "別のサイズはありますか"
+      ],
+      "answer": "Aquí tiene."
+    },
+    {
+      "id": "l2-18",
+      "kind": "reply",
+      "audio_es": "¿Efectivo o tarjeta?",
+      "ja": "現金ですか、カードですか",
+      "choices": [
+        "¡Está muy rico!",
+        "Una mesa para dos, por favor.",
+        "Sin cebolla, por favor.",
+        "Con tarjeta, por favor."
+      ],
+      "choices_ja": [
+        "とても美味しい！",
+        "2人用のテーブルをお願いします",
+        "玉ねぎ抜きでお願いします",
+        "カードでお願いします"
+      ],
+      "answer": "Con tarjeta, por favor."
+    },
+    {
+      "id": "l2-19",
+      "kind": "reply",
+      "audio_es": "¿Le puedo ayudar en algo?",
+      "ja": "何かお探しですか",
+      "choices": [
+        "La cuenta, por favor.",
+        "Solo estoy mirando, gracias.",
+        "Para llevar.",
+        "Me llamo Yuta."
+      ],
+      "choices_ja": [
+        "お会計をお願いします",
+        "見ているだけです、ありがとう",
+        "持ち帰りで",
+        "私の名前はユタです"
+      ],
+      "answer": "Solo estoy mirando, gracias."
+    },
+    {
+      "id": "l2-20",
+      "kind": "reply",
+      "audio_es": "¿Cuántos le doy?",
+      "ja": "いくつにしますか",
+      "choices": [
+        "Tengo tres años.",
+        "Son tres pesos.",
+        "Tres, por favor.",
+        "Soy de Japón."
+      ],
+      "choices_ja": [
+        "3歳です",
+        "3ペソです",
+        "3つお願いします",
+        "日本から来ました"
+      ],
+      "answer": "Tres, por favor."
+    }
+  ],
+  "missions": [
+    {
+      "id": "m-tacos",
+      "title": "タコスの屋台で注文",
+      "npc": "屋台のおじさん",
+      "char": "taquero",
+      "steps": [
+        {
+          "npc_es": "¡Buenas! ¿Qué le doy?",
+          "npc_ja": "いらっしゃい！何にする？",
+          "replies": [
+            {
+              "es": "Quiero tres tacos al pastor, por favor.",
+              "ja": "パストールのタコスを3つください",
+              "yomi": "キエロ トレス タコス アル パストール ポル ファボール",
+              "next": 1,
+              "accept": [
+                "Quiero tres tacos de pastor, por favor.",
+                "Tres tacos al pastor, por favor."
+              ]
+            },
+            {
+              "es": "¿Me da dos quesadillas, por favor?",
+              "ja": "ケサディーヤを2つもらえますか",
+              "yomi": "メ ダ ドス ケサディジャス ポル ファボール",
+              "next": 1,
+              "accept": [
+                "Dos quesadillas, por favor."
+              ]
+            },
+            {
+              "es": "Soy de Japón.",
+              "ja": "日本から来ました",
+              "yomi": "ソイ デ ハポン",
+              "bad": true,
+              "react_es": "¡Ah, qué bien! ¿Y qué le doy?",
+              "react_ja": "へえ、いいね！で、何にする？"
+            }
+          ]
+        },
+        {
+          "npc_es": "¿Con todo?",
+          "npc_ja": "全部のせでいい？（玉ねぎとパクチー）",
+          "replies": [
+            {
+              "es": "Sí, con todo, por favor.",
+              "ja": "はい、全部のせでお願いします",
+              "yomi": "シ コン トド ポル ファボール",
+              "next": 2,
+              "accept": [
+                "Sí, con todo.",
+                "Con todo, por favor."
+              ]
+            },
+            {
+              "es": "Sin cebolla, por favor.",
+              "ja": "玉ねぎ抜きでお願いします",
+              "yomi": "シン セボジャ ポル ファボール",
+              "next": 2,
+              "accept": [
+                "Sin cebolla."
+              ]
+            },
+            {
+              "es": "Tengo veinte años.",
+              "ja": "20歳です",
+              "yomi": "テンゴ ベインテ アニョス",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        },
+        {
+          "npc_es": "¿Para llevar o para aquí?",
+          "npc_ja": "持ち帰り？ここで食べる？",
+          "replies": [
+            {
+              "es": "Para aquí.",
+              "ja": "ここで食べます",
+              "yomi": "パラ アキ",
+              "next": 3,
+              "accept": [
+                "Para aquí, por favor."
+              ]
+            },
+            {
+              "es": "Para llevar, por favor.",
+              "ja": "持ち帰りでお願いします",
+              "yomi": "パラ ジェバール ポル ファボール",
+              "next": 4,
+              "accept": [
+                "Para llevar."
+              ]
+            },
+            {
+              "es": "Buenas noches.",
+              "ja": "こんばんは",
+              "yomi": "ブエナス ノチェス",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        },
+        {
+          "npc_es": "Aquí tiene. ¿Algo de tomar?",
+          "npc_ja": "はい、どうぞ。飲み物は？",
+          "replies": [
+            {
+              "es": "Un refresco, por favor.",
+              "ja": "炭酸飲料をお願いします",
+              "yomi": "ウン レフレスコ ポル ファボール",
+              "next": 5,
+              "accept": [
+                "Quiero un refresco."
+              ]
+            },
+            {
+              "es": "Quiero una horchata, por favor.",
+              "ja": "オルチャータをください",
+              "yomi": "キエロ ウナ オルチャータ ポル ファボール",
+              "next": 5,
+              "accept": [
+                "Una horchata, por favor."
+              ]
+            },
+            {
+              "es": "No, gracias.",
+              "ja": "いいえ、けっこうです",
+              "yomi": "ノ グラシアス",
+              "next": 5
+            }
+          ]
+        },
+        {
+          "npc_es": "Ahorita se los preparo. ¿Algo más?",
+          "npc_ja": "すぐ作るよ。ほかには？",
+          "replies": [
+            {
+              "es": "No, es todo, gracias.",
+              "ja": "いいえ、以上です。ありがとう",
+              "yomi": "ノ エス トド グラシアス",
+              "next": 5,
+              "accept": [
+                "Es todo, gracias."
+              ]
+            },
+            {
+              "es": "Una horchata, por favor.",
+              "ja": "オルチャータをお願いします",
+              "yomi": "ウナ オルチャータ ポル ファボール",
+              "next": 5,
+              "accept": [
+                "Quiero una horchata."
+              ]
+            },
+            {
+              "es": "Mucho gusto.",
+              "ja": "はじめまして",
+              "yomi": "ムーチョ グスト",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        },
+        {
+          "npc_es": "Son ochenta pesos.",
+          "npc_ja": "80ペソだよ",
+          "replies": [
+            {
+              "es": "Aquí tiene.",
+              "ja": "はい、どうぞ",
+              "yomi": "アキ ティエネ",
+              "next": null
+            },
+            {
+              "es": "¿Puedo pagar con tarjeta?",
+              "ja": "カードで払えますか",
+              "yomi": "プエド パガール コン タルヘタ",
+              "next": 6
+            },
+            {
+              "es": "Para aquí.",
+              "ja": "ここで食べます",
+              "yomi": "パラ アキ",
+              "bad": true,
+              "react_es": "¿Mande? Son ochenta pesos, joven.",
+              "react_ja": "え？80ペソだよ、お兄さん"
+            }
+          ]
+        },
+        {
+          "npc_es": "No, joven, nada más efectivo.",
+          "npc_ja": "ごめんね、現金だけなんだ",
+          "replies": [
+            {
+              "es": "Está bien. Aquí tiene.",
+              "ja": "わかりました。はい、どうぞ",
+              "yomi": "エスタ ビエン アキ ティエネ",
+              "next": null,
+              "accept": [
+                "Aquí tiene."
+              ]
+            },
+            {
+              "es": "Ah, perdón. Aquí tiene.",
+              "ja": "あ、すみません。はい、どうぞ",
+              "yomi": "ア ペルドン アキ ティエネ",
+              "next": null
+            },
+            {
+              "es": "Me lo llevo.",
+              "ja": "これにします",
+              "yomi": "メ ロ イェボ",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m-mercado",
+      "title": "市場で値段を聞く",
+      "npc": "市場のおばさん",
+      "char": "marchanta",
+      "steps": [
+        {
+          "npc_es": "¡Pásele, pásele! ¿Qué busca?",
+          "npc_ja": "いらっしゃい、いらっしゃい！何を探してるの？",
+          "replies": [
+            {
+              "es": "¿Tiene mangos?",
+              "ja": "マンゴーはありますか",
+              "yomi": "ティエネ マンゴス",
+              "next": 1,
+              "accept": [
+                "¿Tiene mango?"
+              ]
+            },
+            {
+              "es": "Quiero mangos, por favor.",
+              "ja": "マンゴーがほしいです",
+              "yomi": "キエロ マンゴス ポル ファボール",
+              "next": 1,
+              "accept": [
+                "Mangos, por favor."
+              ]
+            },
+            {
+              "es": "La cuenta, por favor.",
+              "ja": "お会計をお願いします",
+              "yomi": "ラ クエンタ ポル ファボール",
+              "bad": true,
+              "react_es": "¿Mande? Si todavía no compra nada.",
+              "react_ja": "え？まだ何も買ってないよ"
+            }
+          ]
+        },
+        {
+          "npc_es": "Sí, están bien dulces. ¿Cuántos le doy?",
+          "npc_ja": "あるよ、とっても甘いよ。いくつにする？",
+          "replies": [
+            {
+              "es": "Un kilo, por favor.",
+              "ja": "1キロお願いします",
+              "yomi": "ウン キロ ポル ファボール",
+              "next": 2,
+              "accept": [
+                "Un kilo."
+              ]
+            },
+            {
+              "es": "Tres, por favor.",
+              "ja": "3つお願いします",
+              "yomi": "トレス ポル ファボール",
+              "next": 2,
+              "accept": [
+                "Tres mangos, por favor."
+              ]
+            },
+            {
+              "es": "Tengo tres años.",
+              "ja": "3歳です",
+              "yomi": "テンゴ トレス アニョス",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        },
+        {
+          "npc_es": "Aquí tiene. ¿Algo más?",
+          "npc_ja": "はい、どうぞ。ほかには？",
+          "replies": [
+            {
+              "es": "¿Cuánto cuesta el aguacate?",
+              "ja": "アボカドはいくらですか",
+              "yomi": "クアント クエスタ エル アグアカテ",
+              "next": 3,
+              "accept": [
+                "¿Cuánto cuesta un aguacate?"
+              ]
+            },
+            {
+              "es": "No, es todo. ¿Cuánto es?",
+              "ja": "いいえ、以上です。全部でいくらですか",
+              "yomi": "ノ エス トド クアント エス",
+              "next": 4,
+              "accept": [
+                "Es todo. ¿Cuánto es?",
+                "¿Cuánto es?"
+              ]
+            },
+            {
+              "es": "Una mesa para dos, por favor.",
+              "ja": "2人用のテーブルをお願いします",
+              "yomi": "ウナ メサ パラ ドス ポル ファボール",
+              "bad": true,
+              "react_es": "¿Mande? Aquí no es restaurante.",
+              "react_ja": "え？ここはレストランじゃないよ"
+            }
+          ]
+        },
+        {
+          "npc_es": "Diez pesos cada uno.",
+          "npc_ja": "1個10ペソだよ",
+          "replies": [
+            {
+              "es": "Dos, por favor.",
+              "ja": "2つお願いします",
+              "yomi": "ドス ポル ファボール",
+              "next": 4,
+              "accept": [
+                "Quiero dos, por favor.",
+                "Dos aguacates, por favor."
+              ]
+            },
+            {
+              "es": "Es muy caro. No, gracias.",
+              "ja": "高すぎます。やめておきます",
+              "yomi": "エス ムイ カロ ノ グラシアス",
+              "next": 4,
+              "accept": [
+                "Es muy caro."
+              ]
+            },
+            {
+              "es": "¿Tiene otra talla?",
+              "ja": "別のサイズはありますか",
+              "yomi": "ティエネ オトラ タジャ",
+              "bad": true,
+              "react_es": "¿Mande? ¡Son aguacates!",
+              "react_ja": "え？アボカドだよ！"
+            }
+          ]
+        },
+        {
+          "npc_es": "Son sesenta pesos.",
+          "npc_ja": "全部で60ペソね",
+          "replies": [
+            {
+              "es": "¿Me hace un descuento?",
+              "ja": "まけてもらえますか",
+              "yomi": "メ アセ ウン デスクエント",
+              "next": 5,
+              "accept": [
+                "¿Me hace un descuentito?"
+              ]
+            },
+            {
+              "es": "Aquí tiene.",
+              "ja": "はい、どうぞ",
+              "yomi": "アキ ティエネ",
+              "next": null
+            },
+            {
+              "es": "Solo estoy mirando.",
+              "ja": "見ているだけです",
+              "yomi": "ソロ エストイ ミランド",
+              "bad": true,
+              "react_es": "¿Mande? Ya se lo puse en la bolsa.",
+              "react_ja": "え？もう袋に入れたよ"
+            }
+          ]
+        },
+        {
+          "npc_es": "Ándele, cincuenta y cinco.",
+          "npc_ja": "しょうがないね、55ペソでいいよ",
+          "replies": [
+            {
+              "es": "¡Gracias! Aquí tiene.",
+              "ja": "ありがとう！はい、どうぞ",
+              "yomi": "グラシアス アキ ティエネ",
+              "next": null,
+              "accept": [
+                "Gracias. Aquí tiene."
+              ]
+            },
+            {
+              "es": "Me lo llevo. Gracias.",
+              "ja": "それで買います。ありがとう",
+              "yomi": "メ ロ イェボ グラシアス",
+              "next": null,
+              "accept": [
+                "Me lo llevo."
+              ]
+            },
+            {
+              "es": "Son cincuenta y cinco años.",
+              "ja": "55歳です",
+              "yomi": "ソン シンクエンタ イ シンコ アニョス",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "m-fonda",
+      "title": "食堂で食べてお会計",
+      "npc": "食堂の店員",
+      "char": "mesera",
+      "steps": [
+        {
+          "npc_es": "Buenas tardes. ¿Cuántos son?",
+          "npc_ja": "こんにちは。何名様ですか？",
+          "replies": [
+            {
+              "es": "Una mesa para dos, por favor.",
+              "ja": "2人用のテーブルをお願いします",
+              "yomi": "ウナ メサ パラ ドス ポル ファボール",
+              "next": 1,
+              "accept": [
+                "Para dos, por favor.",
+                "Somos dos."
+              ]
+            },
+            {
+              "es": "Somos dos.",
+              "ja": "2人です",
+              "yomi": "ソモス ドス",
+              "next": 1,
+              "accept": [
+                "Dos, por favor."
+              ]
+            },
+            {
+              "es": "Son dos pesos.",
+              "ja": "2ペソです",
+              "yomi": "ソン ドス ペソス",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        },
+        {
+          "npc_es": "Pásenle. Aquí está el menú. ¿Qué van a tomar?",
+          "npc_ja": "どうぞ。メニューです。お飲み物は？",
+          "replies": [
+            {
+              "es": "Quiero agua, por favor.",
+              "ja": "水をください",
+              "yomi": "キエロ アグア ポル ファボール",
+              "next": 2,
+              "accept": [
+                "Agua, por favor.",
+                "Un agua, por favor."
+              ]
+            },
+            {
+              "es": "Un jugo de naranja, por favor.",
+              "ja": "オレンジジュースをお願いします",
+              "yomi": "ウン フゴ デ ナランハ ポル ファボール",
+              "next": 2,
+              "accept": [
+                "Quiero un jugo de naranja."
+              ]
+            },
+            {
+              "es": "Me lo llevo.",
+              "ja": "これにします（買います）",
+              "yomi": "メ ロ イェボ",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        },
+        {
+          "npc_es": "Hoy hay comida corrida: sopa, arroz y pollo.",
+          "npc_ja": "今日は日替わり定食があります。スープ、ご飯、チキンです",
+          "replies": [
+            {
+              "es": "Quiero la comida corrida, por favor.",
+              "ja": "日替わり定食をください",
+              "yomi": "キエロ ラ コミダ コリダ ポル ファボール",
+              "next": 3,
+              "accept": [
+                "La comida corrida, por favor."
+              ]
+            },
+            {
+              "es": "¿Tiene algo sin carne?",
+              "ja": "肉なしの料理はありますか",
+              "yomi": "ティエネ アルゴ シン カルネ",
+              "next": 4,
+              "accept": [
+                "¿Tiene comida sin carne?"
+              ]
+            },
+            {
+              "es": "Solo estoy mirando.",
+              "ja": "見ているだけです",
+              "yomi": "ソロ エストイ ミランド",
+              "bad": true,
+              "react_es": "¿Mande? Esto es una fonda.",
+              "react_ja": "え？ここは食堂ですよ"
+            }
+          ]
+        },
+        {
+          "npc_es": "Muy bien. Ahorita se la traigo.",
+          "npc_ja": "かしこまりました。すぐにお持ちします",
+          "replies": [
+            {
+              "es": "Gracias.",
+              "ja": "ありがとう",
+              "yomi": "グラシアス",
+              "next": 5
+            },
+            {
+              "es": "Muy bien, gracias.",
+              "ja": "はい、ありがとう",
+              "yomi": "ムイ ビエン グラシアス",
+              "next": 5
+            }
+          ]
+        },
+        {
+          "npc_es": "Sí, hay enchiladas de queso.",
+          "npc_ja": "はい、チーズのエンチラーダがあります",
+          "replies": [
+            {
+              "es": "Eso, por favor.",
+              "ja": "それをお願いします",
+              "yomi": "エソ ポル ファボール",
+              "next": 5,
+              "accept": [
+                "Quiero eso, por favor.",
+                "Esto, por favor."
+              ]
+            },
+            {
+              "es": "Quiero enchiladas, por favor.",
+              "ja": "エンチラーダをください",
+              "yomi": "キエロ エンチラダス ポル ファボール",
+              "next": 5,
+              "accept": [
+                "Enchiladas, por favor."
+              ]
+            },
+            {
+              "es": "Es muy caro.",
+              "ja": "高すぎます",
+              "yomi": "エス ムイ カロ",
+              "bad": true,
+              "react_es": "¿Mande? Si todavía no le digo el precio.",
+              "react_ja": "え？まだ値段も言っていませんよ"
+            }
+          ]
+        },
+        {
+          "npc_es": "¿Qué tal la comida? ¿Algo más?",
+          "npc_ja": "お味はいかがですか？ほかに何か？",
+          "replies": [
+            {
+              "es": "¡Está muy rico! La cuenta, por favor.",
+              "ja": "とても美味しいです！お会計をお願いします",
+              "yomi": "エスタ ムイ リコ ラ クエンタ ポル ファボール",
+              "next": 6,
+              "accept": [
+                "Muy rico. La cuenta, por favor.",
+                "La cuenta, por favor."
+              ]
+            },
+            {
+              "es": "No, gracias. La cuenta, por favor.",
+              "ja": "いいえ、けっこうです。お会計をお願いします",
+              "yomi": "ノ グラシアス ラ クエンタ ポル ファボール",
+              "next": 6,
+              "accept": [
+                "La cuenta, por favor."
+              ]
+            },
+            {
+              "es": "¿Tiene otra talla?",
+              "ja": "別のサイズはありますか",
+              "yomi": "ティエネ オトラ タジャ",
+              "bad": true,
+              "react_es": "¿Mande?",
+              "react_ja": "え？なんて？"
+            }
+          ]
+        },
+        {
+          "npc_es": "Son ciento cincuenta pesos. ¿Efectivo o tarjeta?",
+          "npc_ja": "150ペソです。現金ですか、カードですか？",
+          "replies": [
+            {
+              "es": "Con tarjeta, por favor.",
+              "ja": "カードでお願いします",
+              "yomi": "コン タルヘタ ポル ファボール",
+              "next": null,
+              "accept": [
+                "Tarjeta, por favor.",
+                "Con tarjeta."
+              ]
+            },
+            {
+              "es": "En efectivo. Aquí tiene.",
+              "ja": "現金で。はい、どうぞ",
+              "yomi": "エン エフェクティボ アキ ティエネ",
+              "next": null,
+              "accept": [
+                "Efectivo. Aquí tiene."
+              ]
+            },
+            {
+              "es": "Para llevar, por favor.",
+              "ja": "持ち帰りでお願いします",
+              "yomi": "パラ ジェバール ポル ファボール",
+              "bad": true,
+              "react_es": "¿Mande? Pero ya comió aquí.",
+              "react_ja": "え？もうここで食べましたよね"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

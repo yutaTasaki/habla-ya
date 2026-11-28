@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>¡Habla Ya!</title>
+<meta name="description" content="メキシコのスペイン語を、ゲーム感覚で口から出るようにするアプリ">
+<meta name="theme-color" content="#E4007C">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Habla Ya">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lilita+One&family=M+PLUS+Rounded+1c:wght@400;700;800&display=swap">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<!-- パペル・ピカドの切り抜き模様（旗の SVG が mask="url(#pp1)" で使う） -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <mask id="pp1" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="52">
+      <rect width="40" height="52" fill="#fff"/>
+      <circle cx="20" cy="22" r="4" fill="#000"/>
+      <g fill="#000"><ellipse cx="20" cy="14" rx="2.6" ry="4.2"/><ellipse cx="20" cy="30" rx="2.6" ry="4.2"/><ellipse cx="12" cy="22" rx="4.2" ry="2.6"/><ellipse cx="28" cy="22" rx="4.2" ry="2.6"/></g>
+      <g fill="#000"><path d="M6 6l3 3-3 3-3-3z"/><path d="M34 6l3 3-3 3-3-3z"/><path d="M6 33l3 3-3 3-3-3z"/><path d="M34 33l3 3-3 3-3-3z"/></g>
+      <g fill="#000"><circle cx="12" cy="42" r="1.4"/><circle cx="20" cy="42" r="1.4"/><circle cx="28" cy="42" r="1.4"/></g>
+    </mask>
+    <mask id="pp2" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="52">
+      <rect width="40" height="52" fill="#fff"/>
+      <path d="M20 9l9 13-9 13-9-13z" fill="#000"/><path d="M20 15l5 7-5 7-5-7z" fill="#fff"/>
+      <g fill="#000"><path d="M4 4h6l-3 5z"/><path d="M17 4h6l-3 5z"/><path d="M30 4h6l-3 5z"/><path d="M4 40h6l-3-5z"/><path d="M30 40h6l-3-5z"/><path d="M17 40h6l-3-5z"/></g>
+      <g fill="#000"><circle cx="6" cy="22" r="2"/><circle cx="34" cy="22" r="2"/></g>
+    </mask>
+    <mask id="pp3" maskUnits="userSpaceOnUse" x="0" y="0" width="40" height="52">
+      <rect width="40" height="52" fill="#fff"/>
+      <circle cx="20" cy="21" r="9" fill="#000"/><circle cx="20" cy="21" r="6.5" fill="#fff"/><circle cx="20" cy="21" r="3" fill="#000"/>
+      <g fill="#000"><path d="M20 4l2 3h-4z"/><path d="M20 38l2-3h-4z"/><path d="M5 21l3-2v4z"/><path d="M35 21l-3-2v4z"/></g>
+      <g fill="#000"><rect x="4" y="5" width="5" height="5" rx="1" transform="rotate(45 6.5 7.5)"/><rect x="31" y="5" width="5" height="5" rx="1" transform="rotate(45 33.5 7.5)"/><rect x="4" y="34" width="5" height="5" rx="1" transform="rotate(45 6.5 36.5)"/><rect x="31" y="34" width="5" height="5" rx="1" transform="rotate(45 33.5 36.5)"/></g>
+    </mask>
+  </defs>
+</svg>
+
+<header class="app-top" id="top"></header>
+<details id="voiceNote" class="note voice-note" hidden>
+  <summary><b>🔈 この端末にスペイン語の声がありません</b>（タップで入れ方）<button type="button" class="note-x" aria-label="閉じる" onclick="this.closest('details').hidden=true;try{sessionStorage.setItem('hy-vn','1')}catch(e){}">×</button></summary>
+  「スペイン語（メキシコ）」の声を入れると、正しい発音で鳴ります。入れるまで音声は鳴りません（日本語の声では読みません）。<br>
+  ・iPhone: 設定 → アクセシビリティ → 読み上げコンテンツ → 声 → スペイン語 → 声をダウンロード<br>
+  ・Android: 設定で「テキスト読み上げ」を検索 → Google音声 → 音声データをインストール → スペイン語<br>
+  ・Windows: 設定 → 時刻と言語 → 音声 → 音声を追加 → スペイン語<br>
+  ・Mac: システム設定 → アクセシビリティ → 読み上げコンテンツ → システムの声 → 管理 → Spanish
+</details>
+<main id="view" class="view"><div class="loading">Cargando… 読み込み中</div></main>
+<noscript><p class="note">このアプリは JavaScript を使います。ブラウザの設定で JavaScript をオンにしてください。</p></noscript>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

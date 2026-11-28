@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>スペイン語 はじめの一歩</title>
+<style>
+:root{--bg:#faf8f4;--card:#fff;--ink:#1d1b18;--sub:#6b665e;--line:#e6e0d6;--accent:#c4452d;--accent-ink:#fff;--ok:#2f7d4f;--ng:#b3472f}
+@media (prefers-color-scheme:dark){:root{--bg:#161412;--card:#201d1a;--ink:#f1ece4;--sub:#a49d92;--line:#35302a;--accent:#e4694f;--accent-ink:#1a0d09;--ok:#5bbf86;--ng:#e08a76}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",system-ui,sans-serif;line-height:1.5}
+main{max-width:560px;margin:0 auto;padding:20px 16px 48px}
+h1{font-size:20px;margin:0}
+.top{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.stat{font-size:13px;color:var(--sub)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:14px 0 6px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:7px 14px;font-size:14px;cursor:pointer}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.mode{display:flex;gap:6px;align-items:center;font-size:13px;color:var(--sub);margin:8px 0 14px;flex-wrap:wrap}
+.mode button{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:8px;padding:5px 10px;font-size:13px;cursor:pointer}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px 20px;min-height:280px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:10px}
+.label{font-size:12px;color:var(--sub);letter-spacing:.04em}
+.big{font-size:28px;font-weight:700;line-height:1.3;word-break:break-word}
+.big.es{font-size:30px}
+.yomi{font-size:15px;color:var(--sub)}
+.line{width:48px;height:1px;background:var(--line);margin:8px 0}
+.row{display:flex;gap:10px;margin-top:14px}
+.btn{flex:1;border:0;border-radius:14px;padding:16px;font-size:16px;font-weight:600;cursor:pointer}
+.btn.main{background:var(--accent);color:var(--accent-ink)}
+.btn.ng{background:transparent;border:1.5px solid var(--ng);color:var(--ng)}
+.btn.ok{background:var(--ok);color:#fff}
+.speak{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:8px 16px;font-size:15px;cursor:pointer;margin-top:4px}
+.left{text-align:center;font-size:13px;color:var(--sub);margin-top:12px}
+.done{text-align:center;padding:40px 10px}
+.done h2{margin:0 0 8px;font-size:22px}
+.hint{font-size:12px;color:var(--sub);margin-top:24px;text-align:center}
+.note{font-size:13px;line-height:1.7;background:var(--card);border:1px solid var(--accent);border-radius:12px;padding:12px 14px;margin:0 0 14px}
+.note[hidden]{display:none}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+</style>
+</head>
+<body>
+<main>
+  <div class="top">
+    <h1>スペイン語 はじめの一歩</h1>
+    <div class="stat" id="stat"></div>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="カテゴリ"></div>
+  <div class="mode">
+    <span>出題:</span>
+    <button id="modeBtn" type="button"></button>
+  </div>
+  <div id="voiceNote" class="note" hidden>
+    <b>この端末にスペイン語の音声が入っていません。</b>「スペイン語（メキシコ）」の声を入れると、正しい発音で鳴ります。<br>
+    ・iPhone: 設定 → アクセシビリティ → 読み上げコンテンツ → 声 → スペイン語 → 声をダウンロード<br>
+    ・Android: 設定で「テキスト読み上げ」を検索 → Google音声 → 音声データをインストール → スペイン語<br>
+    ・Windows: 設定 → 時刻と言語 → 音声 → 音声を追加 → スペイン語<br>
+    ・Mac: システム設定 → アクセシビリティ → 読み上げコンテンツ → システムの声 → 管理 → Spanish
+  </div>
+  <div id="stage"></div>
+  <p class="hint">進み具合はこのブラウザに保存されます。音声はスマホ・PCの読み上げ機能を使うので、機種によって声が違います。</p>
+</main>
+
+<script>
+const DATA = {
+  "あいさつ": [
+    ["Hola.","こんにちは","オラ"],
+    ["Buenos días.","おはようございます","ブエノス ディアス"],
+    ["Buenas tardes.","こんにちは（午後）","ブエナス タルデス"],
+    ["Buenas noches.","こんばんは／おやすみ","ブエナス ノチェス"],
+    ["Adiós.","さようなら","アディオス"],
+    ["Hasta luego.","またね","アスタ ルエゴ"],
+    ["Por favor.","お願いします","ポル ファボール"],
+    ["Gracias.","ありがとう","グラシアス"],
+    ["De nada.","どういたしまして","デ ナダ"],
+    ["Perdón.","すみません／ごめんなさい","ペルドン"],
+    ["¿Cómo estás?","元気？","コモ エスタス"],
+    ["Bien, gracias. ¿Y tú?","元気です。あなたは？","ビエン グラシアス イ トゥ"],
+    ["Sí.","はい","シ"],
+    ["No.","いいえ","ノ"]
+  ],
+  "自己紹介": [
+    ["Me llamo Yuta.","私の名前はユタです","メ ジャモ ユタ"],
+    ["Soy de Japón.","日本から来ました","ソイ デ ハポン"],
+    ["Mucho gusto.","はじめまして","ムーチョ グスト"],
+    ["Hablo un poco de español.","スペイン語を少し話します","アブロ ウン ポコ デ エスパニョール"],
+    ["No entiendo.","わかりません","ノ エンティエンド"],
+    ["¿Puede repetir, por favor?","もう一度お願いします","プエデ レペティル ポル ファボール"],
+    ["Más despacio, por favor.","もっとゆっくりお願いします","マス デスパシオ ポル ファボール"],
+    ["¿Cómo se dice esto en español?","これはスペイン語で何と言いますか","コモ セ ディセ エスト エン エスパニョール"],
+    ["¿Habla inglés?","英語を話せますか","アブラ イングレス"]
+  ],
+  "レストラン": [
+    ["Una mesa para dos, por favor.","2人用のテーブルをお願いします","ウナ メサ パラ ドス ポル ファボール"],
+    ["El menú, por favor.","メニューをお願いします","エル メヌー ポル ファボール"],
+    ["Quiero agua, por favor.","水をください","キエロ アグア ポル ファボール"],
+    ["Quisiera un café.","コーヒーをいただきたいです","キシエラ ウン カフェ"],
+    ["Esto, por favor.","これをください（指さして）","エスト ポル ファボール"],
+    ["Sin carne, por favor.","肉なしでお願いします","シン カルネ ポル ファボール"],
+    ["¡Está muy rico!","とても美味しい！","エスタ ムイ リコ"],
+    ["La cuenta, por favor.","お会計をお願いします","ラ クエンタ ポル ファボール"],
+    ["¿Puedo pagar con tarjeta?","カードで払えますか","プエド パガール コン タルヘタ"]
+  ],
+  "買い物": [
+    ["¿Cuánto cuesta?","いくらですか","クアント クエスタ"],
+    ["Es muy caro.","高すぎます","エス ムイ カロ"],
+    ["Solo estoy mirando.","見ているだけです","ソロ エストイ ミランド"],
+    ["Me lo llevo.","これにします（買います）","メ ロ イェボ"],
+    ["¿Tiene otra talla?","別のサイズはありますか","ティエネ オトラ タジャ"]
+  ],
+  "移動": [
+    ["¿Dónde está la estación?","駅はどこですか","ドンデ エスタ ラ エスタシオン"],
+    ["¿Dónde está el baño?","トイレはどこですか","ドンデ エスタ エル バニョ"],
+    ["A la derecha.","右です","ア ラ デレチャ"],
+    ["A la izquierda.","左です","ア ラ イスキエルダ"],
+    ["Todo derecho.","まっすぐです","トド デレチョ"],
+    ["¿Está lejos?","遠いですか","エスタ レホス"],
+    ["¿A qué hora sale el tren?","電車は何時に出ますか","ア ケ オラ サレ エル トレン"]
+  ],
+  "困ったとき": [
+    ["¡Ayuda!","助けて！","アユダ"],
+    ["¿Puede ayudarme?","手伝ってもらえますか","プエデ アユダルメ"],
+    ["Necesito un médico.","医者が必要です","ネセシト ウン メディコ"],
+    ["No me siento bien.","気分が悪いです","ノ メ シエント ビエン"],
+    ["Perdí mi pasaporte.","パスポートをなくしました","ペルディ ミ パサポルテ"],
+    ["Llame a la policía.","警察を呼んでください","ジャメ ア ラ ポリシア"]
+  ],
+  "数・時間": [
+    ["uno, dos, tres","1、2、3","ウノ ドス トレス"],
+    ["cuatro, cinco, seis","4、5、6","クアトロ シンコ セイス"],
+    ["siete, ocho, nueve, diez","7、8、9、10","シエテ オチョ ヌエベ ディエス"],
+    ["¿Qué hora es?","何時ですか","ケ オラ エス"],
+    ["Hoy","今日","オイ"],
+    ["Mañana","明日","マニャーナ"]
+  ]
+};
+
+const CARDS = [];
+Object.keys(DATA).forEach(cat => DATA[cat].forEach((r, i) => CARDS.push({id: cat + i, cat, es: r[0], ja: r[1], yomi: r[2]})));
+const CATS = ["all"].concat(Object.keys(DATA));
+const DAY = 86400000;
+const INTERVAL = [0, 1, 2, 4, 8, 16];
+const NEW_PER_DAY = 10;
+const KEY = "es-beginner-v1";
+
+let S = {cards: {}, newToday: {date: "", count: 0}, mode: "ja2es", cat: "all"};
+try { const raw = localStorage.getItem(KEY); if (raw) S = Object.assign(S, JSON.parse(raw)); } catch (e) {}
+function save() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} }
+function today() { return new Date().toISOString().slice(0, 10); }
+function shuffle(a) { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+
+let queue = [], revealed = false;
+
+function buildQueue(extra) {
+  const now = Date.now();
+  const pool = CARDS.filter(c => S.cat === "all" || c.cat === S.cat);
+  const due = shuffle(pool.filter(c => S.cards[c.id] && S.cards[c.id].due <= now));
+  const used = S.newToday.date === today() ? S.newToday.count : 0;
+  const n = extra ? NEW_PER_DAY : Math.max(0, NEW_PER_DAY - used);
+  const fresh = pool.filter(c => !S.cards[c.id]).slice(0, n);
+  queue = due.concat(fresh);
+  revealed = false;
+}
+
+let ES_VOICE = null;
+function pickVoice() {
+  let total = 0;
+  try {
+    const vs = speechSynthesis.getVoices();
+    total = vs.length;
+    const es = vs.filter(v => v.lang.replace("_", "-").toLowerCase().startsWith("es"));
+    const order = ["es-mx", "es-us", "es-419"];
+    const norm = v => v.lang.replace("_", "-").toLowerCase();
+    ES_VOICE = order.map(p => es.find(v => norm(v).startsWith(p))).find(Boolean) || es[0] || null;
+  } catch (e) { ES_VOICE = null; }
+  const n = document.getElementById("voiceNote");
+  if (n) n.hidden = !(total > 0 && !ES_VOICE);
+  return total;
+}
+
+function speak(t) {
+  try {
+    const total = pickVoice();
+    if (!ES_VOICE && total > 0) return; // スペイン語の声がない: 日本語の声で読ませない
+    const u = new SpeechSynthesisUtterance(t);
+    if (ES_VOICE) { u.voice = ES_VOICE; u.lang = ES_VOICE.lang; } else { u.lang = "es-MX"; }
+    u.rate = 0.85;
+    speechSynthesis.cancel();
+    speechSynthesis.speak(u);
+  } catch (e) {}
+}
+
+function rate(good) {
+  const c = queue.shift();
+  let s = S.cards[c.id];
+  if (!s) {
+    s = {box: 0, due: 0};
+    if (S.newToday.date !== today()) S.newToday = {date: today(), count: 0};
+    S.newToday.count++;
+  }
+  if (good) { s.box = Math.min(s.box + 1, 5); s.due = Date.now() + INTERVAL[s.box] * DAY; }
+  else { s.box = 0; s.due = Date.now(); queue.push(c); }
+  S.cards[c.id] = s;
+  revealed = false;
+  save();
+  render();
+}
+
+function reveal() {
+  revealed = true;
+  render();
+  if (S.mode === "ja2es" && queue[0]) speak(queue[0].es);
+}
+
+function render() {
+  const known = CARDS.filter(c => S.cards[c.id] && S.cards[c.id].box >= 3).length;
+  document.getElementById("stat").textContent = "覚えた " + known + " / " + CARDS.length;
+
+  const chips = document.getElementById("chips");
+  chips.innerHTML = "";
+  CATS.forEach(cat => {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "chip";
+    b.textContent = cat === "all" ? "ぜんぶ" : cat;
+    b.setAttribute("aria-pressed", String(S.cat === cat));
+    b.onclick = () => { S.cat = cat; save(); buildQueue(false); render(); };
+    chips.appendChild(b);
+  });
+
+  const mb = document.getElementById("modeBtn");
+  mb.textContent = S.mode === "ja2es" ? "日本語 → スペイン語（切り替え）" : "スペイン語 → 日本語（切り替え）";
+  mb.onclick = () => { S.mode = S.mode === "ja2es" ? "es2ja" : "ja2es"; save(); revealed = false; render(); };
+
+  const st = document.getElementById("stage");
+  st.innerHTML = "";
+
+  if (!queue.length) {
+    const d = document.createElement("div");
+    d.className = "done";
+    d.innerHTML = "<h2>今日はここまで！</h2><p class='stat'>また明日、復習が出てきます。</p>";
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "btn main"; b.style.maxWidth = "280px";
+    b.textContent = "新しいカードをもう10枚";
+    b.onclick = () => { buildQueue(true); render(); };
+    d.appendChild(b);
+    st.appendChild(d);
+    return;
+  }
+
+  const c = queue[0];
+  const card = document.createElement("div");
+  card.className = "card";
+  const frontJa = S.mode === "ja2es";
+
+  if (frontJa) {
+    card.innerHTML = "<div class='label'>スペイン語で言うと？</div><div class='big'></div>";
+    card.querySelector(".big").textContent = c.ja;
+    if (revealed) {
+      card.insertAdjacentHTML("beforeend", "<div class='line'></div><div class='big es'></div><div class='yomi'></div>");
+      card.querySelector(".big.es").textContent = c.es;
+      card.querySelector(".yomi").textContent = "読み（目安）: " + c.yomi;
+    }
+  } else {
+    card.innerHTML = "<div class='label'>どういう意味？</div><div class='big es'></div>";
+    card.querySelector(".big").textContent = c.es;
+    if (revealed) {
+      card.insertAdjacentHTML("beforeend", "<div class='line'></div><div class='big'></div><div class='yomi'></div>");
+      card.querySelectorAll(".big")[1].textContent = c.ja;
+      card.querySelector(".yomi").textContent = "読み（目安）: " + c.yomi;
+    }
+  }
+  const sp = document.createElement("button");
+  sp.type = "button"; sp.className = "speak"; sp.textContent = "🔊 音声を聞く";
+  sp.onclick = () => speak(c.es);
+  if (revealed || !frontJa) card.appendChild(sp);
+  st.appendChild(card);
+
+  const row = document.createElement("div");
+  row.className = "row";
+  if (!revealed) {
+    const b = document.createElement("button");
+    b.type = "button"; b.className = "btn main"; b.textContent = "答えを見る";
+    b.onclick = reveal;
+    row.appendChild(b);
+  } else {
+    const ng = document.createElement("button");
+    ng.type = "button"; ng.className = "btn ng"; ng.textContent = "もう一度";
+    ng.onclick = () => rate(false);
+    const ok = document.createElement("button");
+    ok.type = "button"; ok.className = "btn ok"; ok.textContent = "わかった";
+    ok.onclick = () => rate(true);
+    row.appendChild(ng); row.appendChild(ok);
+  }
+  st.appendChild(row);
+
+  const left = document.createElement("div");
+  left.className = "left";
+  left.textContent = "残り " + queue.length + " 枚";
+  st.appendChild(left);
+}
+
+document.addEventListener("keydown", e => {
+  if (!queue.length) return;
+  if (!revealed && (e.key === " " || e.key === "Enter")) { e.preventDefault(); reveal(); }
+  else if (revealed && e.key === "1") rate(false);
+  else if (revealed && e.key === "2") rate(true);
+});
+
+try { speechSynthesis.onvoiceschanged = pickVoice; } catch (e) {}
+buildQueue(false);
+render();
+pickVoice();
+</script>
+</body>
+</html>

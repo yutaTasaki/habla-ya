@@ -1,0 +1,1906 @@
+{
+ "level": 5,
+ "title": "予定・過去を少し",
+ "words": [
+  {
+   "id": "w5-ayer",
+   "es": "ayer",
+   "ja": "きのう",
+   "yomi": "アジェル",
+   "emoji": "⏪",
+   "tags": [
+    "時間",
+    "過去"
+   ]
+  },
+  {
+   "id": "w5-anoche",
+   "es": "anoche",
+   "ja": "昨夜（きのうの夜）",
+   "yomi": "アノチェ",
+   "emoji": "🌙",
+   "tags": [
+    "時間",
+    "過去"
+   ]
+  },
+  {
+   "id": "w5-semana-pasada",
+   "es": "la semana pasada",
+   "ja": "先週",
+   "yomi": "ラ セマナ パサダ",
+   "emoji": "📆",
+   "tags": [
+    "時間",
+    "過去"
+   ]
+  },
+  {
+   "id": "w5-fin-de-semana",
+   "es": "el fin de semana",
+   "ja": "週末",
+   "yomi": "エル フィン デ セマナ",
+   "emoji": "🎉",
+   "tags": [
+    "時間",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-proxima-semana",
+   "es": "la próxima semana",
+   "ja": "来週",
+   "yomi": "ラ プロクシマ セマナ",
+   "emoji": "⏩",
+   "tags": [
+    "時間",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-pasado-manana",
+   "es": "pasado mañana",
+   "ja": "あさって",
+   "yomi": "パサド マニャーナ",
+   "emoji": "2️⃣",
+   "tags": [
+    "時間",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-la-manana",
+   "es": "la mañana",
+   "ja": "朝・午前",
+   "yomi": "ラ マニャーナ",
+   "emoji": "🌅",
+   "tags": [
+    "時間"
+   ]
+  },
+  {
+   "id": "w5-la-tarde",
+   "es": "la tarde",
+   "ja": "午後・夕方",
+   "yomi": "ラ タルデ",
+   "emoji": "🌇",
+   "tags": [
+    "時間"
+   ]
+  },
+  {
+   "id": "w5-la-noche",
+   "es": "la noche",
+   "ja": "夜",
+   "yomi": "ラ ノチェ",
+   "emoji": "🌃",
+   "tags": [
+    "時間"
+   ]
+  },
+  {
+   "id": "w5-y-media",
+   "es": "y media",
+   "ja": "〜時半",
+   "yomi": "イ メディア",
+   "emoji": "🕧",
+   "tags": [
+    "時刻"
+   ]
+  },
+  {
+   "id": "w5-y-cuarto",
+   "es": "y cuarto",
+   "ja": "〜時15分",
+   "yomi": "イ クアルト",
+   "emoji": "🕒",
+   "tags": [
+    "時刻"
+   ]
+  },
+  {
+   "id": "w5-lunes",
+   "es": "lunes",
+   "ja": "月曜日",
+   "yomi": "ルネス",
+   "emoji": "🌙",
+   "tags": [
+    "曜日"
+   ]
+  },
+  {
+   "id": "w5-martes",
+   "es": "martes",
+   "ja": "火曜日",
+   "yomi": "マルテス",
+   "emoji": "🔥",
+   "tags": [
+    "曜日"
+   ]
+  },
+  {
+   "id": "w5-miercoles",
+   "es": "miércoles",
+   "ja": "水曜日",
+   "yomi": "ミエルコレス",
+   "emoji": "💧",
+   "tags": [
+    "曜日"
+   ]
+  },
+  {
+   "id": "w5-jueves",
+   "es": "jueves",
+   "ja": "木曜日",
+   "yomi": "フエベス",
+   "emoji": "🌳",
+   "tags": [
+    "曜日"
+   ]
+  },
+  {
+   "id": "w5-viernes",
+   "es": "viernes",
+   "ja": "金曜日",
+   "yomi": "ビエルネス",
+   "emoji": "🪙",
+   "tags": [
+    "曜日"
+   ]
+  },
+  {
+   "id": "w5-sabado",
+   "es": "sábado",
+   "ja": "土曜日",
+   "yomi": "サバド",
+   "emoji": "🪴",
+   "tags": [
+    "曜日"
+   ]
+  },
+  {
+   "id": "w5-domingo",
+   "es": "domingo",
+   "ja": "日曜日",
+   "yomi": "ドミンゴ",
+   "emoji": "☀️",
+   "tags": [
+    "曜日"
+   ]
+  },
+  {
+   "id": "w5-enero",
+   "es": "enero",
+   "ja": "1月",
+   "yomi": "エネロ",
+   "emoji": "🎍",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-febrero",
+   "es": "febrero",
+   "ja": "2月",
+   "yomi": "フェブレロ",
+   "emoji": "💝",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-marzo",
+   "es": "marzo",
+   "ja": "3月",
+   "yomi": "マルソ",
+   "emoji": "🌸",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-abril",
+   "es": "abril",
+   "ja": "4月",
+   "yomi": "アブリル",
+   "emoji": "🌷",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-mayo",
+   "es": "mayo",
+   "ja": "5月",
+   "yomi": "マジョ",
+   "emoji": "🌿",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-junio",
+   "es": "junio",
+   "ja": "6月",
+   "yomi": "フニオ",
+   "emoji": "☔",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-julio",
+   "es": "julio",
+   "ja": "7月",
+   "yomi": "フリオ",
+   "emoji": "🎋",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-agosto",
+   "es": "agosto",
+   "ja": "8月",
+   "yomi": "アゴスト",
+   "emoji": "🌻",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-septiembre",
+   "es": "septiembre",
+   "ja": "9月",
+   "yomi": "セプティエンブレ",
+   "emoji": "🇲🇽",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-octubre",
+   "es": "octubre",
+   "ja": "10月",
+   "yomi": "オクトゥブレ",
+   "emoji": "🍂",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-noviembre",
+   "es": "noviembre",
+   "ja": "11月",
+   "yomi": "ノビエンブレ",
+   "emoji": "💀",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-diciembre",
+   "es": "diciembre",
+   "ja": "12月",
+   "yomi": "ディシエンブレ",
+   "emoji": "🎄",
+   "tags": [
+    "月"
+   ]
+  },
+  {
+   "id": "w5-siempre",
+   "es": "siempre",
+   "ja": "いつも",
+   "yomi": "シエンプレ",
+   "emoji": "🔁",
+   "tags": [
+    "頻度"
+   ]
+  },
+  {
+   "id": "w5-a-veces",
+   "es": "a veces",
+   "ja": "ときどき",
+   "yomi": "ア ベセス",
+   "emoji": "🎲",
+   "tags": [
+    "頻度"
+   ]
+  },
+  {
+   "id": "w5-nunca",
+   "es": "nunca",
+   "ja": "一度も〜ない",
+   "yomi": "ヌンカ",
+   "emoji": "🚫",
+   "tags": [
+    "頻度"
+   ]
+  },
+  {
+   "id": "w5-todos-los-dias",
+   "es": "todos los días",
+   "ja": "毎日",
+   "yomi": "トドス ロス ディアス",
+   "emoji": "📅",
+   "tags": [
+    "頻度"
+   ]
+  },
+  {
+   "id": "w5-cada-semana",
+   "es": "cada semana",
+   "ja": "毎週",
+   "yomi": "カダ セマナ",
+   "emoji": "🗓️",
+   "tags": [
+    "頻度"
+   ]
+  },
+  {
+   "id": "w5-trabajar",
+   "es": "trabajar",
+   "ja": "働く",
+   "yomi": "トラバハル",
+   "emoji": "💼",
+   "tags": [
+    "動詞",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-visitar",
+   "es": "visitar",
+   "ja": "訪ねる",
+   "yomi": "ビシタル",
+   "emoji": "🏛️",
+   "tags": [
+    "動詞",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-estudiar",
+   "es": "estudiar",
+   "ja": "勉強する",
+   "yomi": "エストゥディアル",
+   "emoji": "📚",
+   "tags": [
+    "動詞",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-regresar",
+   "es": "regresar",
+   "ja": "帰る・戻る",
+   "yomi": "レグレサル",
+   "emoji": "↩️",
+   "tags": [
+    "動詞",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-fui",
+   "es": "fui",
+   "ja": "（私は）行った",
+   "yomi": "フイ",
+   "emoji": "🚶",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-comi",
+   "es": "comí",
+   "ja": "（私は）食べた",
+   "yomi": "コミ",
+   "emoji": "🌮",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-compre",
+   "es": "compré",
+   "ja": "（私は）買った",
+   "yomi": "コンプレ",
+   "emoji": "🛍️",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-vi",
+   "es": "vi",
+   "ja": "（私は）見た",
+   "yomi": "ビ",
+   "emoji": "👁️",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-hable",
+   "es": "hablé",
+   "ja": "（私は）話した",
+   "yomi": "アブレ",
+   "emoji": "🗣️",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-estuve",
+   "es": "estuve",
+   "ja": "（私は）いた",
+   "yomi": "エストゥベ",
+   "emoji": "📍",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-tome",
+   "es": "tomé",
+   "ja": "（私は）飲んだ・乗った",
+   "yomi": "トメ",
+   "emoji": "☕",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-hice",
+   "es": "hice",
+   "ja": "（私は）した・作った",
+   "yomi": "イセ",
+   "emoji": "✅",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-sali",
+   "es": "salí",
+   "ja": "（私は）出かけた",
+   "yomi": "サリ",
+   "emoji": "🏃",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-grabe",
+   "es": "grabé",
+   "ja": "（私は）撮った",
+   "yomi": "グラベ",
+   "emoji": "📹",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-llegue",
+   "es": "llegué",
+   "ja": "（私は）着いた",
+   "yomi": "ジェゲ",
+   "emoji": "🏁",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-dormi",
+   "es": "dormí",
+   "ja": "（私は）寝た",
+   "yomi": "ドルミ",
+   "emoji": "🛌",
+   "tags": [
+    "過去形"
+   ]
+  },
+  {
+   "id": "w5-video",
+   "es": "el video",
+   "ja": "動画",
+   "yomi": "エル ビデオ",
+   "emoji": "📺",
+   "tags": [
+    "もの"
+   ]
+  },
+  {
+   "id": "w5-vuelo",
+   "es": "el vuelo",
+   "ja": "（飛行機の）便",
+   "yomi": "エル ブエロ",
+   "emoji": "✈️",
+   "tags": [
+    "もの",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-cumpleanos",
+   "es": "el cumpleaños",
+   "ja": "誕生日",
+   "yomi": "エル クンプレアニョス",
+   "emoji": "🎂",
+   "tags": [
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-el-ano-pasado",
+   "es": "el año pasado",
+   "ja": "去年",
+   "yomi": "エル アニョ パサド",
+   "emoji": "📆",
+   "tags": [
+    "時間",
+    "過去"
+   ]
+  },
+  {
+   "id": "w5-el-proximo-mes",
+   "es": "el próximo mes",
+   "ja": "来月",
+   "yomi": "エル プロクシモ メス",
+   "emoji": "🗓️",
+   "tags": [
+    "時間",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-mas-tarde",
+   "es": "más tarde",
+   "ja": "あとで",
+   "yomi": "マス タルデ",
+   "emoji": "⏳",
+   "tags": [
+    "時間"
+   ]
+  },
+  {
+   "id": "w5-la-cita",
+   "es": "la cita",
+   "ja": "約束・予約",
+   "yomi": "ラ シタ",
+   "emoji": "📝",
+   "tags": [
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-las-vacaciones",
+   "es": "las vacaciones",
+   "ja": "休み・休暇",
+   "yomi": "ラス バカシオネス",
+   "emoji": "🏖️",
+   "tags": [
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-invitar",
+   "es": "invitar",
+   "ja": "誘う・おごる",
+   "yomi": "インビタール",
+   "emoji": "💌",
+   "tags": [
+    "動詞",
+    "予定"
+   ]
+  },
+  {
+   "id": "w5-baile",
+   "es": "bailé",
+   "ja": "踊った",
+   "yomi": "バイレ",
+   "emoji": "💃",
+   "tags": [
+    "過去形"
+   ]
+  }
+ ],
+ "phrases": [
+  {
+   "id": "p5-que-hora",
+   "es": "¿Qué hora es?",
+   "ja": "何時ですか",
+   "yomi": "ケ オラ エス",
+   "emoji": "🕐",
+   "cat": "時間"
+  },
+  {
+   "id": "p5-hoy",
+   "es": "Hoy",
+   "ja": "今日",
+   "yomi": "オイ",
+   "emoji": "📍",
+   "cat": "時間"
+  },
+  {
+   "id": "p5-manana",
+   "es": "Mañana",
+   "ja": "明日",
+   "yomi": "マニャーナ",
+   "emoji": "🌄",
+   "cat": "時間"
+  },
+  {
+   "id": "p5-son-las-tres",
+   "es": "Son las tres.",
+   "ja": "3時です",
+   "yomi": "ソン ラス トレス",
+   "emoji": "🕒",
+   "cat": "時間"
+  },
+  {
+   "id": "p5-es-la-una",
+   "es": "Es la una.",
+   "ja": "1時です",
+   "yomi": "エス ラ ウナ",
+   "emoji": "🕐",
+   "cat": "時間"
+  },
+  {
+   "id": "p5-a-que-hora",
+   "es": "¿A qué hora empieza?",
+   "ja": "何時に始まりますか",
+   "yomi": "ア ケ オラ エンピエサ",
+   "emoji": "⏰",
+   "cat": "時間"
+  },
+  {
+   "id": "p5-a-las-ocho",
+   "es": "A las ocho.",
+   "ja": "8時に",
+   "yomi": "ア ラス オチョ",
+   "emoji": "🕗",
+   "cat": "時間"
+  },
+  {
+   "id": "p5-que-dia",
+   "es": "¿Qué día es hoy?",
+   "ja": "今日は何曜日？",
+   "yomi": "ケ ディア エス オイ",
+   "emoji": "📅",
+   "cat": "時間"
+  },
+  {
+   "id": "p5-que-vas-a-hacer",
+   "es": "¿Qué vas a hacer el fin de semana?",
+   "ja": "週末は何するの？",
+   "yomi": "ケ バス ア アセル エル フィン デ セマナ",
+   "emoji": "🎉",
+   "cat": "予定"
+  },
+  {
+   "id": "p5-tienes-planes",
+   "es": "¿Tienes planes para hoy?",
+   "ja": "今日は予定ある？",
+   "yomi": "ティエネス プラネス パラ オイ",
+   "emoji": "📝",
+   "cat": "予定"
+  },
+  {
+   "id": "p5-no-tengo-planes",
+   "es": "No tengo planes.",
+   "ja": "予定はないよ",
+   "yomi": "ノ テンゴ プラネス",
+   "emoji": "🤷",
+   "cat": "予定"
+  },
+  {
+   "id": "p5-estoy-ocupado",
+   "es": "Estoy ocupado.",
+   "ja": "忙しいです",
+   "yomi": "エストイ オクパド",
+   "emoji": "😵",
+   "cat": "予定"
+  },
+  {
+   "id": "p5-vamos",
+   "es": "¡Vamos!",
+   "ja": "行こう！",
+   "yomi": "バモス",
+   "emoji": "🚀",
+   "cat": "予定"
+  },
+  {
+   "id": "p5-claro",
+   "es": "¡Claro que sí!",
+   "ja": "もちろん！",
+   "yomi": "クラロ ケ シ",
+   "emoji": "👍",
+   "cat": "予定"
+  },
+  {
+   "id": "p5-que-hiciste",
+   "es": "¿Qué hiciste ayer?",
+   "ja": "きのう何したの？",
+   "yomi": "ケ イシステ アジェル",
+   "emoji": "🤔",
+   "cat": "きのう"
+  },
+  {
+   "id": "p5-como-te-fue",
+   "es": "¿Cómo te fue?",
+   "ja": "どうだった？",
+   "yomi": "コモ テ フエ",
+   "emoji": "💬",
+   "cat": "きのう"
+  },
+  {
+   "id": "p5-me-fue-bien",
+   "es": "Me fue muy bien.",
+   "ja": "とてもよかったよ",
+   "yomi": "メ フエ ムイ ビエン",
+   "emoji": "😊",
+   "cat": "きのう"
+  },
+  {
+   "id": "p5-que-padre",
+   "es": "¡Qué padre!",
+   "ja": "いいね！／すごい！",
+   "yomi": "ケ パドレ",
+   "emoji": "🤩",
+   "cat": "きのう"
+  },
+  {
+   "id": "p5-estuvo-padre",
+   "es": "Estuvo muy padre.",
+   "ja": "すごく楽しかった",
+   "yomi": "エストゥボ ムイ パドレ",
+   "emoji": "🥳",
+   "cat": "きのう"
+  },
+  {
+   "id": "p5-nos-vemos",
+   "es": "¡Nos vemos!",
+   "ja": "またね！",
+   "yomi": "ノス ベモス",
+   "emoji": "👋",
+   "cat": "お別れ"
+  },
+  {
+   "id": "p5-nos-vemos-manana",
+   "es": "¡Nos vemos mañana!",
+   "ja": "また明日！",
+   "yomi": "ノス ベモス マニャーナ",
+   "emoji": "🌄",
+   "cat": "お別れ"
+  },
+  {
+   "id": "p5-hasta-luego",
+   "es": "¡Hasta luego!",
+   "ja": "じゃあ、また！",
+   "yomi": "アスタ ルエゴ",
+   "emoji": "🙋",
+   "cat": "お別れ"
+  },
+  {
+   "id": "p5-que-te-vaya-bien",
+   "es": "¡Que te vaya bien!",
+   "ja": "元気でね！／いってらっしゃい",
+   "yomi": "ケ テ バジャ ビエン",
+   "emoji": "🍀",
+   "cat": "お別れ"
+  },
+  {
+   "id": "p5-buen-viaje",
+   "es": "¡Buen viaje!",
+   "ja": "よい旅を！",
+   "yomi": "ブエン ビアヘ",
+   "emoji": "✈️",
+   "cat": "お別れ"
+  },
+  {
+   "id": "p5-cuidate",
+   "es": "¡Cuídate!",
+   "ja": "気をつけてね！",
+   "yomi": "クイダテ",
+   "emoji": "🤗",
+   "cat": "お別れ"
+  },
+  {
+   "id": "p5-te-voy-a-extranar",
+   "es": "Te voy a extrañar.",
+   "ja": "さみしくなるよ",
+   "yomi": "テ ボイ ア エクストラニャル",
+   "emoji": "🥲",
+   "cat": "お別れ"
+  },
+  {
+   "id": "p5-gracias-por-todo",
+   "es": "¡Gracias por todo!",
+   "ja": "いろいろありがとう！",
+   "yomi": "グラシアス ポル トド",
+   "emoji": "🙏",
+   "cat": "お別れ"
+  },
+  {
+   "id": "p5-voy-a-regresar",
+   "es": "Voy a regresar.",
+   "ja": "また来ます",
+   "yomi": "ボイ ア レグレサル",
+   "emoji": "🔄",
+   "cat": "お別れ"
+  }
+ ],
+ "patterns": [
+  {
+   "id": "pt5-voy-a-verbo",
+   "es": "Voy a ___.",
+   "ja": "〜するつもり／〜します",
+   "note": "Voy a のあとに動詞の原形（comer, ver, grabar など）を入れるだけ。これからの予定が言える",
+   "emoji": "🗓️",
+   "drills": [
+    {
+     "ja": "明日、動画を撮るつもり",
+     "es": "Voy a grabar un video mañana.",
+     "yomi": "ボイ ア グラバル ウン ビデオ マニャーナ",
+     "accept": [
+      "Mañana voy a grabar un video.",
+      "Voy a grabar video mañana."
+     ]
+    },
+    {
+     "ja": "タコスを食べるつもり",
+     "es": "Voy a comer tacos.",
+     "yomi": "ボイ ア コメル タコス",
+     "accept": [
+      "Voy a comer unos tacos."
+     ]
+    },
+    {
+     "ja": "週末は休むつもり",
+     "es": "Voy a descansar el fin de semana.",
+     "yomi": "ボイ ア デスカンサル エル フィン デ セマナ",
+     "accept": [
+      "El fin de semana voy a descansar."
+     ]
+    },
+    {
+     "ja": "動画を編集するつもり",
+     "es": "Voy a editar el video.",
+     "yomi": "ボイ ア エディタル エル ビデオ",
+     "accept": [
+      "Voy a editar un video."
+     ]
+    },
+    {
+     "ja": "今夜、動画をアップする",
+     "es": "Voy a subir el video hoy en la noche.",
+     "yomi": "ボイ ア スビル エル ビデオ オイ エン ラ ノチェ",
+     "accept": [
+      "Hoy en la noche voy a subir el video.",
+      "Voy a subir el video esta noche."
+     ]
+    },
+    {
+     "ja": "友だちに電話するつもり",
+     "es": "Voy a llamar a mi amigo.",
+     "yomi": "ボイ ア ジャマル ア ミ アミゴ",
+     "accept": [
+      "Voy a llamar a mi amiga."
+     ]
+    },
+    {
+     "ja": "スペイン語を勉強するつもり",
+     "es": "Voy a estudiar español.",
+     "yomi": "ボイ ア エストゥディアル エスパニョル",
+     "accept": []
+    },
+    {
+     "ja": "来週、メキシコを旅行する",
+     "es": "Voy a viajar a México la próxima semana.",
+     "yomi": "ボイ ア ビアハル ア メヒコ ラ プロクシマ セマナ",
+     "accept": [
+      "La próxima semana voy a viajar a México."
+     ]
+    },
+    {
+     "ja": "ピラミッドを見るつもり",
+     "es": "Voy a ver las pirámides.",
+     "yomi": "ボイ ア ベル ラス ピラミデス",
+     "accept": [
+      "Voy a ver pirámides."
+     ]
+    },
+    {
+     "ja": "早く寝るつもり",
+     "es": "Voy a dormir temprano.",
+     "yomi": "ボイ ア ドルミル テンプラノ",
+     "accept": [
+      "Me voy a dormir temprano."
+     ]
+    },
+    {
+     "ja": "カードで払います",
+     "es": "Voy a pagar con tarjeta.",
+     "yomi": "ボイ ア パガル コン タルヘタ",
+     "accept": []
+    },
+    {
+     "ja": "月曜日に日本へ帰る",
+     "es": "Voy a regresar a Japón el lunes.",
+     "yomi": "ボイ ア レグレサル ア ハポン エル ルネス",
+     "accept": [
+      "El lunes voy a regresar a Japón."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt5-ayer",
+   "es": "Ayer ___.",
+   "ja": "きのう〜した",
+   "note": "ayer のあとに「私は〜した」の形を入れる。まずはこれだけ：fui（行った）、comí（食べた）、compré（買った）、vi（見た）、hablé（話した）、estuve（いた）、tomé（飲んだ・乗った）、hice（した・作った）",
+   "emoji": "⏪",
+   "drills": [
+    {
+     "ja": "きのう市場に行った",
+     "es": "Ayer fui al mercado.",
+     "yomi": "アジェル フイ アル メルカド",
+     "accept": [
+      "Fui al mercado ayer."
+     ]
+    },
+    {
+     "ja": "きのうタコスを食べた",
+     "es": "Ayer comí tacos.",
+     "yomi": "アジェル コミ タコス",
+     "accept": [
+      "Comí tacos ayer.",
+      "Ayer comí unos tacos."
+     ]
+    },
+    {
+     "ja": "きのうおみやげを買った",
+     "es": "Ayer compré recuerdos.",
+     "yomi": "アジェル コンプレ レクエルドス",
+     "accept": [
+      "Compré recuerdos ayer.",
+      "Ayer compré unos recuerdos."
+     ]
+    },
+    {
+     "ja": "きのう映画を見た",
+     "es": "Ayer vi una película.",
+     "yomi": "アジェル ビ ウナ ペリクラ",
+     "accept": [
+      "Vi una película ayer."
+     ]
+    },
+    {
+     "ja": "きのうスペイン語を話した",
+     "es": "Ayer hablé español.",
+     "yomi": "アジェル アブレ エスパニョル",
+     "accept": [
+      "Hablé español ayer."
+     ]
+    },
+    {
+     "ja": "きのうは家にいた",
+     "es": "Ayer estuve en casa.",
+     "yomi": "アジェル エストゥベ エン カサ",
+     "accept": [
+      "Estuve en casa ayer.",
+      "Ayer estuve en la casa."
+     ]
+    },
+    {
+     "ja": "きのうタクシーに乗った",
+     "es": "Ayer tomé un taxi.",
+     "yomi": "アジェル トメ ウン タクシ",
+     "accept": [
+      "Tomé un taxi ayer."
+     ]
+    },
+    {
+     "ja": "きのう動画を作った",
+     "es": "Ayer hice un video.",
+     "yomi": "アジェル イセ ウン ビデオ",
+     "accept": [
+      "Hice un video ayer."
+     ]
+    },
+    {
+     "ja": "きのうコーヒーを飲んだ",
+     "es": "Ayer tomé café.",
+     "yomi": "アジェル トメ カフェ",
+     "accept": [
+      "Tomé café ayer.",
+      "Ayer tomé un café."
+     ]
+    },
+    {
+     "ja": "きのうピラミッドを見た",
+     "es": "Ayer vi las pirámides.",
+     "yomi": "アジェル ビ ラス ピラミデス",
+     "accept": [
+      "Vi las pirámides ayer.",
+      "Ayer vi pirámides."
+     ]
+    },
+    {
+     "ja": "きのうソカロに行った",
+     "es": "Ayer fui al Zócalo.",
+     "yomi": "アジェル フイ アル ソカロ",
+     "accept": [
+      "Fui al Zócalo ayer."
+     ]
+    },
+    {
+     "ja": "きのう友だちと話した",
+     "es": "Ayer hablé con mi amiga.",
+     "yomi": "アジェル アブレ コン ミ アミガ",
+     "accept": [
+      "Hablé con mi amiga ayer.",
+      "Ayer hablé con mi amigo."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pt5-tengo-que",
+   "es": "Tengo que ___.",
+   "ja": "〜しなきゃ／〜しなければならない",
+   "note": "Tengo que のあとに動詞の原形を入れるだけ。やることが言える。「Tengo que irme.」は「もう行かなきゃ」",
+   "emoji": "📌",
+   "drills": [
+    {
+     "ja": "もう行かなきゃ",
+     "es": "Tengo que irme.",
+     "yomi": "テンゴ ケ イルメ",
+     "accept": [
+      "Ya me tengo que ir.",
+      "Ya tengo que irme."
+     ]
+    },
+    {
+     "ja": "今日は働かなきゃ",
+     "es": "Tengo que trabajar hoy.",
+     "yomi": "テンゴ ケ トラバハル オイ",
+     "accept": [
+      "Hoy tengo que trabajar."
+     ]
+    },
+    {
+     "ja": "動画を編集しなきゃ",
+     "es": "Tengo que editar un video.",
+     "yomi": "テンゴ ケ エディタル ウン ビデオ",
+     "accept": [
+      "Tengo que editar el video."
+     ]
+    },
+    {
+     "ja": "早く起きなきゃ",
+     "es": "Tengo que levantarme temprano.",
+     "yomi": "テンゴ ケ レバンタルメ テンプラノ",
+     "accept": [
+      "Me tengo que levantar temprano."
+     ]
+    },
+    {
+     "ja": "ホテルに戻らなきゃ",
+     "es": "Tengo que regresar al hotel.",
+     "yomi": "テンゴ ケ レグレサル アル オテル",
+     "accept": []
+    },
+    {
+     "ja": "空港に行かなきゃ",
+     "es": "Tengo que ir al aeropuerto.",
+     "yomi": "テンゴ ケ イル アル アエロプエルト",
+     "accept": []
+    },
+    {
+     "ja": "お金を払わなきゃ",
+     "es": "Tengo que pagar.",
+     "yomi": "テンゴ ケ パガル",
+     "accept": []
+    },
+    {
+     "ja": "母に電話しなきゃ",
+     "es": "Tengo que llamar a mi mamá.",
+     "yomi": "テンゴ ケ ジャマル ア ミ ママ",
+     "accept": []
+    },
+    {
+     "ja": "スペイン語を勉強しなきゃ",
+     "es": "Tengo que estudiar español.",
+     "yomi": "テンゴ ケ エストゥディアル エスパニョル",
+     "accept": []
+    },
+    {
+     "ja": "スーツケースを買わなきゃ",
+     "es": "Tengo que comprar una maleta.",
+     "yomi": "テンゴ ケ コンプラル ウナ マレタ",
+     "accept": [
+      "Tengo que comprar maleta."
+     ]
+    },
+    {
+     "ja": "7時に出なきゃ",
+     "es": "Tengo que salir a las siete.",
+     "yomi": "テンゴ ケ サリル ア ラス シエテ",
+     "accept": [
+      "A las siete tengo que salir."
+     ]
+    }
+   ]
+  }
+ ],
+ "listening": [
+  {
+   "id": "l5-01",
+   "audio_es": "Son las tres.",
+   "ja": "3時です",
+   "choices": [
+    "3時です",
+    "4時です",
+    "2時です",
+    "3時半です"
+   ]
+  },
+  {
+   "id": "l5-02",
+   "audio_es": "Son las cuatro y media.",
+   "ja": "4時半です",
+   "choices": [
+    "4時15分です",
+    "4時半です",
+    "3時半です",
+    "5時半です"
+   ]
+  },
+  {
+   "id": "l5-03",
+   "audio_es": "Hoy es lunes.",
+   "ja": "今日は月曜日です",
+   "choices": [
+    "今日は火曜日です",
+    "今日は日曜日です",
+    "今日は月曜日です",
+    "明日は月曜日です"
+   ]
+  },
+  {
+   "id": "l5-04",
+   "audio_es": "Mañana es martes.",
+   "ja": "明日は火曜日です",
+   "choices": [
+    "明日は火曜日です",
+    "明日は水曜日です",
+    "今日は火曜日です",
+    "明日は月曜日です"
+   ]
+  },
+  {
+   "id": "l5-05",
+   "audio_es": "El vuelo sale a las ocho de la mañana.",
+   "ja": "飛行機は朝8時に出ます",
+   "choices": [
+    "飛行機は夜8時に出ます",
+    "飛行機は朝7時に出ます",
+    "飛行機は朝8時に出ます",
+    "飛行機は朝8時に着きます"
+   ]
+  },
+  {
+   "id": "l5-06",
+   "audio_es": "Ayer fui al mercado.",
+   "ja": "きのう市場に行きました",
+   "choices": [
+    "明日市場に行きます",
+    "きのう市場に行きました",
+    "今日市場に行きます",
+    "きのう市場で食べました"
+   ]
+  },
+  {
+   "id": "l5-07",
+   "audio_es": "¿Qué hora es?",
+   "ja": "何時ですか",
+   "kind": "reply",
+   "answer": "Son las dos.",
+   "choices": [
+    "Es lunes.",
+    "Son las dos.",
+    "Ayer.",
+    "Muy bien, gracias."
+   ],
+   "choices_ja": [
+    "月曜日です",
+    "2時です",
+    "きのうです",
+    "元気です、ありがとう"
+   ]
+  },
+  {
+   "id": "l5-08",
+   "audio_es": "Voy a comer tacos.",
+   "ja": "タコスを食べるつもりです",
+   "choices": [
+    "タコスを食べました",
+    "タコスを食べなきゃ",
+    "タコスを食べるつもりです",
+    "タコスが好きです"
+   ]
+  },
+  {
+   "id": "l5-09",
+   "audio_es": "Tengo que trabajar el sábado.",
+   "ja": "土曜日に働かなきゃ",
+   "choices": [
+    "土曜日に働かなきゃ",
+    "日曜日に働かなきゃ",
+    "土曜日は休みます",
+    "土曜日に働きました"
+   ]
+  },
+  {
+   "id": "l5-10",
+   "audio_es": "¿Qué vas a hacer mañana?",
+   "ja": "明日は何するの？",
+   "kind": "reply",
+   "answer": "Voy a visitar las pirámides.",
+   "choices": [
+    "Ayer fui al cine.",
+    "Son las cinco.",
+    "Voy a visitar las pirámides.",
+    "Me llamo Yuta."
+   ],
+   "choices_ja": [
+    "きのう映画館に行ったよ",
+    "5時です",
+    "ピラミッドに行くつもり",
+    "ユタといいます"
+   ]
+  },
+  {
+   "id": "l5-11",
+   "audio_es": "La tienda abre a las nueve.",
+   "ja": "お店は9時に開きます",
+   "choices": [
+    "お店は10時に開きます",
+    "お店は9時に閉まります",
+    "お店は9時に開きます",
+    "お店は7時に開きます"
+   ]
+  },
+  {
+   "id": "l5-12",
+   "audio_es": "¿Qué hiciste ayer?",
+   "ja": "きのう何したの？",
+   "kind": "reply",
+   "answer": "Fui a la playa.",
+   "choices": [
+    "Voy a ir a la playa.",
+    "Fui a la playa.",
+    "Tengo que ir a la playa.",
+    "Me gusta la playa."
+   ],
+   "choices_ja": [
+    "ビーチに行くつもり",
+    "ビーチに行ったよ",
+    "ビーチに行かなきゃ",
+    "ビーチが好き"
+   ]
+  },
+  {
+   "id": "l5-13",
+   "audio_es": "Nos vemos el viernes.",
+   "ja": "金曜日に会おうね",
+   "choices": [
+    "木曜日に会おうね",
+    "月曜日に会おうね",
+    "金曜日に会ったね",
+    "金曜日に会おうね"
+   ]
+  },
+  {
+   "id": "l5-14",
+   "audio_es": "¿A qué hora sale el camión?",
+   "ja": "バスは何時に出ますか",
+   "kind": "reply",
+   "answer": "A las diez.",
+   "choices": [
+    "Diez pesos.",
+    "A las diez.",
+    "Ayer.",
+    "Sí, por favor."
+   ],
+   "choices_ja": [
+    "10ペソです",
+    "10時です",
+    "きのうです",
+    "はい、お願いします"
+   ]
+  },
+  {
+   "id": "l5-15",
+   "audio_es": "¿Qué hiciste el fin de semana?",
+   "ja": "週末は何をしたの？",
+   "choices": [
+    "週末は何をするの？",
+    "週末は何をしたの？",
+    "きのうは何を食べたの？",
+    "週末はどこに行くの？"
+   ]
+  },
+  {
+   "id": "l5-16",
+   "audio_es": "¡Buen viaje!",
+   "ja": "よい旅を！",
+   "kind": "reply",
+   "answer": "¡Gracias! ¡Nos vemos!",
+   "choices": [
+    "¡Buen provecho!",
+    "Mucho gusto.",
+    "¡Gracias! ¡Nos vemos!",
+    "Son las tres."
+   ],
+   "choices_ja": [
+    "めしあがれ！",
+    "はじめまして",
+    "ありがとう！またね！",
+    "3時です"
+   ]
+  },
+  {
+   "id": "l5-17",
+   "audio_es": "Es la una y cuarto.",
+   "ja": "1時15分です",
+   "choices": [
+    "1時45分です",
+    "2時15分です",
+    "1時15分です",
+    "1時半です"
+   ]
+  },
+  {
+   "id": "l5-18",
+   "audio_es": "¿Cómo te fue en Guanajuato?",
+   "ja": "グアナフアトはどうだった？",
+   "kind": "reply",
+   "answer": "¡Muy bien! Estuvo muy padre.",
+   "choices": [
+    "Voy a ir mañana.",
+    "Tengo que irme.",
+    "Está a la derecha.",
+    "¡Muy bien! Estuvo muy padre."
+   ],
+   "choices_ja": [
+    "明日行くつもり",
+    "もう行かなきゃ",
+    "右にあります",
+    "すごくよかった！楽しかったよ"
+   ]
+  },
+  {
+   "id": "l5-19",
+   "audio_es": "Anoche vi una película.",
+   "ja": "昨夜、映画を見ました",
+   "choices": [
+    "今夜、映画を見ます",
+    "昨夜、映画を見ました",
+    "昨夜、テレビを見ました",
+    "きのうの朝、映画を見ました"
+   ]
+  },
+  {
+   "id": "l5-20",
+   "audio_es": "¿Tienes planes para el sábado?",
+   "ja": "土曜日は予定ある？",
+   "kind": "reply",
+   "answer": "No, no tengo planes.",
+   "choices": [
+    "Son las ocho.",
+    "Fui al mercado.",
+    "No, no tengo planes.",
+    "Está muy rico."
+   ],
+   "choices_ja": [
+    "8時です",
+    "市場に行ったよ",
+    "ううん、予定はないよ",
+    "とてもおいしいです"
+   ]
+  }
+ ],
+ "missions": [
+  {
+   "id": "m-planes",
+   "title": "週末の予定を話す",
+   "npc": "メキシコの友だち",
+   "char": "amiga",
+   "steps": [
+    {
+     "npc_es": "¡Hola, Yuta! ¿Qué onda? ¿Qué vas a hacer el fin de semana?",
+     "npc_ja": "やあ、ユタ！元気？週末は何するの？",
+     "replies": [
+      {
+       "es": "Voy a grabar un video.",
+       "ja": "動画を撮るつもり",
+       "yomi": "ボイ ア グラバル ウン ビデオ",
+       "next": 1
+      },
+      {
+       "es": "No tengo planes.",
+       "ja": "予定はないよ",
+       "yomi": "ノ テンゴ プラネス",
+       "next": 2
+      },
+      {
+       "es": "Ayer comí tacos.",
+       "ja": "きのうタコスを食べた",
+       "yomi": "アジェル コミ タコス",
+       "bad": true,
+       "react_es": "¿Mande? Te pregunto del fin de semana.",
+       "react_ja": "え？週末のことを聞いてるんだよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Qué padre! ¿Puedo ir contigo?",
+     "npc_ja": "いいね！いっしょに行ってもいい？",
+     "replies": [
+      {
+       "es": "¡Claro que sí!",
+       "ja": "もちろん！",
+       "yomi": "クラロ ケ シ",
+       "next": 3
+      },
+      {
+       "es": "Sí, ¡vamos!",
+       "ja": "うん、行こう！",
+       "yomi": "シ バモス",
+       "next": 3
+      },
+      {
+       "es": "Me llamo Yuta.",
+       "ja": "ユタといいます",
+       "yomi": "メ ジャモ ユタ",
+       "bad": true,
+       "react_es": "¿Mande? Ya sé, jaja.",
+       "react_ja": "え？知ってるよ（笑）"
+      }
+     ]
+    },
+    {
+     "npc_es": "Entonces, ¿vamos a Xochimilco el sábado?",
+     "npc_ja": "じゃあ、土曜日にソチミルコに行かない？",
+     "replies": [
+      {
+       "es": "¡Claro que sí! ¡Vamos!",
+       "ja": "もちろん！行こう！",
+       "yomi": "クラロ ケ シ バモス",
+       "next": 3
+      },
+      {
+       "es": "Sí, ¡qué padre!",
+       "ja": "うん、いいね！",
+       "yomi": "シ ケ パドレ",
+       "next": 3
+      },
+      {
+       "es": "Tengo tres años.",
+       "ja": "わたしは3歳です",
+       "yomi": "テンゴ トレス アニョス",
+       "bad": true,
+       "react_es": "¿Mande? Jaja.",
+       "react_ja": "え？なんて？（笑）"
+      }
+     ]
+    },
+    {
+     "npc_es": "¿A qué hora nos vemos?",
+     "npc_ja": "何時に会う？",
+     "replies": [
+      {
+       "es": "A las diez.",
+       "ja": "10時に",
+       "yomi": "ア ラス ディエス",
+       "next": 4
+      },
+      {
+       "es": "A las once, ¿está bien?",
+       "ja": "11時でいい？",
+       "yomi": "ア ラス オンセ エスタ ビエン",
+       "next": 4
+      },
+      {
+       "es": "Ayer.",
+       "ja": "きのう",
+       "yomi": "アジェル",
+       "bad": true,
+       "react_es": "¿Ayer? No, el sábado.",
+       "react_ja": "きのう？ちがうよ、土曜日だよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "Perfecto. Yo voy a llevar algo de comer. ¡Nos vemos el sábado!",
+     "npc_ja": "決まり。わたしは食べ物を持っていくね。土曜日にね！",
+     "replies": [
+      {
+       "es": "¡Nos vemos!",
+       "ja": "またね！",
+       "yomi": "ノス ベモス",
+       "next": null
+      },
+      {
+       "es": "¡Gracias! ¡Hasta el sábado!",
+       "ja": "ありがとう！土曜日にね！",
+       "yomi": "グラシアス アスタ エル サバド",
+       "next": null
+      },
+      {
+       "es": "¡Buen provecho!",
+       "ja": "めしあがれ！",
+       "yomi": "ブエン プロベチョ",
+       "bad": true,
+       "react_es": "¿Mande? Jaja, todavía no comemos.",
+       "react_ja": "え？まだ食べてないよ（笑）"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-ayer",
+   "title": "きのうのことを話す",
+   "npc": "広場で会った若者",
+   "char": "chavo",
+   "steps": [
+    {
+     "npc_es": "¡Hola! Tú eres el youtuber japonés, ¿no? ¿Qué hiciste ayer?",
+     "npc_ja": "やあ！きみ、日本人のユーチューバーだよね？きのう何したの？",
+     "replies": [
+      {
+       "es": "Ayer fui a Teotihuacán.",
+       "ja": "きのうテオティワカンに行ったよ",
+       "yomi": "アジェル フイ ア テオティワカン",
+       "next": 1
+      },
+      {
+       "es": "Ayer estuve en el mercado.",
+       "ja": "きのうは市場にいたよ",
+       "yomi": "アジェル エストゥベ エン エル メルカド",
+       "next": 2
+      },
+      {
+       "es": "Voy a ir a Teotihuacán.",
+       "ja": "テオティワカンに行くつもり",
+       "yomi": "ボイ ア イル ア テオティワカン",
+       "bad": true,
+       "react_es": "¿Mande? Te pregunto de ayer.",
+       "react_ja": "え？きのうのことを聞いてるんだよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Qué padre! ¿Viste las pirámides?",
+     "npc_ja": "すごい！ピラミッドは見た？",
+     "replies": [
+      {
+       "es": "Sí, vi las pirámides.",
+       "ja": "うん、ピラミッドを見たよ",
+       "yomi": "シ ビ ラス ピラミデス",
+       "next": 3
+      },
+      {
+       "es": "Sí, ¡y grabé un video!",
+       "ja": "うん、動画も撮ったよ！",
+       "yomi": "シ イ グラベ ウン ビデオ",
+       "next": 3
+      },
+      {
+       "es": "Mañana.",
+       "ja": "明日",
+       "yomi": "マニャーナ",
+       "bad": true,
+       "react_es": "¿Mañana? Pero fuiste ayer, ¿no?",
+       "react_ja": "明日？でも行ったのはきのうでしょ？"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Órale! ¿Y qué compraste?",
+     "npc_ja": "へえ！で、何を買ったの？",
+     "replies": [
+      {
+       "es": "Compré una playera.",
+       "ja": "Tシャツを買ったよ",
+       "yomi": "コンプレ ウナ プラジェラ",
+       "next": 3
+      },
+      {
+       "es": "Compré recuerdos.",
+       "ja": "おみやげを買ったよ",
+       "yomi": "コンプレ レクエルドス",
+       "next": 3
+      },
+      {
+       "es": "Son las cinco.",
+       "ja": "5時です",
+       "yomi": "ソン ラス シンコ",
+       "bad": true,
+       "react_es": "¿Mande?",
+       "react_ja": "え？なんて？"
+      }
+     ]
+    },
+    {
+     "npc_es": "¿Y qué comiste?",
+     "npc_ja": "で、何を食べたの？",
+     "replies": [
+      {
+       "es": "Comí tacos al pastor.",
+       "ja": "タコス・アル・パストールを食べたよ",
+       "yomi": "コミ タコス アル パストル",
+       "next": 4
+      },
+      {
+       "es": "Comí unas quesadillas.",
+       "ja": "ケサディージャを食べたよ",
+       "yomi": "コミ ウナス ケサディジャス",
+       "next": 4
+      },
+      {
+       "es": "Tengo que comer.",
+       "ja": "食べなきゃ",
+       "yomi": "テンゴ ケ コメル",
+       "bad": true,
+       "react_es": "¿Mande? Te pregunto qué comiste ayer.",
+       "react_ja": "え？きのう何を食べたか聞いてるんだよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Qué rico! Oye, ¿vas a subir el video?",
+     "npc_ja": "おいしそう！ねえ、動画はアップするの？",
+     "replies": [
+      {
+       "es": "Sí, voy a subir el video mañana.",
+       "ja": "うん、明日アップするよ",
+       "yomi": "シ ボイ ア スビル エル ビデオ マニャーナ",
+       "next": 5
+      },
+      {
+       "es": "Sí, pero tengo que editar.",
+       "ja": "うん、でも編集しなきゃ",
+       "yomi": "シ ペロ テンゴ ケ エディタル",
+       "next": 5
+      },
+      {
+       "es": "Ayer compré recuerdos.",
+       "ja": "きのうおみやげを買った",
+       "yomi": "アジェル コンプレ レクエルドス",
+       "bad": true,
+       "react_es": "¿Mande? Te pregunto del video.",
+       "react_ja": "え？動画のことを聞いてるんだよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Va! Lo voy a ver. ¡Nos vemos!",
+     "npc_ja": "オッケー！見るね。またね！",
+     "replies": [
+      {
+       "es": "¡Gracias! ¡Nos vemos!",
+       "ja": "ありがとう！またね！",
+       "yomi": "グラシアス ノス ベモス",
+       "next": null
+      },
+      {
+       "es": "¡Cuídate!",
+       "ja": "気をつけてね！",
+       "yomi": "クイダテ",
+       "next": null
+      },
+      {
+       "es": "Mucho gusto.",
+       "ja": "はじめまして",
+       "yomi": "ムチョ グスト",
+       "bad": true,
+       "react_es": "Jaja, ¿mande? Ya nos conocemos.",
+       "react_ja": "はは、なんて？もう知り合いだよ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "m-despedida",
+   "title": "帰国前のお別れ",
+   "npc": "屋台のおじさん",
+   "char": "taquero",
+   "steps": [
+    {
+     "npc_es": "¡Buenas, joven! ¿Lo de siempre?",
+     "npc_ja": "いらっしゃい、兄ちゃん！いつものかい？",
+     "replies": [
+      {
+       "es": "Sí, cinco de pastor, por favor.",
+       "ja": "はい、パストールを5つお願いします",
+       "yomi": "シ シンコ デ パストル ポル ファボル",
+       "next": 1
+      },
+      {
+       "es": "Sí, por favor. Y un agua de horchata.",
+       "ja": "はい、お願いします。あとオルチャタも",
+       "yomi": "シ ポル ファボル イ ウン アグア デ オルチャタ",
+       "next": 1
+      },
+      {
+       "es": "Ayer fui al Zócalo.",
+       "ja": "きのうソカロに行きました",
+       "yomi": "アジェル フイ アル ソカロ",
+       "bad": true,
+       "react_es": "¿Mande? ¿Qué le doy, joven?",
+       "react_ja": "え？何にする？"
+      }
+     ]
+    },
+    {
+     "npc_es": "Aquí tiene. ¿Y cuándo regresa a Japón?",
+     "npc_ja": "はいどうぞ。で、日本にはいつ帰るんだい？",
+     "replies": [
+      {
+       "es": "Mañana. Hoy es mi último día.",
+       "ja": "明日です。今日が最後の日です",
+       "yomi": "マニャーナ オイ エス ミ ウルティモ ディア",
+       "next": 2
+      },
+      {
+       "es": "Voy a regresar el lunes.",
+       "ja": "月曜日に帰ります",
+       "yomi": "ボイ ア レグレサル エル ルネス",
+       "next": 2
+      },
+      {
+       "es": "Son las tres.",
+       "ja": "3時です",
+       "yomi": "ソン ラス トレス",
+       "bad": true,
+       "react_es": "¿Mande? ¿Cuándo se va?",
+       "react_ja": "え？いつ帰るのか聞いたんだよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Ay, qué triste! ¿Le gustaron los tacos de aquí?",
+     "npc_ja": "ああ、さみしいねえ！ここのタコスは気に入ったかい？",
+     "replies": [
+      {
+       "es": "¡Sí! Son los mejores tacos de México.",
+       "ja": "はい！メキシコで一番のタコスです",
+       "yomi": "シ ソン ロス メホレス タコス デ メヒコ",
+       "next": 3
+      },
+      {
+       "es": "Sí, ¡muy ricos!",
+       "ja": "はい、とてもおいしいです！",
+       "yomi": "シ ムイ リコス",
+       "next": 4
+      },
+      {
+       "es": "Tengo que pagar.",
+       "ja": "払わなきゃ",
+       "yomi": "テンゴ ケ パガル",
+       "bad": true,
+       "react_es": "¿Mande? Le pregunto de los tacos, joven.",
+       "react_ja": "え？タコスのことを聞いたんだよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "¡Gracias, joven! Este taco va por la casa.",
+     "npc_ja": "うれしいねえ！このタコスはサービスだよ",
+     "replies": [
+      {
+       "es": "¡Muchas gracias, Don Chuy!",
+       "ja": "どうもありがとう、チュイさん！",
+       "yomi": "ムチャス グラシアス ドン チュイ",
+       "next": 4
+      },
+      {
+       "es": "¡Qué amable! Gracias.",
+       "ja": "やさしいですね！ありがとう",
+       "yomi": "ケ アマブレ グラシアス",
+       "next": 4
+      },
+      {
+       "es": "¿Dónde está el baño?",
+       "ja": "トイレはどこですか",
+       "yomi": "ドンデ エスタ エル バニョ",
+       "bad": true,
+       "react_es": "Jaja, ¿mande? Es un regalo, joven.",
+       "react_ja": "はは、なんだって？プレゼントだよ"
+      }
+     ]
+    },
+    {
+     "npc_es": "¿Y va a regresar a México?",
+     "npc_ja": "またメキシコに来るかい？",
+     "replies": [
+      {
+       "es": "¡Claro que sí! Voy a regresar.",
+       "ja": "もちろん！また来ます",
+       "yomi": "クラロ ケ シ ボイ ア レグレサル",
+       "next": 5
+      },
+      {
+       "es": "Sí, el próximo año.",
+       "ja": "はい、来年に",
+       "yomi": "シ エル プロクシモ アニョ",
+       "next": 5
+      },
+      {
+       "es": "Ayer fui a México.",
+       "ja": "きのうメキシコに行きました",
+       "yomi": "アジェル フイ ア メヒコ",
+       "bad": true,
+       "react_es": "¿Mande?",
+       "react_ja": "え？なんて？"
+      }
+     ]
+    },
+    {
+     "npc_es": "Aquí lo espero. ¡Que le vaya bien, joven! ¡Buen viaje!",
+     "npc_ja": "ここで待ってるよ。元気でな！よい旅を！",
+     "replies": [
+      {
+       "es": "¡Gracias por todo! Lo voy a extrañar.",
+       "ja": "いろいろありがとう！さみしくなります",
+       "yomi": "グラシアス ポル トド ロ ボイ ア エクストラニャル",
+       "next": null
+      },
+      {
+       "es": "¡Gracias! ¡Nos vemos, Don Chuy!",
+       "ja": "ありがとう！またね、チュイさん！",
+       "yomi": "グラシアス ノス ベモス ドン チュイ",
+       "next": null
+      },
+      {
+       "es": "¡Buen provecho!",
+       "ja": "めしあがれ！",
+       "yomi": "ブエン プロベチョ",
+       "bad": true,
+       "react_es": "Jaja, ¿mande? ¡Cuídese mucho!",
+       "react_ja": "はは、なんだって？体に気をつけてな！"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
