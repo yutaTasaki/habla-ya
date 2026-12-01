@@ -3,7 +3,7 @@
 const VERSION = "habla-ya-v1";
 const SHELL = [
   "./", "index.html", "manifest.webmanifest", "css/app.css",
-  "js/main.js", "js/core.js", "js/judge.js", "js/speech.js", "js/sfx.js", "js/fx.js", "js/chars.js",
+  "js/main.js", "js/core.js", "js/parts.js", "js/judge.js", "js/speech.js", "js/sfx.js", "js/fx.js", "js/chars.js",
   "js/modes/home.js", "js/modes/loteria.js", "js/modes/drill.js", "js/modes/listen.js", "js/modes/mision.js", "js/modes/historia.js", "js/modes/settings.js",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
   "packs/index.json",

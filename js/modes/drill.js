@@ -5,6 +5,7 @@ import {judge, normalize} from "../judge.js";
 import {speak, listen, micOn, srSupported, micErrorText, stopListen} from "../speech.js";
 import {sfx} from "../sfx.js";
 import {confetti, floatXP, toast} from "../fx.js";
+import {partsView} from "../parts.js";
 
 const SET = 10;
 const PRAISE = ["¡Bien!", "¡Eso!", "¡Muy bien!", "¡Órale!", "¡Perfecto!", "¡Ándale!", "¡Qué bien!"];
@@ -107,7 +108,7 @@ function play(view, pt) {
     body.append(h("div", {class: "prompt"},
       h("div", {class: "label"}, "この型のポイント"),
       h("div", null, pt.note),
-      ex ? h("div", {class: "answer"}, h("div", {class: "muted"}, "例：" + ex.ja), h("div", {class: "es"}, ex.es), ex.yomi ? h("div", {class: "yomi"}, ex.yomi) : null) : null,
+      ex ? h("div", {class: "answer"}, h("div", {class: "muted"}, "例：" + ex.ja), h("div", {class: "es"}, ex.es), ex.yomi ? h("div", {class: "yomi"}, ex.yomi) : null, partsView(ex)) : null,
       ex ? h("button", {class: "speak-btn", type: "button", onclick: () => speak(ex.es)}, "🔊 例を聞く") : null));
     body.append(h("div", {class: "actions"},
       h("div", {class: "muted center"}, order ? `🧩 並べ替えモード：ブロックを正しい順にタップ（制限時間あり）` : `🗣️ 日本語を見たら、${base}秒以内に声に出して言おう！`),
@@ -188,7 +189,7 @@ function play(view, pt) {
     body.innerHTML = "";
     body.append(h("div", {class: "prompt"},
       h("div", {class: "label"}, d.ja),
-      h("div", {class: "answer"}, h("div", {class: "es"}, d.es), d.yomi ? h("div", {class: "yomi"}, d.yomi) : null),
+      h("div", {class: "answer"}, h("div", {class: "es"}, d.es), d.yomi ? h("div", {class: "yomi"}, d.yomi) : null, partsView(d)),
       h("button", {class: "speak-btn", type: "button", onclick: () => speak(d.es)}, "🔊 もう一度聞く")));
     body.append(h("div", {class: "actions"},
       h("div", {class: "muted center"}, "同じように言えた？"),
@@ -239,7 +240,7 @@ function play(view, pt) {
       result === "casi" ? h("div", {class: "muted"}, "ほぼ言えています（正解あつかい）") : null,
       result === "timeout" ? h("div", {class: "muted"}, "大丈夫、最後にもう一回出ます") : null,
       heard ? h("div", {class: "heard"}, (how === "mic" ? "聞こえた言葉: " : "あなたの答え: ") + heard) : null,
-      h("div", {class: "answer"}, h("div", {class: "muted"}, d.ja), h("div", {class: "es"}, d.es), d.yomi ? h("div", {class: "yomi"}, d.yomi) : null),
+      h("div", {class: "answer"}, h("div", {class: "muted"}, d.ja), h("div", {class: "es"}, d.es), d.yomi ? h("div", {class: "yomi"}, d.yomi) : null, partsView(d)),
       h("button", {class: "speak-btn", type: "button", onclick: () => speak(d.es)}, "🔊 もう一度聞く")));
     const acts = h("div", {class: "actions"});
     if (result === "ng" && how === "mic") {

@@ -3,6 +3,7 @@ import {S, C, h, save, shuffle, dueItems, newLeft, grade, addXP, levelUnlocked} 
 import {speak} from "../speech.js";
 import {sfx} from "../sfx.js";
 import {confetti, floatXP} from "../fx.js";
+import {partsView} from "../parts.js";
 
 const ART = ["#00A6A6", "#E4007C", "#F2A900", "#7AC142", "#B34FA0", "#FF6B35", "#3D7CC9"];
 const KIND = {phrase: "FRASE", word: "PALABRA", drill: "PATRÓN", story: "MI HISTORIA"};
@@ -97,7 +98,8 @@ export function render(view, param, name) {
     if (revealed) {
       card.append(h("div", {class: "lot-ans"},
         frontJa ? h("div", {class: "es"}, c.es) : h("div", {class: "ja"}, c.ja),
-        c.yomi ? h("div", {class: "yomi"}, "読み（目安）: " + c.yomi) : null));
+        c.yomi ? h("div", {class: "yomi"}, "読み（目安）: " + c.yomi) : null,
+        partsView(c)));
     }
     if (revealed || !frontJa) card.append(h("button", {class: "speak-btn", type: "button", onclick: () => speak(c.es)}, "🔊 もう一度聞く"));
     card.append(h("div", {class: "lot-banner"}, `Nivel ${c.level} · ${c.cat || ""}`));

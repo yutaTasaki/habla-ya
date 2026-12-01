@@ -160,6 +160,15 @@ h1, h2, h3 { margin: 0; line-height: 1.25; }
 .lot-ans .es { font-family: var(--head); font-size: 28px; color: #E4007C; line-height: 1.2; word-break: break-word; }
 .lot-ans .ja { font-size: 20px; font-weight: 800; }
 .yomi { font-size: 14px; color: #5F6F8C; font-weight: 700; }
+/* 分解表示（単語ごとの意味＋文法メモ） */
+.loteria { --soft: #FFEFD2; --line: #E9D9BC; --sub: #5F6F8C; --ink: #1B3A6B; }
+.parts { margin-top: 8px; display: flex; flex-direction: column; gap: 6px; text-align: left; }
+.parts-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; }
+.part { border: 2px solid var(--line); background: var(--soft); color: var(--ink); border-radius: 10px; padding: 4px 8px; display: flex; flex-direction: column; align-items: center; line-height: 1.25; font: inherit; transition: transform .2s cubic-bezier(.34,1.8,.5,1); }
+.part:active { transform: scale(.92); }
+.part-es { font-weight: 800; font-size: 15px; }
+.part-ja { font-size: 12px; font-weight: 700; color: var(--sub); }
+.gram { font-size: 13px; line-height: 1.6; color: var(--ink); background: var(--soft); border-radius: 10px; padding: 6px 10px; }
 .lot-banner { margin-top: auto; background: #1B3A6B; color: #FFF6E5; text-align: center; font-family: var(--head); font-size: 18px; padding: 6px; border-radius: 6px; letter-spacing: .06em; }
 .speak-btn { border: 0; background: var(--gold); color: #2A1A00; border-radius: 999px; padding: 8px 18px; font-weight: 800; box-shadow: 0 3px 0 rgba(27,58,107,.25); align-self: center; transition: transform .2s cubic-bezier(.34,1.8,.5,1); }
 .speak-btn:active { transform: scale(.9); }

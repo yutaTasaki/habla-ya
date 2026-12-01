@@ -44,12 +44,25 @@ function useId(file, where, id) {
   else seenIds.set(id, `${file} ${where}`);
 }
 
+// 分解表示 "parts": [["Quiero","ほしい"], ...]：つなげると元の文と同じになること
+// 1つのファイルで1文でも parts があれば、2語以上の文は全部に parts が必要（書き漏れ防止）
+function checkParts(file, at, it, todo) {
+  if (it.gram != null && (typeof it.gram !== "string" || !it.gram.trim())) err(file, `${at}: gram が空`);
+  if (it.parts == null) { if (normalize(it.es).split(" ").length > 1) todo.push(at); return; }
+  if (!Array.isArray(it.parts) || !it.parts.length || !it.parts.every(x => Array.isArray(x) && x.length === 2 && x.every(y => typeof y === "string" && y.trim()))) {
+    err(file, `${at}: parts は [["スペイン語","意味"], ...] の形で`); return;
+  }
+  const joined = normalize(it.parts.map(x => x[0]).join(" "));
+  if (joined !== normalize(it.es)) err(file, `${at}: parts をつなげても文にならない → "${joined}" ／ 文 "${normalize(it.es)}"`);
+}
+
 function checkPack(file, data, expectLevel) {
   if (typeof data.level !== "number") err(file, `"level" が数字でない`);
   if (expectLevel != null && data.level !== expectLevel) err(file, `level が ${data.level}（index.json の順番では ${expectLevel}）`);
   needStr(file, "全体", data.title, "title");
   for (const k of ["words", "phrases", "patterns", "listening", "missions"]) if (!Array.isArray(data[k])) err(file, `"${k}" が配列でない`);
   const W = data.words || [], P = data.phrases || [], T = data.patterns || [], L = data.listening || [], M = data.missions || [];
+  const todo = [], hasParts = [...P, ...T.flatMap(t => t.drills || [])].some(x => x.parts);
 
   W.forEach((w, i) => {
     const at = `words[${i}] ${w.es || ""}`;
@@ -62,7 +75,7 @@ function checkPack(file, data, expectLevel) {
   });
   P.forEach((p, i) => {
     const at = `phrases[${i}] ${p.es || ""}`;
-    useId(file, at, p.id); checkText(file, at, p.es); needStr(file, at, p.ja, "ja"); needYomi(file, at, p.yomi); needStr(file, at, p.cat, "cat");
+    useId(file, at, p.id); checkText(file, at, p.es); needStr(file, at, p.ja, "ja"); needYomi(file, at, p.yomi); needStr(file, at, p.cat, "cat"); checkParts(file, at, p, todo);
   });
   T.forEach((t, i) => {
     const at = `patterns[${i}] ${t.es || ""}`;
@@ -75,7 +88,7 @@ function checkPack(file, data, expectLevel) {
     const seen = new Set();
     t.drills.forEach((d, j) => {
       const dat = `${at} drills[${j}]`;
-      needStr(file, dat, d.ja, "ja"); checkText(file, dat, d.es); needYomi(file, dat, d.yomi);
+      needStr(file, dat, d.ja, "ja"); checkText(file, dat, d.es); needYomi(file, dat, d.yomi); checkParts(file, dat, d, todo);
       if (!Array.isArray(d.accept)) err(file, `${dat}: accept が配列でない`);
       else d.accept.forEach((a, k) => checkText(file, `${dat} accept[${k}]`, a));
       const n = normalize(d.es);
@@ -98,6 +111,8 @@ function checkPack(file, data, expectLevel) {
       if (!Array.isArray(l.choices_ja) || l.choices_ja.length !== 4) err(file, `${at}: reply の問題は choices_ja（日本語訳）を4つ`);
     }
   });
+  if (hasParts) todo.forEach(at => err(file, `${at}: 分解表示 parts がない（このファイルは他の文に parts がある）`));
+  else if (todo.length) warn(file, `分解表示 parts がまだ（${todo.length}文）`);
   const replyN = L.filter(l => l.kind === "reply").length;
   M.forEach((m, i) => {
     const at = `missions[${i}] ${m.id || ""}`;
