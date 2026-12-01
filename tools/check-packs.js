@@ -48,9 +48,11 @@ function useId(file, where, id) {
 // 1つのファイルで1文でも parts があれば、2語以上の文は全部に parts が必要（書き漏れ防止）
 function checkParts(file, at, it, todo) {
   if (it.gram != null && (typeof it.gram !== "string" || !it.gram.trim())) err(file, `${at}: gram が空`);
+  if (it.en != null && (typeof it.en !== "string" || !it.en.trim())) err(file, `${at}: en が空`);
+  if (it.en_note != null && !it.en) err(file, `${at}: en_note だけあって en（英語の文）がない`);
   if (it.parts == null) { if (normalize(it.es).split(" ").length > 1) todo.push(at); return; }
-  if (!Array.isArray(it.parts) || !it.parts.length || !it.parts.every(x => Array.isArray(x) && x.length === 2 && x.every(y => typeof y === "string" && y.trim()))) {
-    err(file, `${at}: parts は [["スペイン語","意味"], ...] の形で`); return;
+  if (!Array.isArray(it.parts) || !it.parts.length || !it.parts.every(x => Array.isArray(x) && (x.length === 2 || x.length === 3) && x.every(y => typeof y === "string" && y.trim()))) {
+    err(file, `${at}: parts は [["スペイン語","意味"(,"英語の似た単語")], ...] の形で`); return;
   }
   const joined = normalize(it.parts.map(x => x[0]).join(" "));
   if (joined !== normalize(it.es)) err(file, `${at}: parts をつなげても文にならない → "${joined}" ／ 文 "${normalize(it.es)}"`);

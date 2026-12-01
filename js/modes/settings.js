@@ -29,6 +29,7 @@ export function render(view, param, name) {
     row("マイク判定", srSupported ? "オフにすると、答えを見て自分で判定します" : "この端末（ブラウザ）は使えません。自分で判定します", srSupported ? sw("mic") : h("span", {class: "muted"}, "—")),
     row("読み上げの速さ", "初期値 0.85", h("div", {class: "stepper"}, rate, rateOut)),
     row("効果音", null, sw("sound")),
+    row("英語と比べる", "答えの分解に、英語の似た単語や「英語と同じ所・違う所」を出します", sw("english")),
     row("画面の色", null, theme),
   ));
   view.append(h("section", {class: "panel"},

@@ -29,7 +29,7 @@ export function slug(s) { return normalize(s).replace(/ /g, "-").slice(0, 40) ||
 export function defaultState() {
   return {
     v: 1,
-    settings: {newPerDay: 10, timer: 5, mic: true, rate: 0.85, sound: true, unlockAll: false},
+    settings: {newPerDay: 10, timer: 5, mic: true, rate: 0.85, sound: true, english: true, unlockAll: false},
     xp: 0,
     streak: {count: 0, last: ""},
     days: {},
